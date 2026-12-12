@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "migration": {
+    "source_id": "S-000033",
+    "locator": "p. 56, table 1.2, Mexico row; image checked",
+    "destination": "Mexico, source category; excludes separately listed Yucatán and northern frontier where figures exist",
+    "unit": "documented colonists of known origin",
+    "cohorts": [
+      {
+        "start": 1520,
+        "end": 1539,
+        "count": 4022
+      },
+      {
+        "start": 1540,
+        "end": 1559,
+        "count": 2057
+      },
+      {
+        "start": 1560,
+        "end": 1579,
+        "count": 7218
+      },
+      {
+        "start": 1580,
+        "end": 1600,
+        "count": 2360
+      }
+    ],
+    "excluded_baseline": {
+      "period": "1493–1519",
+      "count": 743,
+      "note": "Source labels colonists already in Mexico; not comparable new-arrival interval."
+    },
+    "coverage": "Unknown inclusion probability, documentary survival and selection, no direct flow inference",
+    "origin_shares": {
+      "source_id": "S-000034",
+      "locator": "paragraph beginning Para la Nueva España en particular",
+      "start": 1520,
+      "end": 1539,
+      "denominator": 4022,
+      "shares": [
+        {
+          "origin": "Andalusia",
+          "percent": 35,
+          "kind": "reported"
+        },
+        {
+          "origin": "Old Castile",
+          "percent": 17.3,
+          "kind": "reported"
+        },
+        {
+          "origin": "Extremadura",
+          "percent": 14.8,
+          "kind": "reported"
+        },
+        {
+          "origin": "Other origins collectively",
+          "percent": 32.9,
+          "kind": "derived_residual"
+        }
+      ],
+      "precision": "Rounded published values, no inferred integer counts"
+    }
+  },
+  "census": {
+    "unit": "enumerated population reported in historical compilation",
+    "source_id": "S-000035",
+    "rows": [
+      {
+        "year": 1895,
+        "jalisco": 1107227,
+        "national": 12632427,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1900,
+        "jalisco": 1153891,
+        "national": 13607272,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1910,
+        "jalisco": 1208855,
+        "national": 15160369,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1921,
+        "jalisco": 1191957,
+        "national": 14334780,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1930,
+        "jalisco": 1255346,
+        "national": 16552722,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1940,
+        "jalisco": 1418310,
+        "national": 19653552,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      },
+      {
+        "year": 1950,
+        "jalisco": 1746777,
+        "national": 25791017,
+        "source_id": "S-000035",
+        "locator": "Table 12, printed pp. 42–43 (parsed text)",
+        "verification": "provisional_text_only"
+      }
+    ],
+    "limitations": "Historical administrative boundaries and census methods differ. Parsed text only, edition anomaly unresolved, not a measure of migration or ancestry."
+  },
+  "selection_example": {
+    "source_id": "S-000036",
+    "locator": "Table 5, Mexico column; context in Figure 6",
+    "period_basis": "birth decades 1540–90, not arrival years",
+    "denominator": 2196,
+    "origins": [
+      {
+        "origin": "Andalusia",
+        "count": 1909
+      },
+      {
+        "origin": "Old Castile",
+        "count": 199
+      },
+      {
+        "origin": "León",
+        "count": 88
+      }
+    ],
+    "limits": "Age-declaration research sample of three origins; not general migration distribution. Do not pool with Boyd-Bowman."
+  }
+}

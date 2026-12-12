@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read = name => JSON.parse(readFileSync(new URL(name, import.meta.url), 'utf8'));
+const d = read('data.json');
+const actual = {documented_post1519_subtotal:d.migration.cohorts.reduce((a,x)=>a+x.count,0),share_sum:d.migration.origin_shares.shares.reduce((a,x)=>a+x.percent,0),selected_sum:d.selection_example.origins.reduce((a,x)=>a+x.count,0),jalisco_share_percent:d.census.rows.map(x=>({year:x.year,value:+(100*x.jalisco/x.national).toFixed(3)})),jalisco_1910_1921_change_percent:+((d.census.rows.find(x=>x.year===1921).jalisco/d.census.rows.find(x=>x.year===1910).jalisco-1)*100).toFixed(3)};
+assert.deepEqual(actual,read('derived.json'));
+assert.equal(actual.documented_post1519_subtotal,15657);
+assert.equal(actual.documented_post1519_subtotal+d.migration.excluded_baseline.count,16400);
+assert.ok(Math.abs(actual.share_sum-100)<1e-8);
+assert.equal(actual.selected_sum,d.selection_example.denominator);
+assert.ok(d.census.rows.every(x=>x.jalisco>0&&x.national>=x.jalisco));
+console.log('G03 arithmetic checks passed; not source verification');

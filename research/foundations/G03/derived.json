@@ -1,0 +1,36 @@
+{
+  "documented_post1519_subtotal": 15657,
+  "share_sum": 100,
+  "selected_sum": 2196,
+  "jalisco_share_percent": [
+    {
+      "year": 1895,
+      "value": 8.765
+    },
+    {
+      "year": 1900,
+      "value": 8.48
+    },
+    {
+      "year": 1910,
+      "value": 7.974
+    },
+    {
+      "year": 1921,
+      "value": 8.315
+    },
+    {
+      "year": 1930,
+      "value": 7.584
+    },
+    {
+      "year": 1940,
+      "value": 7.217
+    },
+    {
+      "year": 1950,
+      "value": 6.773
+    }
+  ],
+  "jalisco_1910_1921_change_percent": -1.398
+}

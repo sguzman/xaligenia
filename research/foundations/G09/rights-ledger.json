@@ -959,6 +959,164 @@
         "relicense_third_party_material"
       ],
       "notes": "General free-use terms allow commercial use as input to products, attribution, metadata preservation, disclosure of transformations and no implied endorsement. Specific historical scans or third-party publications may differ."
+    },
+    {
+      "source_id": "S-000033",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "page_image_checked",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected aggregate factual observations only; no scan, text or complete table imported. Reproduces Boyd-Bowman 1976, p. 602."
+    },
+    {
+      "source_id": "S-000034",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "relevant_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports Boyd-Bowman cohort 4022 and rounded origin percentages; later city-level sentence contains inconsistent counts/percentages, excluded."
+    },
+    {
+      "source_id": "S-000035",
+      "policy_id": "P06",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "conditional_reuse_candidate",
+      "provider_policy_evidence": [
+        "https://www.inegi.org.mx/inegi/terminos.html"
+      ],
+      "access_status": "parsed_table_read_image_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected Jalisco counts from parsed table; screenshot failed. Publication metadata anomaly: footer 1946 but includes 1950; verify edition and original counts before final manuscript."
+    },
+    {
+      "source_id": "S-000036",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "relevant_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected age-declaration sample not representative of all emigration; table 5 is restricted to three origins and birth decades 1540–90. Do not use as general shares."
+    },
+    {
+      "source_id": "S-000037",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "publisher_extract_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Alternate verified record for S-000006; publisher abstract describes ~55,000 documented emigrants to Indies with identified birthplace. This is not the separate HAHR paper."
+    },
+    {
+      "source_id": "S-000038",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source terms and applicable rights before broader extraction or publication; no item-level clearance asserted.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Search-indexed passage explicitly cautions against comparing raw sample sizes across periods; original full paper and publication metadata remain to verify."
     }
   ]
 }

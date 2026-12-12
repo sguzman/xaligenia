@@ -36,10 +36,18 @@
       "group": "Global foundations",
       "title": "Demographic reconstruction",
       "deliverable": "Build migration and population datasets with denominators, sampling limitations and time slices.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G03/README.md",
+        "research/foundations/G03/data.json",
+        "research/foundations/G03/demography.csv",
+        "research/foundations/G03/derived.json",
+        "research/foundations/G03/verify.mjs"
+      ],
+      "completion_scope": "Bounded quantitative baseline, not exhaustive; provisional census data and missing population coverage explicitly retained."
     },
     {
       "id": "G04",
