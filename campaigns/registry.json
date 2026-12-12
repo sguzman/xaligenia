@@ -20,10 +20,16 @@
       "group": "Global foundations",
       "title": "Source discovery",
       "deliverable": "Inventory archives, repositories, finding aids, bibliographies and access constraints; prioritize original records.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G02/README.md",
+        "research/foundations/G02/catalog.json",
+        "research/foundations/G02/access-queue.md"
+      ],
+      "completion_scope": "Initial bounded discovery inventory; item-level access, rights and historical extraction pending."
     },
     {
       "id": "G03",
