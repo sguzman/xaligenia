@@ -96,10 +96,17 @@
       "group": "Global foundations",
       "title": "Rights and provenance audit",
       "deliverable": "Track copyright, archive restrictions, permitted uses, privacy and source access.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G09/README.md",
+        "research/foundations/G09/rights-ledger.json",
+        "research/foundations/G09/publication-checklist.md",
+        "research/templates/item-rights.json"
+      ],
+      "completion_scope": "Initial source-level triage and acquisition/release gates; zero item-specific clearance."
     },
     {
       "id": "A01",
