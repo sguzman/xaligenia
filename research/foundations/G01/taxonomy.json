@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "status": "provisional",
+  "date": "2026-12-12",
+  "periods": [
+    {
+      "id": "T00",
+      "label": "Preconquest trajectories",
+      "start_inclusive": null,
+      "end_exclusive": 1519,
+      "note": "Local archaeological and documentary chronologies take precedence; no synchronized national origin."
+    },
+    {
+      "id": "T01",
+      "label": "Conquest, resettlement and early colonial formation",
+      "start_inclusive": 1519,
+      "end_exclusive": 1600,
+      "note": "Contact and subjugation dates vary locally; frontier expansion continues."
+    },
+    {
+      "id": "T02",
+      "label": "Colonial consolidation and local differentiation",
+      "start_inclusive": 1600,
+      "end_exclusive": 1750,
+      "note": "Working comparative window; not an assertion of stability."
+    },
+    {
+      "id": "T03",
+      "label": "Late colonial restructuring",
+      "start_inclusive": 1750,
+      "end_exclusive": 1821,
+      "note": "Fiscal, administrative and political changes; investigate local timing."
+    },
+    {
+      "id": "T04",
+      "label": "Independence and republican reorganization",
+      "start_inclusive": 1821,
+      "end_exclusive": 1876,
+      "note": "Retain competing local and institutional timelines."
+    },
+    {
+      "id": "T05",
+      "label": "Porfirian change and revolutionary rupture",
+      "start_inclusive": 1876,
+      "end_exclusive": 1920,
+      "note": "Regional revolutionary and economic timelines differ."
+    },
+    {
+      "id": "T06",
+      "label": "Postrevolutionary restructuring",
+      "start_inclusive": 1920,
+      "end_exclusive": 1940,
+      "note": "Investigate local religious, agrarian and political changes."
+    },
+    {
+      "id": "T07",
+      "label": "Urbanization, mobility and diaspora",
+      "start_inclusive": 1940,
+      "end_exclusive": 1980,
+      "note": "Working window; migration and urban transition are not synchronous."
+    },
+    {
+      "id": "T08",
+      "label": "Recent transformations",
+      "start_inclusive": 1980,
+      "end_exclusive": null,
+      "note": "Context and legacy only where evidence supports; no present-day personality profiling."
+    }
+  ],
+  "origin_groups": [
+    {
+      "id": "O01",
+      "label": "Andalusia",
+      "campaign": "A01",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O02",
+      "label": "Extremadura",
+      "campaign": "A02",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O03",
+      "label": "Castile and León",
+      "campaign": "A03",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O04",
+      "label": "Basque Country and Navarre",
+      "campaign": "A04",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O05",
+      "label": "Galicia, Asturias and other Iberian origins",
+      "campaign": "A05",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O06",
+      "label": "Nahua communities",
+      "campaign": "A06",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O07",
+      "label": "Purépecha communities",
+      "campaign": "A07",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O08",
+      "label": "Western Indigenous communities",
+      "campaign": "A08",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O09",
+      "label": "Mixtec and Zapotec communities",
+      "campaign": "A09",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O10",
+      "label": "Maya communities",
+      "campaign": "A10",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O11",
+      "label": "Northern Indigenous communities",
+      "campaign": "A11",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O12",
+      "label": "African and Afro-descended communities",
+      "campaign": "A12",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O13",
+      "label": "Asian and Pacific connections",
+      "campaign": "A13",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "O14",
+      "label": "Later migration and diaspora",
+      "campaign": "A14",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    }
+  ],
+  "regional_groups": [
+    {
+      "id": "F01",
+      "label": "Nueva Galicia / Guadalajara-Atemajac",
+      "campaign": "R01",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F02",
+      "label": "Los Altos de Jalisco",
+      "campaign": "R02",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F03",
+      "label": "Jalisco valleys, south and coast",
+      "campaign": "R03",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F04",
+      "label": "Bajío",
+      "campaign": "R04",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F05",
+      "label": "Michoacán",
+      "campaign": "R05",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F06",
+      "label": "Central Mexico / Mexico City",
+      "campaign": "R06",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F07",
+      "label": "Northern frontier and northeast",
+      "campaign": "R07",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F08",
+      "label": "Sonora, Sinaloa and northwest",
+      "campaign": "R08",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F09",
+      "label": "Veracruz and Gulf",
+      "campaign": "R09",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F10",
+      "label": "Oaxaca and Costa Chica",
+      "campaign": "R10",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F11",
+      "label": "Yucatán peninsula",
+      "campaign": "R11",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    },
+    {
+      "id": "F12",
+      "label": "Chiapas and southern borderlands",
+      "campaign": "R12",
+      "status": "candidate",
+      "not_a_validated_folkway": true
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "id": "H01",
+      "label": "Puebla-Tlaxcala and eastern highlands",
+      "route": "R06",
+      "status": "review_required"
+    },
+    {
+      "id": "H02",
+      "label": "Huasteca and Totonac regions across current boundaries",
+      "route": "R09",
+      "status": "review_required"
+    },
+    {
+      "id": "H03",
+      "label": "Guerrero and Balsas interior beyond Costa Chica",
+      "route": "R13",
+      "status": "review_required"
+    },
+    {
+      "id": "H04",
+      "label": "Baja California peninsula and desert/maritime communities",
+      "route": "R13",
+      "status": "review_required"
+    },
+    {
+      "id": "H05",
+      "label": "Durango, Zacatecas and interior mining corridors",
+      "route": "R13",
+      "status": "review_required"
+    },
+    {
+      "id": "H06",
+      "label": "Tabasco and Gulf lowlands",
+      "route": "R09",
+      "status": "review_required"
+    },
+    {
+      "id": "H07",
+      "label": "Nayarit, Colima and western cross-border communities",
+      "route": "R03",
+      "status": "review_required"
+    },
+    {
+      "id": "H08",
+      "label": "Otomí, Mazahua, Totonac, Tének and other underrepresented communities",
+      "route": "R13",
+      "status": "review_required"
+    },
+    {
+      "id": "H09",
+      "label": "Transregional mobile, urban, labor and diaspora networks",
+      "route": "A14",
+      "status": "review_required"
+    }
+  ],
+  "entity_types": [
+    "origin_population",
+    "migration_cohort",
+    "local_community",
+    "regional_formation",
+    "institution",
+    "practice",
+    "source",
+    "claim"
+  ],
+  "edge_types": [
+    "migration",
+    "resettlement",
+    "kinship",
+    "institutional_connection",
+    "trade",
+    "practice_transmission",
+    "language_contact",
+    "coercion",
+    "mutual_perception"
+  ],
+  "boundary_policy": "Overlapping, dated and evidence-dependent; no partition of people; origin and regional IDs are distinct namespaces."
+}

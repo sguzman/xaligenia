@@ -6,8 +6,14 @@
       "group": "Global foundations",
       "title": "Scope and taxonomy",
       "deliverable": "Define periods, units of analysis, geography and competing taxonomies; publish provisional registry and inclusion criteria.",
-      "status": "queued",
-      "depends_on": []
+      "status": "complete",
+      "depends_on": [],
+      "outputs": [
+        "research/foundations/G01/README.md",
+        "research/foundations/G01/taxonomy.json",
+        "research/foundations/G01/sources.md",
+        "research/foundations/G01/revisions.md"
+      ]
     },
     {
       "id": "G02",

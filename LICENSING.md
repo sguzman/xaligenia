@@ -1,6 +1,6 @@
 # License scope
 
-Owner's expressed intent is interpreted as MIT for original public research and infrastructure; PCL for both books. The last sentence of the initial instruction was inconsistent with the earlier explicit split; this implementation follows the earlier clear statement. Correct before releasing any differently licensed material.
+Owner explicitly confirmed on 2026-12-12: MIT for all project-owned research, infrastructure and other non-book material; PCL for the two output books and their original manuscript expression from first draft. Third-party rights remain independent. Book-specific assets are PCL only insofar as they form part of the protected book work; otherwise original project material defaults to MIT.
 
 | Material | Terms |
 |---|---|

@@ -1,0 +1,13 @@
+# G01 source leads
+
+Accessed via web search 2026-12-12. These are local lead IDs, not verified archival source records; G02 assigns canonical S- IDs after access review. No third-party texts copied.
+
+- **G01-S01** — [INAH, Regiones culturales del México antiguo](https://lugares.inah.gob.mx/es/regiones-culturales). Institutional overview. Ancient archaeological macroregions are contextual layers, not folkway boundaries.
+- **G01-S02** — [INALI, Catálogo de las Lenguas Indígenas Nacionales](https://www.inali.gob.mx/sitios/clin-inali/). Institutional catalog overview. Language groups, variants, autodenominations and geography help disaggregate labels; modern catalog not direct colonial evidence.
+- **G01-S03** — [INALI, Atlas de las Lenguas Indígenas de México, Agrupaciones](https://atlas.inali.gob.mx/agrupaciones). Institutional overview. A linguistic grouping can contain distinct languages; avoid treating exonyms as uniform identities.
+- **G01-S04** — [Review of Eric Van Young, La ciudad y el campo en el México del siglo XVIII](https://www.scielo.org.mx/scielo.php?pid=S2448-65312021000101475&script=sci_arttext). Scholarly review, relevant passage surfaced. Regional boundaries are hypotheses to test; original methodological work still to retrieve.
+- **G01-S05** — [Luis González: Microhistoria e historia regional](https://www.scielo.org.mx/scielo.php?pid=S1607-050X2006000200012&script=sci_arttext). Scholarly article, relevant passage surfaced. Local and regional histories offer complementary scales; consult full article and original works later.
+- **G01-S06** — [Peter Boyd-Bowman, Patterns of Spanish Emigration to the Indies 1579–1600, The Americas 33(1), 78–95, 1976](https://doi.org/10.2307/979988). Publisher extract and bibliographic metadata. Migration cohorts based on known birthplaces in records, not total populations; no proportions extracted here.
+- **G01-S07** — [UDG Enciclopedia, Estructuras políticas](https://enciclopedia.udg.mx/articulos/estructuras-politicas). Institutional overview. Nueva Galicia and Guadalajara intendancy are distinct historical administrative entities; verify boundary specifics in G04.
+- **G01-S08** — [UNAM IIH, Intendencias de la Nueva España, 1786](https://historicas.unam.mx/publicaciones/catalogo/ficha?id=285). Catalog metadata. Lead for changing administrative geography; maps not inspected.
+- **G01-S09** — [David Hackett Fischer, Albion's Seed: Four British Folkways in America, 1989](https://www.historicnewengland.org/explore/collections-access/gusn/313528). Library catalog and contents. Four migration-focused case studies as inspiration, not a required Mexican fourfold classification.
