@@ -1,0 +1,3 @@
+# Agent instructions
+
+Read STATE.md, ROADMAP.md, LICENSING.md and research/PROTOCOL.md before acting. A continue request authorizes the next bounded unfinished campaign, not uncontrolled scope growth. Check actual branch state before writes. Commit evidence, source metadata and outputs promptly; verify main or record exact unmerged branch. Keep source and claim identifiers stable; never fabricate archives, quotes, reading, checks or completion. Report what changed, tests/verification, blockers and next action. Keep third-party material under original rights and book expression outside public commits until explicit release approval. Respect the historical and editorial guardrails. Stop when approved acceptance criteria are met.

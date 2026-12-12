@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "campaigns": [
+    {
+      "id": "G01",
+      "group": "Global foundations",
+      "title": "Scope and taxonomy",
+      "deliverable": "Define periods, units of analysis, geography and competing taxonomies; publish provisional registry and inclusion criteria.",
+      "status": "queued",
+      "depends_on": []
+    },
+    {
+      "id": "G02",
+      "group": "Global foundations",
+      "title": "Source discovery",
+      "deliverable": "Inventory archives, repositories, finding aids, bibliographies and access constraints; prioritize original records.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G03",
+      "group": "Global foundations",
+      "title": "Demographic reconstruction",
+      "deliverable": "Build migration and population datasets with denominators, sampling limitations and time slices.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G04",
+      "group": "Global foundations",
+      "title": "Historical geography",
+      "deliverable": "Build temporal place gazetteer and boundary crosswalk; distinguish settlements from modern states.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G05",
+      "group": "Global foundations",
+      "title": "Precolonial context",
+      "deliverable": "Establish chronology and regional diversity before conquest; map continuity and disruption.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G06",
+      "group": "Global foundations",
+      "title": "Colonial institutions",
+      "deliverable": "Trace missions, parishes, pueblos, cabildos, haciendas, mining and labor institutions.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G07",
+      "group": "Global foundations",
+      "title": "Historical transitions",
+      "deliverable": "Track independence, reform, revolution, urbanization and transnational migration by region.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G08",
+      "group": "Global foundations",
+      "title": "Comparative method",
+      "deliverable": "Critically evaluate Fischer's framework and Mexican regional historiography; avoid essentialism.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "G09",
+      "group": "Global foundations",
+      "title": "Rights and provenance audit",
+      "deliverable": "Track copyright, archive restrictions, permitted uses, privacy and source access.",
+      "status": "queued",
+      "depends_on": [
+        "G01"
+      ]
+    },
+    {
+      "id": "A01",
+      "group": "Ancestral population dossiers",
+      "title": "Andalusia",
+      "deliverable": "Regional origins, migration cohorts and documented household patterns.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A02",
+      "group": "Ancestral population dossiers",
+      "title": "Extremadura",
+      "deliverable": "Rural, urban, occupational and family networks across migration waves.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A03",
+      "group": "Ancestral population dossiers",
+      "title": "Castile and León",
+      "deliverable": "Separate relevant subregions, class differences and institutional traditions.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A04",
+      "group": "Ancestral population dossiers",
+      "title": "Basque Country and Navarre",
+      "deliverable": "Kinship, commercial networks, regional variation and migration chronology.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A05",
+      "group": "Ancestral population dossiers",
+      "title": "Galicia, Asturias and other Iberian origins",
+      "deliverable": "Investigate later migration and omitted populations; split dossiers when evidence warrants.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A06",
+      "group": "Ancestral population dossiers",
+      "title": "Nahua populations",
+      "deliverable": "Local-language sources, household organization and regional variation.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A07",
+      "group": "Ancestral population dossiers",
+      "title": "Purépecha populations",
+      "deliverable": "Western political and domestic traditions, continuities and changes.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A08",
+      "group": "Ancestral population dossiers",
+      "title": "Western indigenous populations",
+      "deliverable": "Identify Caxcan, Tecuexe, Coca, Wixárika and other distinct communities without treating them as interchangeable.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A09",
+      "group": "Ancestral population dossiers",
+      "title": "Mixtec and Zapotec populations",
+      "deliverable": "Separate dossiers and local histories; document linguistic and municipal diversity.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A10",
+      "group": "Ancestral population dossiers",
+      "title": "Maya populations",
+      "deliverable": "Differentiate communities, languages, regions and periods.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A11",
+      "group": "Ancestral population dossiers",
+      "title": "Northern indigenous populations",
+      "deliverable": "Identify distinct nations and communities; investigate frontier relations and local perspectives.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A12",
+      "group": "Ancestral population dossiers",
+      "title": "African and Afro-descended populations",
+      "deliverable": "Distinguish origins, forced migration, free and enslaved status, communities and descendants.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A13",
+      "group": "Ancestral population dossiers",
+      "title": "Asian and Pacific connections",
+      "deliverable": "Investigate Manila galleon-era and later migration with evidence of local cultural transmission.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "A14",
+      "group": "Ancestral population dossiers",
+      "title": "Later migration and diaspora",
+      "deliverable": "Map later immigrant and return-migrant populations; avoid assigning influence without evidence.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R01",
+      "group": "Emergent regional folkways",
+      "title": "Nueva Galicia and Guadalajara/Atemajac",
+      "deliverable": "Pilot dossier: urban and rural contrast, parishes, household sources and municipal networks.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R02",
+      "group": "Emergent regional folkways",
+      "title": "Los Altos de Jalisco",
+      "deliverable": "Ranchero settlements, religious and family institutions, local variation.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R03",
+      "group": "Emergent regional folkways",
+      "title": "Valles, southern Jalisco and coastal west",
+      "deliverable": "Distinguish valleys, towns and coastal populations; refine geography from sources.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R04",
+      "group": "Emergent regional folkways",
+      "title": "Bajío",
+      "deliverable": "Agrarian, commercial and urban communities, regional variation.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R05",
+      "group": "Emergent regional folkways",
+      "title": "Michoacán",
+      "deliverable": "Purépecha and other communities; distinguish lacustrine, highland and other regions.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R06",
+      "group": "Emergent regional folkways",
+      "title": "Central Mexico and Mexico City",
+      "deliverable": "Nahua continuities, urban societies, Toluca and regional differences.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R07",
+      "group": "Emergent regional folkways",
+      "title": "Northern frontier and northeast",
+      "deliverable": "Settlement, missions, ranching and labor; distinguish frontier periods and regions.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R08",
+      "group": "Emergent regional folkways",
+      "title": "Sonora, Sinaloa and northwest",
+      "deliverable": "Regional mission, indigenous and agricultural histories.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R09",
+      "group": "Emergent regional folkways",
+      "title": "Veracruz and Gulf",
+      "deliverable": "Port, inland and coastal populations, commerce and African heritage.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R10",
+      "group": "Emergent regional folkways",
+      "title": "Oaxaca and Costa Chica",
+      "deliverable": "Distinct indigenous and Afro-descended local histories.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R11",
+      "group": "Emergent regional folkways",
+      "title": "Yucatán peninsula",
+      "deliverable": "Maya and other local societies, rural-urban distinctions.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R12",
+      "group": "Emergent regional folkways",
+      "title": "Chiapas and southern borderlands",
+      "deliverable": "Local communities, cross-border networks, divergent histories.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "R13",
+      "group": "Emergent regional folkways",
+      "title": "Regional gaps and boundary revision",
+      "deliverable": "Identify underrepresented areas, split overbroad dossiers and revise taxonomy.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X01",
+      "group": "Cross-cutting comparative research",
+      "title": "Households and kinship",
+      "deliverable": "Compare inheritance, marriage, childhood and household material culture.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X02",
+      "group": "Cross-cutting comparative research",
+      "title": "Belief and ritual",
+      "deliverable": "Compare devotional practices, religious institutions, ceremonies and change.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X03",
+      "group": "Cross-cutting comparative research",
+      "title": "Work and economic morality",
+      "deliverable": "Compare occupations, labor relations, debt, mobility and status.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X04",
+      "group": "Cross-cutting comparative research",
+      "title": "Speech and aesthetics",
+      "deliverable": "Compare vernacular, proverbs, music, clothing and material aesthetics.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X05",
+      "group": "Cross-cutting comparative research",
+      "title": "Honor, authority and conflict",
+      "deliverable": "Document norms, social sanctions, legal disputes and exceptions.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X06",
+      "group": "Cross-cutting comparative research",
+      "title": "Emotions and ordinary life",
+      "deliverable": "Reconstruct documented leisure, humor, grief, meals, daily rhythms and intimacy.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X07",
+      "group": "Cross-cutting comparative research",
+      "title": "Mutual perceptions",
+      "deliverable": "Create directed, dated, attributed records of self- and outsider descriptions; distinguish satire and prejudice from observations.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X08",
+      "group": "Cross-cutting comparative research",
+      "title": "Cultural transmission network",
+      "deliverable": "Map evidence-backed links, migration, institutions, borrowing and competing explanations.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "X09",
+      "group": "Cross-cutting comparative research",
+      "title": "Counterevidence and neglected voices",
+      "deliverable": "Audit gender, class, rural/urban, coercion, linguistic and archival biases.",
+      "status": "queued",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G09"
+      ]
+    },
+    {
+      "id": "B01",
+      "group": "Books and publishing",
+      "title": "Shared synthesis and outlines",
+      "deliverable": "Create claim-linked architecture for two books after evidence gates; no manuscript publication.",
+      "status": "queued",
+      "depends_on": [
+        "X07",
+        "X08",
+        "X09"
+      ]
+    },
+    {
+      "id": "B02",
+      "group": "Books and publishing",
+      "title": "English voice and manuscript",
+      "deliverable": "Independently compose an intimate, precise literary historical account.",
+      "status": "queued",
+      "depends_on": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B03",
+      "group": "Books and publishing",
+      "title": "Spanish voice and manuscript",
+      "deliverable": "Independently compose cultivated tapatío Spanish without caricature or mechanical translation.",
+      "status": "queued",
+      "depends_on": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B04",
+      "group": "Books and publishing",
+      "title": "Parallel fact-check and editorial audit",
+      "deliverable": "Cross-check both editions, rights, quotations, human authorship and interpretive differences.",
+      "status": "queued",
+      "depends_on": [
+        "B02",
+        "B03"
+      ]
+    },
+    {
+      "id": "B05",
+      "group": "Books and publishing",
+      "title": "Publishing pipeline",
+      "deliverable": "Reproducible local PDF/EPUB and print-ready export; no automatic public manuscript artifacts.",
+      "status": "queued",
+      "depends_on": [
+        "B01"
+      ]
+    },
+    {
+      "id": "B06",
+      "group": "Books and publishing",
+      "title": "Publication gate",
+      "deliverable": "Author approves rights, editions, proofs, release channels and commercial terms before publication.",
+      "status": "queued",
+      "depends_on": [
+        "B04",
+        "B05"
+      ]
+    }
+  ]
+}

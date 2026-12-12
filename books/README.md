@@ -1,0 +1,7 @@
+# Editorial charter (MIT process document; book works excluded)
+
+Two books derived from the same audited evidence, not translations by default. Working titles remain provisional. English: intimate, lucid literary historiography, concrete scenes supported by sources, accessible scholarly apparatus. Spanish: cultivated, familiar tapatío/Guadalajara Spanish with western Mexican cadence, vocabulary and cultural references; avoid gratuitous slang, invented archaisms and flattening regional voices. Preserve original-language quotations with clearly labeled translations; never invent testimony or dialogue. Narrator's Jalisco perspective is an interpretive standpoint, not a claim to represent every Mexican community.
+
+Both editions share claim IDs and chronology; register deliberate editorial differences and independently fact-check. Preserve historical actors' own terminology with contextual notes. Distinguish documented ordinary experience from explicitly labeled inference. Do not use fictional composite scenes as evidence.
+
+PCL applies to original manuscript expression, book-specific assets and edition builds from first draft. See LICENSE here and ../LICENSING.md. Manuscript locations are conceptual until private storage is approved; do not commit drafts publicly. Author review of sample voice, chapter plan, substantive expressive choices, rights, and final proofs is required before commercial publication. No books drafted yet.

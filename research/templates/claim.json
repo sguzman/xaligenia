@@ -1,0 +1,15 @@
+{
+  "id": null,
+  "statement": null,
+  "time_range": null,
+  "geographic_scope": null,
+  "population_scope": null,
+  "claim_type": null,
+  "supporting_sources": [],
+  "conflicting_sources": [],
+  "confidence": null,
+  "confidence_rationale": null,
+  "alternative_explanations": [],
+  "limitations": [],
+  "status": "provisional"
+}

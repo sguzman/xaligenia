@@ -1,0 +1,12 @@
+{
+  "id": null,
+  "from": null,
+  "to": null,
+  "time_range": null,
+  "place": null,
+  "mechanism": null,
+  "claim_ids": [],
+  "alternative_explanations": [],
+  "confidence": null,
+  "limitations": null
+}
