@@ -1,0 +1,3 @@
+# A01.2 — Bounded evidence extraction
+
+14 new observations, seven comparison-only reused claims, 8/45 bounded coverage cells. Household shares in different fiscal samples are not independent; no unrounded counts inferred. The widow percentage in table/prose differs and is excluded. García-Abásolo's overlapping migration series distinguish declared destinations from arrival. Osuna, Triana and Jerez letters and 1595 Seville accusation contrast licensing and Inquisition-selected correspondence. No original letters or licences inspected. S-000188 could not be reopened and no guardianship claim was created. Guadalajara 1791 table and prose totals disagree; count 23 retained, share not adopted. No origin-to-destination folkway chain. Next A01.3.
