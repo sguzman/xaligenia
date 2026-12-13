@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "chronology": [
+    {
+      "id": "PC01",
+      "label": "El Opeño",
+      "region": "Jacona, Michoacán",
+      "start_year": -1500,
+      "end_year": -1200,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "funerary site/tradition",
+      "source_id": "S-000055",
+      "note": "Museum period; not first settlement date",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC02",
+      "label": "Chupícuaro",
+      "region": "Acámbaro and wider Bajío",
+      "start_year": -400,
+      "end_year": 250,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "ceramic tradition",
+      "source_id": "S-000055",
+      "note": "Museum period; circulation of ceramics does not imply migration",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC03",
+      "label": "Teuchitlán",
+      "region": "Tequila valleys, central-west Jalisco",
+      "start_year": -300,
+      "end_year": 400,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "regional tradition",
+      "source_id": "S-000050",
+      "note": "Central Jalisco interval in INAH bulletin; wider site development may begin earlier",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC04",
+      "label": "El Grillo",
+      "region": "Atemajac Valley",
+      "start_year": 450,
+      "end_year": 900,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "regional tradition",
+      "source_id": "S-000052",
+      "note": "Indexed INAH dating; not an ethnonym",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC05",
+      "label": "Tingambato",
+      "region": "Michoacán",
+      "start_year": 500,
+      "end_year": 900,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "museum cultural period",
+      "source_id": "S-000055",
+      "note": "Not full occupation interval",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC06",
+      "label": "La Terraza",
+      "region": "Coastal central Nayarit",
+      "start_year": 500,
+      "end_year": 1350,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "site occupation",
+      "source_id": "S-000054",
+      "note": "Reported stratigraphic continuity; no assertion of ethnic continuity",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC07",
+      "label": "Aztatlán",
+      "region": "Nayarit and southern Sinaloa",
+      "start_year": 850,
+      "end_year": 1350,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "regional material complex",
+      "source_id": "S-000053",
+      "note": "Start approximate 850/900; variable local dates",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC08",
+      "label": "Tzintzuntzan political consolidation",
+      "region": "Pátzcuaro basin",
+      "start_year": 1400,
+      "end_year": 1520,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "political phase",
+      "source_id": "S-000056",
+      "note": "Rounded working window; power expansion from first half of fifteenth century; not founding or final occupation dates",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC09",
+      "label": "Teotihuacan",
+      "region": "Central highlands",
+      "start_year": -200,
+      "end_year": 750,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "city development/decline",
+      "source_id": "S-000062",
+      "note": "Decline range 700–750 in cited overview; other chronologies vary",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC10",
+      "label": "Monte Albán",
+      "region": "Oaxaca Valley",
+      "start_year": -500,
+      "end_year": 850,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "political center",
+      "source_id": "S-000063",
+      "note": "Decline range 800–850; not abandonment date",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC11",
+      "label": "Palenque",
+      "region": "Chiapas",
+      "start_year": 250,
+      "end_year": 900,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "regional Classic context",
+      "source_id": "S-000064",
+      "note": "Not full site occupation dates",
+      "status": "provisional_source_observation"
+    },
+    {
+      "id": "PC12",
+      "label": "Paquimé early Medio phase",
+      "region": "Chihuahua",
+      "start_year": 1200,
+      "end_year": 1300,
+      "year_convention": "negative=BCE positive=CE; approximate ranges; no year zero implied",
+      "unit": "architectural phase",
+      "source_id": "S-000065",
+      "note": "Only an early construction phase; not whole-city dates",
+      "status": "provisional_source_observation"
+    }
+  ],
+  "communities": [
+    {
+      "id": "I01",
+      "label": "Caxcan (Cazcan)",
+      "unit": "sixteenth-century ethnohistorical label",
+      "source_id": "S-000057",
+      "note": "Cerro de las Ventanas late-phase attribution; consult original records and Baus (S-000058).",
+      "campaign": "A08",
+      "status": "candidate_dossier_not_validated_folkway"
+    },
+    {
+      "id": "I02",
+      "label": "Tecuexe",
+      "unit": "sixteenth-century ethnohistorical label",
+      "source_id": "S-000059",
+      "note": "Bibliographic lead; geography, speech and later community identities unresolved.",
+      "campaign": "A08",
+      "status": "candidate_dossier_not_validated_folkway"
+    },
+    {
+      "id": "I03",
+      "label": "Coca",
+      "unit": "sixteenth-century ethnohistorical label",
+      "source_id": "S-000059",
+      "note": "Separate dossier from Tecuexe; modern continuity and local self-identifications require evidence.",
+      "campaign": "A08",
+      "status": "candidate_dossier_not_validated_folkway"
+    },
+    {
+      "id": "I04",
+      "label": "Purépecha",
+      "unit": "historical polity and living people; distinct categories",
+      "source_id": "S-000056",
+      "note": "Late polity and colonial city attestation; no automatic equivalence of subjects and modern identities.",
+      "campaign": "A07",
+      "status": "candidate_dossier_not_validated_folkway"
+    },
+    {
+      "id": "I05",
+      "label": "Wixárika",
+      "unit": "modern linguistic attestation",
+      "source_id": "S-000060",
+      "note": "Jalisco, Nayarit and Durango listed; four variants; no ancient archaeological assignment.",
+      "campaign": "A08",
+      "status": "candidate_dossier_not_validated_folkway"
+    },
+    {
+      "id": "I06",
+      "label": "Naayeri",
+      "unit": "modern linguistic attestation",
+      "source_id": "S-000061",
+      "note": "Nayarit and Durango listed; community-agreed five variants replacing earlier eight; historical geography unverified.",
+      "campaign": "A08",
+      "status": "candidate_dossier_not_validated_folkway"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "TR01",
+      "from": "PC06",
+      "to": "PC07",
+      "relation": "site_occupation_across_material_phases",
+      "source_id": "S-000054",
+      "status": "reported_local_continuity",
+      "note": "La Terraza: earlier Epiclassic and later Aztatlán strata; no proof of unchanged population or belief.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR02",
+      "from": "PC08",
+      "to": "I04",
+      "relation": "continued_urban_occupation_after_conquest",
+      "source_id": "S-000056",
+      "status": "reported_historical_continuity",
+      "note": "Tzintzuntzan remained inhabited after Spanish arrival; political and episcopal center changed.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR03",
+      "from": "I01",
+      "to": null,
+      "relation": "conquest_resistance_and_defeat",
+      "source_id": "S-000057",
+      "status": "reported_disruption",
+      "note": "Mixtón 1540–41; do not infer population extinction from defeat.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR04",
+      "from": "PC02",
+      "to": "PC05",
+      "relation": "ceramic_style_relationship",
+      "source_id": "S-000055",
+      "status": "interpretive_candidate",
+      "note": "Museum relates ceramic productions; transmission mechanism and population continuity untested.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR05",
+      "from": "PC05",
+      "to": "PC09",
+      "relation": "architectural_similarity",
+      "source_id": "S-000055",
+      "status": "contested_inference",
+      "note": "Museum explicitly notes doubt about architectural influence; no migration edge.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR06",
+      "from": "PC03",
+      "to": null,
+      "relation": "kinship_in_burial_context",
+      "source_id": "S-000050",
+      "status": "reported_contextual_observation",
+      "note": "Osteological relatedness reported at Huitzilapa; original report pending; no modern family continuity.",
+      "establishes_modern_folkway": false
+    },
+    {
+      "id": "TR07",
+      "from": "PC04",
+      "to": null,
+      "relation": "trade_attribution",
+      "source_id": "S-000067",
+      "status": "interpretive_candidate",
+      "note": "Ixtépete trade with Los Altos and La Quemada attributed by site summary; no quantified network.",
+      "establishes_modern_folkway": false
+    }
+  ],
+  "unresolved": [
+    "Capacha precise dating and local variation; find primary ceramic chronology.",
+    "Coca, Tecuexe and Caxcan languages, settlement maps and early colonial self/outsider descriptions.",
+    "Western domestic archaeology beyond elite and funerary contexts.",
+    "Relación de Michoacán original folio-level comparison and mediation by colonial compilers.",
+    "Early colonial resettlement, epidemics, land tenure and religious transformation; no quantified impact yet.",
+    "Gulf, northern, southern and other national regional chronologies require dedicated dossiers."
+  ],
+  "rule": "No archaeological tradition, linguistic family, historical jurisdiction or modern population is assumed to be equivalent to another."
+}

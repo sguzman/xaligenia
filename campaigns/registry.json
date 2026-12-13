@@ -71,10 +71,16 @@
       "group": "Global foundations",
       "title": "Precolonial context",
       "deliverable": "Establish chronology and regional diversity before conquest; map continuity and disruption.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G05/README.md",
+        "research/foundations/G05/baseline.json",
+        "research/foundations/G05/chronology.csv"
+      ],
+      "completion_scope": "Western-first provisional chronology and continuity/disruption map; full archaeological, linguistic and national dossiers pending."
     },
     {
       "id": "G06",

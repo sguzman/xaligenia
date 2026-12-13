@@ -1,0 +1,13 @@
+id,label,region,start_year,end_year,unit,source_id,status
+"PC01","El Opeño","Jacona, Michoacán","-1500","-1200","funerary site/tradition","S-000055","provisional_source_observation"
+"PC02","Chupícuaro","Acámbaro and wider Bajío","-400","250","ceramic tradition","S-000055","provisional_source_observation"
+"PC03","Teuchitlán","Tequila valleys, central-west Jalisco","-300","400","regional tradition","S-000050","provisional_source_observation"
+"PC04","El Grillo","Atemajac Valley","450","900","regional tradition","S-000052","provisional_source_observation"
+"PC05","Tingambato","Michoacán","500","900","museum cultural period","S-000055","provisional_source_observation"
+"PC06","La Terraza","Coastal central Nayarit","500","1350","site occupation","S-000054","provisional_source_observation"
+"PC07","Aztatlán","Nayarit and southern Sinaloa","850","1350","regional material complex","S-000053","provisional_source_observation"
+"PC08","Tzintzuntzan political consolidation","Pátzcuaro basin","1400","1520","political phase","S-000056","provisional_source_observation"
+"PC09","Teotihuacan","Central highlands","-200","750","city development/decline","S-000062","provisional_source_observation"
+"PC10","Monte Albán","Oaxaca Valley","-500","850","political center","S-000063","provisional_source_observation"
+"PC11","Palenque","Chiapas","250","900","regional Classic context","S-000064","provisional_source_observation"
+"PC12","Paquimé early Medio phase","Chihuahua","1200","1300","architectural phase","S-000065","provisional_source_observation"
