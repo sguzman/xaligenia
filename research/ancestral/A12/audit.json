@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A12",
+  "substep": "A12.4",
+  "scope": "Internal persisted-record audit; no external sources newly inspected",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Urban, rural, wider Nueva Galicia and national legal contexts separate; contemporary comparison outside historical coverage."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Persisted locators and failed access routes audited; original manuscripts not independently rechecked."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level review; no item or book reproduction clearance. P07 component-specific rights restrictions retained; no dataset import."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Notarial sales, parish enumeration, allegations, conditional agreements, legal instruments and contemporary interview distinguished."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "60 cells: 18 bounded, 42 unsearched. Seven prior R02 references counted separately; no numerical culture score."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Six checks link all twelve claims; five bridge requirements assessed; no matched pair."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Institutional, economic, status/gender, selection and local adaptation alternatives remain plausible."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Seven new claim-bearing works/clusters; Fernández manifestations grouped; Becerra overlaps parish evidence, Delgadillo dissertation shares author with article, and edited cases share editorial chain."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "African-born testimony, original freedom records and post-judgment outcomes, matched household strata and linked migration evidence missing."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "O12 candidate; no ancestry/transmission edge or publication clearance. Living identity independent of proof of genealogy."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Household and emancipation strategies documented in distinct settings, not a single inherited tradition."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Several source genres and authors, but overlapping archives and research programs; no matched source chain."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "No linked origin practice, named migration trajectory and local intergenerational record sequence."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Six bounded checks distinguish record units, status and law versus practice; no matched population strata."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Chronology discrepancies, missing denominators, unverified legal outcomes and incomplete archival survival remain material."
+    }
+  ],
+  "decision": {
+    "candidate_id": "O12",
+    "status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 12,
+    "reused_claims": 7,
+    "claim_bearing_works": 7,
+    "work_clusters": 7,
+    "new_sources": 8,
+    "coverage": {
+      "bounded_observation": 18,
+      "not_searched": 42
+    },
+    "comparative_checks": 6,
+    "bridge_requirements": 5,
+    "matched_pairs": 0,
+    "original_historical_manuscripts_inspected": 0,
+    "edited_case_extracts_in_A12_2": 3,
+    "reproduced_legal_texts_in_A12_2": 1,
+    "numerical_notes_internally_checked": 3
+  },
+  "profiles": [
+    {
+      "scope_id": "A12-U",
+      "summary": "Notarial records show continued local sales; edited marriage and freedom cases document contested negotiations, and militia records show selected officers' occupational standing. These are different kinds of evidence, not a population census.",
+      "limits": "Unequal time intervals and uneven archive coverage; no final receipt for María Josefa; no representative mobility estimate.",
+      "claim_ids": [
+        "C-000100",
+        "C-000101",
+        "C-000102",
+        "C-000103",
+        "C-000104",
+        "C-000105",
+        "C-000111"
+      ],
+      "reused_claim_ids": [],
+      "bounded_dimensions": [
+        "D03",
+        "D04",
+        "D06",
+        "D07",
+        "D08",
+        "D13",
+        "D14",
+        "D15"
+      ]
+    },
+    {
+      "scope_id": "A12-R",
+      "summary": "Jalostotitlán records describe varied household arrangements, mixed legal statuses and changing archival categories. Prior Mirandilla case reused, not duplicated.",
+      "limits": "Becerra works share source chain; no complete denominator or matched comparison; date discrepancy unresolved.",
+      "claim_ids": [
+        "C-000106",
+        "C-000107",
+        "C-000108"
+      ],
+      "reused_claim_ids": [
+        "C-000022",
+        "C-000023",
+        "C-000028",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000033"
+      ],
+      "bounded_dimensions": [
+        "D01",
+        "D03",
+        "D04",
+        "D05",
+        "D07",
+        "D14",
+        "D15"
+      ]
+    },
+    {
+      "scope_id": "A12-N",
+      "summary": "Edited 1773 Aguascalientes freedom instrument records a local legal outcome within historical Nueva Galicia.",
+      "limits": "Different present-day locality; June 7/8 dating discrepancy; original instrument not inspected.",
+      "claim_ids": [
+        "C-000109"
+      ],
+      "reused_claim_ids": [],
+      "bounded_dimensions": [
+        "D08"
+      ]
+    },
+    {
+      "scope_id": "A12-L",
+      "summary": "1829 decree and 1810/1817 Teresa Ramos comparison distinguish formal abolition and contested enforcement.",
+      "limits": "No verified recapture or universal compliance. Legal text is not local practice.",
+      "claim_ids": [
+        "C-000110"
+      ],
+      "reused_claim_ids": [],
+      "bounded_dimensions": [
+        "D08",
+        "D15"
+      ]
+    }
+  ],
+  "contemporary_context": "S-000169 interview (2020) separate from historical coverage, not verified genealogy.",
+  "structural_checks": {
+    "unique_project_claims": true,
+    "source_rights_bijection": true,
+    "claim_schema": true,
+    "reused_claims": true,
+    "coverage_matrix": true,
+    "counterevidence": true,
+    "bridge_not_promoted": true,
+    "access_references": true,
+    "work_identity": true,
+    "numeric_internal": true,
+    "prior_substeps": true
+  },
+  "interpretation_caveats": [
+    "310+1055=1365, unequal periods and records of transactions, not individuals or population growth.",
+    "145 pesos at four pesos monthly is a conditional agreement; no completion date or payment receipt inferred.",
+    "1817 count of 32 is not a population share and register lacks ethnic classification.",
+    "Fernández printed XVII/XVIII versus catalog XVI/XVII and opening XVII/XIX; no uniform observation interval.",
+    "Becerra 1763/1783 and González Esparza June 7/8 discrepancies retained.",
+    "No FamilySearch-derived individual data imported or used to infer later marriage; no dataset download."
+  ],
+  "missing_voices": [
+    "Direct African-born testimony and migration route",
+    "Original freedom instruments, receipts and post-judgment records",
+    "Matched free and enslaved rural household strata",
+    "Independent historical and present-day family links; interview is testimony not verified genealogy"
+  ],
+  "followup_routes": [
+    {
+      "campaign": "X01",
+      "topic": "Comparable household and marriage strata by legal status and gender"
+    },
+    {
+      "campaign": "X03",
+      "topic": "Work, coercion, local markets and unequal opportunities"
+    },
+    {
+      "campaign": "X05",
+      "topic": "Legal agency, jurisdiction and actual implementation"
+    },
+    {
+      "campaign": "X08",
+      "topic": "Named migration and dated cultural links only if independently supported"
+    },
+    {
+      "campaign": "X09",
+      "topic": "Afro-descended voices and gaps in records, without genealogy requirement"
+    }
+  ]
+}

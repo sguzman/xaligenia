@@ -327,7 +327,7 @@
       "group": "Ancestral population dossiers",
       "title": "African and Afro-descended populations",
       "deliverable": "Distinguish origins, forced migration, free and enslaved status, communities and descendants.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -337,7 +337,8 @@
       "substep_status": {
         "A12.1": "complete_bounded_access_test",
         "A12.2": "complete_bounded_claim_extraction",
-        "A12.3": "complete_bounded_counterevidence"
+        "A12.3": "complete_bounded_counterevidence",
+        "A12.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A12/plan.json",
@@ -346,8 +347,11 @@
         "research/ancestral/A12/coverage.csv",
         "research/ancestral/A12/evidence-notes.md",
         "research/ancestral/A12/counterevidence.json",
-        "research/ancestral/A12/counterevidence.md"
-      ]
+        "research/ancestral/A12/counterevidence.md",
+        "research/ancestral/A12/DOSSIER.md",
+        "research/ancestral/A12/audit.json"
+      ],
+      "completion_scope": "Bounded dossier complete; O12 candidate, no established transmission bridge or promoted edge."
     },
     {
       "id": "A13",
@@ -359,7 +363,8 @@
         "G01",
         "G02",
         "G09"
-      ]
+      ],
+      "execution_plan": "research/ancestral/A13/plan.json"
     },
     {
       "id": "A14",

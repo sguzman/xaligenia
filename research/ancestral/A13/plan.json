@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "campaign": "A13",
+  "candidate": "O13",
+  "scope": {
+    "focus": "Manila galleon-era and later Asian/Pacific migration, western New Spain and local cultural transmission, especially contested distillation technology in coastal and southern Jalisco.",
+    "scopes": [
+      {
+        "id": "A13-M",
+        "label": "Pacific migration and trade",
+        "note": "Manila/Acapulco/Colima routes and source-side context; not automatically Jalisco settlement."
+      },
+      {
+        "id": "A13-J",
+        "label": "Jalisco local historical evidence",
+        "note": "Named people, households, labor, attributed colonial labels and locations; do not infer modern ancestry."
+      },
+      {
+        "id": "A13-T",
+        "label": "Western Mexican technology and external comparators",
+        "note": "Separate Jalisco fieldwork, Colima, Asian devices, precontact archaeology and modern experiments."
+      },
+      {
+        "id": "A13-L",
+        "label": "Later migration and living perspectives",
+        "note": "Separate periods; bounded access, no backward projection."
+      }
+    ],
+    "note": "Reuse existing C-000063–066 and C-000103 only as dated context; do not count as new claims. Technical diffusion is not ancestry. Colonial chino labels are not automatically evidence of Chinese or Filipino birthplace."
+  },
+  "steps": [
+    {
+      "id": "A13.1",
+      "task": "Bounded access to galleon-era migration histories, edited local cases and source-side descriptions, current relevant historical scholarship, and competing distillation studies. Search separately for later migration and living voices; record gaps.",
+      "sources": [
+        "S-000136",
+        "S-000137",
+        "S-000138",
+        "S-000139",
+        "S-000140",
+        "S-000165"
+      ],
+      "acceptance": "Precise locators, scope, access and rights; distinguish existing works from new manifestations and source-side from local context; no claim from metadata."
+    },
+    {
+      "id": "A13.2",
+      "task": "Extract dated evidence on migration, occupational networks, household cases, local production and technical practices. Separate precontact archaeology and experimental feasibility from actual documented historical use.",
+      "acceptance": "New claim IDs from C-000112, explicit units, period and source independence, distinct scopes, reuse earlier claims rather than duplicate."
+    },
+    {
+      "id": "A13.3",
+      "task": "Test migration and practice transmission separately; compare Pacific diffusion, local innovation, precontact and European alternatives; seek linked documentary records and independent counterevidence.",
+      "acceptance": "Explicit bridge requirements and negative results; no ancestry inference from artifacts or terminology; no unsupported graph edge."
+    },
+    {
+      "id": "A13.4",
+      "task": "Audit bounded dossier and route remaining gaps to existing campaigns.",
+      "acceptance": "Separate process and formation gates; no manuscript or publication authorization."
+    }
+  ],
+  "stop_rule": "Bounded source retrieval; no purchases, outreach, FamilySearch, restricted imports or indefinite retries.",
+  "rights": "G09 applies; original factual notes and links only; no copying images, source expression or uncleared data."
+}
