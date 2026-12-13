@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "substep": "A08.3",
+  "checks": [
+    {
+      "id": "CE-A08-01",
+      "claim_ids": [
+        "C-000087",
+        "C-000088",
+        "C-000089"
+      ],
+      "source_ids": [
+        "S-000150",
+        "S-000151",
+        "S-000072",
+        "S-000129"
+      ],
+      "hypotheses": [
+        "H01",
+        "H05",
+        "H06"
+      ],
+      "result": "1713 San Sebastián land case includes origin claims differentiating San José and San Sebastián. Goyas reports possible Franciscan mediation; clay access and legal bargaining are contemporaneous incentives. Earlier map and chronicler categories do not fix later identities.",
+      "decision": "Record attributed labels by date and place. No exclusive ethnic polygons, Caxcan/Tecuexe continuity chain or descent assignment."
+    },
+    {
+      "id": "CE-A08-02",
+      "claim_ids": [
+        "C-000087",
+        "C-000088",
+        "C-000089"
+      ],
+      "source_ids": [
+        "S-000129",
+        "S-000133",
+        "S-000151"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H05"
+      ],
+      "result": "Los Altos historical study describes resettlement, labor demand, multilingual contact and dispersed population. Earlier R03 coastal disappearance evidence is contextual only; publisher retry failed. Loss of a pueblo as settlement or corporate entity cannot establish demographic extinction.",
+      "decision": "No extinction inference or archaeological-to-modern ancestry assignment. Specific population trajectories unresolved."
+    },
+    {
+      "id": "CE-A08-03",
+      "claim_ids": [
+        "C-000090",
+        "C-000092",
+        "C-000093"
+      ],
+      "source_ids": [
+        "S-000151",
+        "S-000152",
+        "S-000158",
+        "S-000156"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05",
+        "H06"
+      ],
+      "result": "2007 community statement in edited collection explicitly relates land defense to ancestors and commemoration. Bastos reports revived civic ceremonies from the 1990s and uneven oral knowledge, providing a rival to unchanged-practice transmission. Same Bastos work cluster as earlier interview; community statement distinct speaker. Colonial language evidence is a different locality and era.",
+      "decision": "Respect living Coca self-identification; memory renewal is documented, no uninterrupted colonial-to-modern genealogy or linguistic chain."
+    },
+    {
+      "id": "CE-A08-04",
+      "claim_ids": [
+        "C-000091",
+        "C-000092",
+        "C-000094"
+      ],
+      "source_ids": [
+        "S-000072",
+        "S-000132",
+        "S-000085",
+        "S-000151",
+        "S-000154"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "result": "1713–1718 land case documents material resource and corporate legal disputes; Sayula study abstract identifies overlapping jurisdictions. S-000085 remains indexed only, no new finding. Economic specialization and local institutions can produce comparable territorial strategies without common origin.",
+      "decision": "No unique ethnic economic trait, no pooled regional land history, no direct inheritance mechanism."
+    },
+    {
+      "id": "CE-A08-05",
+      "claim_ids": [
+        "C-000094",
+        "C-000097",
+        "C-000095",
+        "C-000098"
+      ],
+      "source_ids": [
+        "S-000151",
+        "S-000154",
+        "S-000060",
+        "S-000061"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05",
+        "H06"
+      ],
+      "result": "1649 edited Nayari letter is diplomatic self-presentation in Nahuatl; nineteenth-century mission accounts use different intermediaries; 2025 INALI reports distinct language categories. Evidence spans unrelated record genres and lacks an intervening linked chain.",
+      "decision": "Christian diplomatic language not proof of complete assimilation; Nahuatl use not proof of Nahua ancestry. Distinct living languages not projected backward."
+    },
+    {
+      "id": "CE-A08-06",
+      "claim_ids": [
+        "C-000096",
+        "C-000099"
+      ],
+      "source_ids": [
+        "S-000153",
+        "S-000155",
+        "S-000159",
+        "S-000160",
+        "S-000161"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "result": "Named council cooperation is reported by advocacy and ethnographic accounts; 2023 decree records a jointly negotiated legal framework; 2026 Wixárika council statement voices its own demands and reports a review filing. Government plan and decree share consultation provenance; CEMDA and Benciolini may share participants.",
+      "decision": "Dated coalition and public self-expression supported; no common ethnic identity, ancient transmission direction, current litigation status or implementation guarantee."
+    }
+  ],
+  "access": [
+    {
+      "source_id": "S-000072",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/119897593/Las_tierras_de_los_pueblos_de_indios_en_la_Nueva_Galicia_durante_los_siglos_XVI_y_XVII",
+      "locator": "HTML 5–6,28,38,142–150; pp.132–134, notes 80–84",
+      "note": "1713 dispute: claims of Tecuexe San José and Coca San Sebastián origins, resource use and legal category dispute; 1718 ruling reported. AIPJ Tierras y Aguas 2a colección vol.198 exp.13 uninspected. Same work, no new ID."
+    },
+    {
+      "source_id": "S-000085",
+      "outcome": "indexed_only_direct_failed",
+      "url": "https://revistas.uis.edu.co/index.php/anuariohistoria/article/view/14503",
+      "locator": "Indexed abstract",
+      "note": "No full text; no substantive comparative inference from abstract alone."
+    },
+    {
+      "source_id": "S-000129",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/119897591/Asentamientos_y_pueblos_indios_desaparecidos_en_Los_Altos_de_Jalisco_durante_el_virreinato",
+      "locator": "HTML 218–226; pp.43–44, notes 20–24",
+      "note": "Resettlement, labor concentration, contact, language change and dispersed settlement as rival mechanisms; previous PDF inspection retained, no new PDF analyzed."
+    },
+    {
+      "source_id": "S-000132",
+      "outcome": "abstract_read_prior_selected_pages_retained",
+      "url": "https://revistas.uas.edu.mx/index.php/ESCRIPTA/en/article/view/111",
+      "locator": "HTML 36–38,49–64",
+      "note": "Overlapping judicial and administrative jurisdictions; prior selected pages retained; no new PDF analysis."
+    },
+    {
+      "source_id": "S-000133",
+      "outcome": "direct_failed_prior_read_retained",
+      "url": "https://revistas.unal.edu.co/index.php/historelo/article/download/53481/html/311739?inline=1",
+      "locator": "Prior R03.2 HTML 77–90,109–113,135–142",
+      "note": "No new extraction; prior context only."
+    },
+    {
+      "source_id": "S-000156",
+      "outcome": "direct_failed_indexed_only",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S1607-050X2010000300011&script=sci_arttext",
+      "locator": "SciELO HTML and SciELO/Redalyc PDF requests failed",
+      "note": "No claim from indexed excerpts; use separately published edited collection S-000158."
+    },
+    {
+      "source_id": "S-000158",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/168564454/Mezcala_la_memoria_y_el_futuro_La_defensa_de_la_isla_en_el_bicentenario_2012_",
+      "locator": "pp.87–88, 25 November 2007 community statement; pp.104–106, Bastos; HTML 294–299,373–381",
+      "note": "Community statement connects territory, commemoration and ancestors; Bastos notes revival of civic commemorations in 1990s and uneven oral knowledge. Edited collection, not original statement artifact; Bastos overlaps prior interview source."
+    },
+    {
+      "source_id": "S-000159",
+      "outcome": "html_passages_read",
+      "url": "https://www.wixarika.org/es/pronunciamiento-se-interpone-recurso-de-revision-tras-sentencia-en-contra-de-las-concesiones",
+      "locator": "HTML 43–58,60–79; signature/date",
+      "note": "Council articulates territorial and cultural rights and reports filing review 30 March 2026. Direct public organizational voice, not judicial verification or evidence of present case status. No sensitive ritual details retained."
+    },
+    {
+      "source_id": "S-000160",
+      "outcome": "html_passages_read",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5698089",
+      "locator": "HTML 18–19,29–31,71–75,102–118; preamble and articles 1,3–5,7",
+      "note": "Documents legal recognition and commission, and government account of 2022 consultations. Not independent from same consultation process; not proof of implementation, current legal status or historical origin chronology. No sensitive site details retained."
+    },
+    {
+      "source_id": "S-000161",
+      "outcome": "html_passages_read",
+      "url": "https://cemda.org.mx/el-pueblo-nayeri-y-wixarika-continuan-con-la-defensa-de-su-territorio-sagrado-contra-proyecto-hidroelectrico-las-cruces-en-nayarit/",
+      "locator": "HTML 33–43; publication date not visible in inspected text",
+      "note": "Reports joint action by named councils, legal challenge and prior commitments dating to 2011; advocacy account may share participants with ethnographic reporting. Exact publication date not verified, not current dam status."
+    }
+  ],
+  "identity_continuity_tests": [
+    {
+      "scope_id": "I01",
+      "dated_observations": "present",
+      "matched_intervening_records": "not_met",
+      "independent_cross_era_link": "not_met",
+      "alternative_explanations_excluded": "not_met",
+      "continuity_decision": "not_established",
+      "note": "Late colonial map narrative is retrospective; no independent precontact or living link.",
+      "edge_promoted": false
+    },
+    {
+      "scope_id": "I02",
+      "dated_observations": "present",
+      "matched_intervening_records": "not_met",
+      "independent_cross_era_link": "not_met",
+      "alternative_explanations_excluded": "not_met",
+      "continuity_decision": "not_established",
+      "note": "Geographic and population labels differ; no direct Tecuexe self-authored chain.",
+      "edge_promoted": false
+    },
+    {
+      "scope_id": "I03",
+      "dated_observations": "present",
+      "matched_intervening_records": "not_met",
+      "independent_cross_era_link": "not_met",
+      "alternative_explanations_excluded": "not_met",
+      "continuity_decision": "not_established",
+      "note": "Living community self-identification supported separately from colonial origin genealogy; renewed commemoration documented.",
+      "edge_promoted": false
+    },
+    {
+      "scope_id": "I05",
+      "dated_observations": "present",
+      "matched_intervening_records": "not_met",
+      "independent_cross_era_link": "not_met",
+      "alternative_explanations_excluded": "not_met",
+      "continuity_decision": "not_established",
+      "note": "Dated community voice and historical mission evidence; no uninterrupted practice chain.",
+      "edge_promoted": false
+    },
+    {
+      "scope_id": "I06",
+      "dated_observations": "present",
+      "matched_intervening_records": "not_met",
+      "independent_cross_era_link": "not_met",
+      "alternative_explanations_excluded": "not_met",
+      "continuity_decision": "not_established",
+      "note": "Edited 1649 diplomatic voice, modern language and coalition evidence; no linked intervening series.",
+      "edge_promoted": false
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "No matched intergenerational or migration chain."
+    },
+    {
+      "id": "H02",
+      "assessment": "Corporate land law, mission institutions and current legal frameworks materially structure behavior."
+    },
+    {
+      "id": "H03",
+      "assessment": "Resource access, labor demand and geography remain viable alternatives."
+    },
+    {
+      "id": "H04",
+      "assessment": "Class, legal status and role within community not controlled."
+    },
+    {
+      "id": "H05",
+      "assessment": "Colonial labels, advocacy, diplomatic self-presentation, shared consultation provenance and genre selection constrain inference."
+    },
+    {
+      "id": "H06",
+      "assessment": "Renewed commemoration and adaptive institutional strategies supported as alternatives to unchanged inheritance."
+    }
+  ],
+  "missing_voices": [
+    "Direct Tecuexe historical self-description and independently dated Caxcan record",
+    "Original Teocaltiche map, Nayari manuscript and AIPJ land file",
+    "Independent Naayeri-authored text (CEMDA report not direct)",
+    "Matched intervening community-level records; gender, class and household variation"
+  ],
+  "decision": "O08 remains candidate; five separate community scopes; no unvalidated graph edge, no assertion of extinction or ancestry from artifacts, no publication authorization.",
+  "new_claim_ids": [],
+  "new_sources": [
+    "S-000158",
+    "S-000159",
+    "S-000160",
+    "S-000161"
+  ]
+}

@@ -2004,7 +2004,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed passage on communal land categories and Analco/Mexicaltzingo boundary; original documents not consulted."
+      "notes": "Indexed passage on communal land categories and Analco/Mexicaltzingo boundary; original documents not consulted. A08.3: html_passages_read; no original file or reproduction clearance."
     },
     {
       "source_id": "S-000073",
@@ -3461,7 +3461,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Goyas PDF pp.43–44,50 image checked; original sources not inspected."
+      "notes": "Goyas PDF pp.43–44,50 image checked; original sources not inspected. A08.3: html_passages_read; no original file or reproduction clearance."
     },
     {
       "source_id": "S-000130",
@@ -3535,7 +3535,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Printed p.147 image checked, pp.149–151 parsed. Distinct legal norms and overlapping jurisdiction; archive references on p.150 notes 3–4; no original law or land file inspected. Publisher PDF retry failed; alternate HTML text lines 99–159 read; prior R03.1 p.147 image check retained. Same work, not new source ID."
+      "notes": "Printed p.147 image checked, pp.149–151 parsed. Distinct legal norms and overlapping jurisdiction; archive references on p.150 notes 3–4; no original law or land file inspected. Publisher PDF retry failed; alternate HTML text lines 99–159 read; prior R03.1 p.147 image check retained. Same work, not new source ID. A08.3: abstract_read_prior_selected_pages_retained; no original file or reproduction clearance."
     },
     {
       "source_id": "S-000133",
@@ -4165,6 +4165,106 @@
         "relicense_third_party_material"
       ],
       "notes": "Direct retrieval failed; useful institutional recognition lead, not verified current legal status. No extraction."
+    },
+    {
+      "source_id": "S-000158",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights and community permissions before reproduction; exclude sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Community statement connects territory, commemoration and ancestors; Bastos notes revival of civic commemorations in 1990s and uneven oral knowledge. Edited collection, not original statement artifact; Bastos overlaps prior interview source."
+    },
+    {
+      "source_id": "S-000159",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights and community permissions before reproduction; exclude sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Council articulates territorial and cultural rights and reports filing review 30 March 2026. Direct public organizational voice, not judicial verification or evidence of present case status. No sensitive ritual details retained."
+    },
+    {
+      "source_id": "S-000160",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights and community permissions before reproduction; exclude sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Documents legal recognition and commission, and government account of 2022 consultations. Not independent from same consultation process; not proof of implementation, current legal status or historical origin chronology. No sensitive site details retained."
+    },
+    {
+      "source_id": "S-000161",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights and community permissions before reproduction; exclude sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports joint action by named councils, legal challenge and prior commitments dating to 2011; advocacy account may share participants with ethnographic reporting. Exact publication date not verified, not current dam status."
     }
   ]
 }

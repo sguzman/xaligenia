@@ -93,7 +93,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-01; CE-A08-02; see counterevidence.json",
       "limitations": [
         "Retrospective narrative; caption 1584 versus prose circa 1585; no direct map inspection or validation of precontact chronology."
       ],
@@ -140,7 +140,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-01; CE-A08-02; see counterevidence.json",
       "limitations": [
         "Colonial chroniclers and Baus-dependent interpretation; no native-language identification or exact ethnic border."
       ],
@@ -186,7 +186,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-01; CE-A08-02; see counterevidence.json",
       "limitations": [
         "Different authors, periods and administrative units; no exclusive assignment or direct self-identification."
       ],
@@ -231,7 +231,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-03; see counterevidence.json",
       "limitations": [
         "Not a population count or proof of later identity."
       ],
@@ -277,7 +277,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-04; see counterevidence.json",
       "limitations": [
         "Selected colonial observations, not an occupational generalization to all Coca communities."
       ],
@@ -324,7 +324,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-03; CE-A08-04; see counterevidence.json",
       "limitations": [
         "Mediated interview; no assembly minutes or inheritance files inspected."
       ],
@@ -370,7 +370,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-03; see counterevidence.json",
       "limitations": [
         "Exact language loss date uncertain; no continuous genealogy or present legal status established."
       ],
@@ -417,7 +417,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-04; CE-A08-05; see counterevidence.json",
       "limitations": [
         "Selected ecclesiastical reports filtered through scholarship; no claim of unchanged ritual or uniform practice."
       ],
@@ -462,7 +462,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-05; see counterevidence.json",
       "limitations": [
         "Speakers not total ethnic population; census not independently inspected."
       ],
@@ -507,7 +507,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-06; see counterevidence.json",
       "limitations": [
         "Joint institutional account; not independent testimony from each group or proof of policy outcomes."
       ],
@@ -554,7 +554,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-05; see counterevidence.json",
       "limitations": [
         "Selected edited transcription and translation, not archival original; diplomatic self-presentation does not independently establish royal appointment."
       ],
@@ -599,7 +599,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-05; see counterevidence.json",
       "limitations": [
         "Speakers not total ethnic population. Older risk classification uses older categories. Female counts conflict (16,981 vs 16,891), excluded."
       ],
@@ -645,7 +645,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A08.3",
+      "counterevidence_search": "CE-A08-06; see counterevidence.json",
       "limitations": [
         "Dated reported coalition, not current dam status or universal consensus; sensitive ritual specifics excluded."
       ],
