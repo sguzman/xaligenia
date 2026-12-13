@@ -24,6 +24,33 @@
       "genre": "historical demographic study",
       "cluster": "Becerra-earlier-Jalostotitlan-archives",
       "note": "Printed p.8 image checked; same scholar as S-000123, underlying 1655 record distinct from 1783 census but independence across studies not assumed."
+    },
+    "S-000093": {
+      "url": "https://www.intersticiossociales.com/index.php/is/article/download/281/pdf/1388",
+      "level": "secondary_passage",
+      "genre": "ethnography and mobility analysis",
+      "cluster": "Arias-mobility",
+      "note": "Arias PDF pp.103,128 image checked; abstract also inspected. PDF issue front matter restricts commercial reproduction; no copying.",
+      "language": "Spanish",
+      "author": "Patricia Arias"
+    },
+    "S-000098": {
+      "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+      "level": "secondary_passage",
+      "genre": "ethnography and published interview excerpts",
+      "cluster": "Hernandez-Arandas",
+      "note": "Hernández-López PDF pp.78,82–83 image checked; interviews and author interpretation separated; no copied quotations or interview identifiers in claim ledger.",
+      "language": "Spanish",
+      "author": "Rafael Alonso Hernández-López"
+    },
+    "S-000129": {
+      "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/405/383/",
+      "level": "secondary_passage",
+      "genre": "historical geography and land-grant study",
+      "cluster": "Goyas-land-grants",
+      "note": "Goyas PDF pp.43–44,50 image checked; original sources not inspected.",
+      "language": "Spanish",
+      "author": "Ramón Goyas Mejía"
     }
   },
   "claims": [
@@ -58,7 +85,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-02; see counterevidence.json",
       "limitations": [
         "Not complete parish coverage; missing three pueblos."
       ],
@@ -96,7 +123,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-02; see counterevidence.json",
       "limitations": [
         "Rounded published shares, no inferred integer counts; historical classifications, not ancestry."
       ],
@@ -134,7 +161,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3 contextual review; no independent claim-specific counterevidence located.",
       "limitations": [
         "Same denominators as previous claim; no significance test or independent replication."
       ],
@@ -172,7 +199,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-02; see counterevidence.json",
       "limitations": [
         "Co-residence is not extended kinship strength; partial census."
       ],
@@ -211,7 +238,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-07; see counterevidence.json",
       "limitations": [
         "Selected case, not prevalence; no inferred motives."
       ],
@@ -250,7 +277,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3 contextual review; no independent claim-specific counterevidence located.",
       "limitations": [
         "Selected census case; no land title checked."
       ],
@@ -290,7 +317,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-03, CE-R02-04; see counterevidence.json",
       "limitations": [
         "Compadrazgo does not imply equality or voluntary labor; original registers unread."
       ],
@@ -328,7 +355,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-03; see counterevidence.json",
       "limitations": [
         "Classification change, not biological ancestry change; reason unknown."
       ],
@@ -367,7 +394,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-02; see counterevidence.json",
       "limitations": [
         "Selected legal-status group; not all enslaved people or households."
       ],
@@ -407,7 +434,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-03; see counterevidence.json",
       "limitations": [
         "Separate residence does not imply ownership or freedom; some kinship inferred."
       ],
@@ -447,7 +474,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-03; see counterevidence.json",
       "limitations": [
         "No individual motives or ancestry inferred."
       ],
@@ -486,7 +513,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-07; see counterevidence.json",
       "limitations": [
         "Researcher's kinship-based definition may include servants and enslaved residents; not physical solitude."
       ],
@@ -525,7 +552,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-03; see counterevidence.json",
       "limitations": [
         "Historian's earliest located local mention, not first arrival; original record uninspected."
       ],
@@ -567,7 +594,7 @@
         "H04",
         "H06"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-01; see counterevidence.json",
       "limitations": [
         "No matched origin/destination households or migration chain independently verified."
       ],
@@ -611,7 +638,7 @@
         "H04",
         "H06"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-01, CE-R02-04; see counterevidence.json",
       "limitations": [
         "Author's model; avoid universal landholding, religious or equestrian claims."
       ],
@@ -652,12 +679,269 @@
         "H04",
         "H06"
       ],
-      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "counterevidence_search": "R02.3: CE-R02-01; see counterevidence.json",
       "limitations": [
         "No quantified contribution or validated continuity; specific origins and later resistance hypotheses require independent checks."
       ],
       "status": "candidate",
       "confidence_rationale": "Author's hypothesis recorded, not established by independent evidence."
+    },
+    {
+      "id": "C-000037",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Goyas reports the establishment of San Juan de la Laguna in 1570 and official congregation of San Francisco del Rincón in 1607, interpreting settlement concentration partly in relation to labor demand.",
+      "scope": {
+        "place": "Lagos region and San Francisco del Rincón",
+        "date_range": "1570–1607",
+        "actors": "Indigenous settlements and colonial authorities",
+        "comparison_context": "colonial geographic comparison"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000129",
+          "locator": "printed p./pp. 43, notes 20–21",
+          "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/405/383/",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and land-grant study",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-land-grants",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-01, CE-R02-05; see counterevidence.json",
+      "limitations": [
+        "Dates depend on cited Gerhard and visitation records; causal interpretation attributed; original evidence unread."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
+    },
+    {
+      "id": "C-000038",
+      "claim_type": "observed_practice",
+      "statement": "Land-grant evidence discussed by Goyas indicates that former Indigenous settlements could become estate sites retaining their earlier names; examples include Jala and Ostatlán.",
+      "scope": {
+        "place": "Jala and Ostatlán",
+        "date_range": "1644–1717",
+        "actors": "settlements, landholders and authorities",
+        "comparison_context": "colonial geographic comparison"
+      },
+      "dimension_ids": [
+        "D01",
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000129",
+          "locator": "printed p./pp. 50, notes 45,48",
+          "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/405/383/",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and land-grant study",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-land-grants",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-01, CE-R02-05; see counterevidence.json",
+      "limitations": [
+        "Toponymic persistence is not population continuity; precise geolocation and original AIPJ files unverified."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
+    },
+    {
+      "id": "C-000039",
+      "claim_type": "observed_practice",
+      "statement": "The ethnographer describes return visits during local festivities accompanied by modified cars, US-associated dress and English-language music.",
+      "scope": {
+        "place": "Arandas",
+        "date_range": "fieldwork context around 2009–2010; published 2013",
+        "actors": "returning young migrants and residents",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "dimension_ids": [
+        "D06",
+        "D10",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000098",
+          "locator": "printed p./pp. 78, left column",
+          "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and published interview excerpts",
+          "author_or_speaker": "Rafael Alonso Hernández-López",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Arandas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-06; see counterevidence.json",
+      "limitations": [
+        "Qualitative observation; no representative frequency or precise date for every event; not evidence about colonial origins."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
+    },
+    {
+      "id": "C-000040",
+      "claim_type": "attributed_perception",
+      "statement": "A local interviewee negatively generalized about migrant workers' drinking; the author contrasts such judgments with the social treatment of local youth.",
+      "scope": {
+        "place": "Arandas",
+        "date_range": "2010",
+        "actors": "one local interviewee commenting on migrants",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "dimension_ids": [
+        "D14",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000098",
+          "locator": "printed p./pp. 82, left column and interview dated 2010",
+          "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and published interview excerpts",
+          "author_or_speaker": "Rafael Alonso Hernández-López",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Arandas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-06; see counterevidence.json",
+      "limitations": [
+        "An attributed prejudicial characterization, not a factual statement about migrants or all locals; interviewer context and sample limits; no public graph promotion."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
+    },
+    {
+      "id": "C-000041",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Arias reports a shift toward shorter-distance mobility within the region and neighboring states while households often retained their residence in origin communities; study draws on 120 women's life histories.",
+      "scope": {
+        "place": "Los Altos",
+        "date_range": "1995–2016; fieldwork 2014–2016",
+        "actors": "households in ethnographic study",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000093",
+          "locator": "printed p./pp. 103; abstract p.101",
+          "url": "https://www.intersticiossociales.com/index.php/is/article/download/281/pdf/1388",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and mobility analysis",
+          "author_or_speaker": "Patricia Arias",
+          "original_language": "Spanish",
+          "independence_cluster": "Arias-mobility",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-06; see counterevidence.json",
+      "limitations": [
+        "Author's bounded interpretation; qualitative sample is not a regional census; no extrapolation after 2016."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
+    },
+    {
+      "id": "C-000042",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Arias identifies increasingly important female earnings and mobility as changes to the male-provider model.",
+      "scope": {
+        "place": "Los Altos",
+        "date_range": "study period ending 2016",
+        "actors": "women and households",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000093",
+          "locator": "printed p./pp. 128, concluding paragraph",
+          "url": "https://www.intersticiossociales.com/index.php/is/article/download/281/pdf/1388",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and mobility analysis",
+          "author_or_speaker": "Patricia Arias",
+          "original_language": "Spanish",
+          "independence_cluster": "Arias-mobility",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3: CE-R02-06, CE-R02-07; see counterevidence.json",
+      "limitations": [
+        "Not a universal statement about households or an inference about earlier centuries."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected printed page image checked; status refers to the bounded report, not independent verification or population-wide conclusion."
     }
   ],
   "coverage": [
@@ -669,16 +953,18 @@
         "C-000025",
         "C-000030",
         "C-000031",
-        "C-000032"
+        "C-000032",
+        "C-000038"
       ],
       "core_claim_ids": [
         "C-000025",
         "C-000030",
         "C-000031",
-        "C-000032"
+        "C-000032",
+        "C-000038"
       ],
       "lead_source_ids": [],
-      "limitations": "Local documented reports, not regional norms."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D02",
@@ -704,7 +990,7 @@
         "C-000031"
       ],
       "lead_source_ids": [],
-      "limitations": "Local documented reports, not regional norms."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D04",
@@ -724,7 +1010,9 @@
         "C-000031",
         "C-000032",
         "C-000033",
-        "C-000034"
+        "C-000034",
+        "C-000041",
+        "C-000042"
       ],
       "core_claim_ids": [
         "C-000021",
@@ -739,10 +1027,12 @@
         "C-000030",
         "C-000031",
         "C-000032",
-        "C-000033"
+        "C-000033",
+        "C-000041",
+        "C-000042"
       ],
       "lead_source_ids": [],
-      "limitations": "Local documented reports, not regional norms."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D05",
@@ -761,16 +1051,18 @@
       "status": "bounded_observation",
       "claim_ids": [
         "C-000027",
-        "C-000035"
+        "C-000035",
+        "C-000039"
       ],
       "core_claim_ids": [
-        "C-000027"
+        "C-000027",
+        "C-000039"
       ],
       "lead_source_ids": [
         "S-000075",
         "S-000121"
       ],
-      "limitations": "Local documented reports, not regional norms."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D07",
@@ -780,26 +1072,40 @@
         "C-000026",
         "C-000027",
         "C-000033",
-        "C-000035"
+        "C-000035",
+        "C-000037",
+        "C-000038",
+        "C-000041",
+        "C-000042"
       ],
       "core_claim_ids": [
         "C-000026",
         "C-000027",
-        "C-000033"
+        "C-000033",
+        "C-000037",
+        "C-000038",
+        "C-000041",
+        "C-000042"
       ],
       "lead_source_ids": [
         "S-000097"
       ],
-      "limitations": "Local documented reports, not regional norms."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D08",
       "label": "Authority and honor",
-      "status": "not_searched",
-      "claim_ids": [],
-      "core_claim_ids": [],
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000037",
+        "C-000040"
+      ],
+      "core_claim_ids": [
+        "C-000037",
+        "C-000040"
+      ],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D09",
@@ -813,15 +1119,18 @@
     {
       "dimension_id": "D10",
       "label": "Aesthetics and recreation",
-      "status": "lead_only",
+      "status": "bounded_observation",
       "claim_ids": [
-        "C-000035"
+        "C-000035",
+        "C-000039"
       ],
-      "core_claim_ids": [],
+      "core_claim_ids": [
+        "C-000039"
+      ],
       "lead_source_ids": [
         "S-000126"
       ],
-      "limitations": "Hypothesis or discovery lead only."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D11",
@@ -853,26 +1162,41 @@
     {
       "dimension_id": "D14",
       "label": "Outsider perception",
-      "status": "not_searched",
-      "claim_ids": [],
-      "core_claim_ids": [],
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000040"
+      ],
+      "core_claim_ids": [
+        "C-000040"
+      ],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     },
     {
       "dimension_id": "D15",
       "label": "Transmission and change",
-      "status": "lead_only",
+      "status": "bounded_observation",
       "claim_ids": [
         "C-000034",
         "C-000035",
-        "C-000036"
+        "C-000036",
+        "C-000037",
+        "C-000038",
+        "C-000039",
+        "C-000041",
+        "C-000042"
       ],
-      "core_claim_ids": [],
+      "core_claim_ids": [
+        "C-000037",
+        "C-000038",
+        "C-000039",
+        "C-000041",
+        "C-000042"
+      ],
       "lead_source_ids": [
         "S-000126"
       ],
-      "limitations": "Hypothesis or discovery lead only."
+      "limitations": "Bounded reports; modern and colonial evidence distinguished; no regional norm or ancestry inference."
     }
   ],
   "numerical_observations": [

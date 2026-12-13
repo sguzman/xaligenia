@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "substep": "R02.3",
+  "checks": [
+    {
+      "id": "CE-R02-01",
+      "claim_ids": [
+        "C-000034",
+        "C-000035",
+        "C-000036",
+        "C-000037",
+        "C-000038"
+      ],
+      "source_ids": [
+        "S-000126",
+        "S-000129",
+        "S-000130"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H06"
+      ],
+      "result": "Castilian origins remain unverified. Search surfaced Fábregas's own interview and collaboration with Tomé (indexed only); no independently matched Spanish origin and Mexican destination record. Goyas's distinct land-grant evidence supplies a settlement-displacement and labor mechanism, not a refutation of some Castilian migration.",
+      "decision": "No ancestral transmission edge; keep C-000034–036 candidate."
+    },
+    {
+      "id": "CE-R02-02",
+      "claim_ids": [
+        "C-000021",
+        "C-000022",
+        "C-000024",
+        "C-000029"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000127"
+      ],
+      "hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "result": "Household co-residence and broader kinship network are different units. Similar simple-family proportions do not establish common ancestry or identical values. Missing Indigenous enumeration and legal-status variation preclude representative regional estimate.",
+      "decision": "Retain descriptive local data; no regional generalization."
+    },
+    {
+      "id": "CE-R02-03",
+      "claim_ids": [
+        "C-000027",
+        "C-000028",
+        "C-000030",
+        "C-000031",
+        "C-000033"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000127",
+        "S-000129"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Cross-status godparent ties, mixed-status households, mutable recorded classifications and Indigenous settlement changes complicate an exclusively Spanish social model. Distinct source contexts and times; no genetic estimate.",
+      "decision": "Preserve diversity evidence; no universal endogamy claim."
+    },
+    {
+      "id": "CE-R02-04",
+      "claim_ids": [
+        "C-000027",
+        "C-000035"
+      ],
+      "r01_claim_ids": [
+        "C-000004",
+        "C-000005",
+        "C-000010"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000126",
+        "S-000070",
+        "S-000075"
+      ],
+      "hypotheses": [
+        "H02",
+        "H06"
+      ],
+      "result": "Both pilot regions have Catholic institutional participation, but baptismal ties and confraternity spending are different units and dates. Los Altos parish comparison remains indexed-only.",
+      "decision": "No demonstrated unique regional devotion or matched household contrast."
+    },
+    {
+      "id": "CE-R02-05",
+      "claim_ids": [
+        "C-000037",
+        "C-000038"
+      ],
+      "r01_claim_ids": [
+        "C-000012",
+        "C-000013"
+      ],
+      "source_ids": [
+        "S-000129",
+        "S-000074"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04"
+      ],
+      "result": "Agricultural labor and settlement organization link the two investigations; land transfers and wheat labor assignments are different evidence, so shared mechanisms plausible but not matched causal tests.",
+      "decision": "No economic causality or regional boundary inferred."
+    },
+    {
+      "id": "CE-R02-06",
+      "claim_ids": [
+        "C-000039",
+        "C-000040",
+        "C-000041",
+        "C-000042"
+      ],
+      "source_ids": [
+        "S-000098",
+        "S-000093",
+        "S-000105",
+        "S-000099",
+        "S-000094"
+      ],
+      "hypotheses": [
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Modern studies reveal distinct flows into and out of Los Altos and changing work and identity; Arias alternate manifestation is not independent. Employer article direct access failed; Bracero portal accessible, no individual interviews read.",
+      "decision": "Modern context only; no continuous colonial-to-modern chain."
+    },
+    {
+      "id": "CE-R02-07",
+      "claim_ids": [
+        "C-000025",
+        "C-000032",
+        "C-000042"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000093",
+        "S-000097"
+      ],
+      "hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "result": "Women and household diversity visible in different periods, but not a matched sample. Women's work article previously inaccessible; no current additional evidence adopted.",
+      "decision": "Do not impose male ranchero archetype or infer continuous gender roles."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "Not established: no paired origin/destination or intergenerational records."
+    },
+    {
+      "id": "H02",
+      "assessment": "Plausible: shared parishes, land and labor institutions; no matched causal test."
+    },
+    {
+      "id": "H03",
+      "assessment": "Plausible: frontier production and changing labor opportunities; no quantified attribution."
+    },
+    {
+      "id": "H04",
+      "assessment": "Material alternative: legal status, class, gender, work and household differences."
+    },
+    {
+      "id": "H05",
+      "assessment": "Material alternative: census omissions, category changes, interview selection and retrospective accounts."
+    },
+    {
+      "id": "H06",
+      "assessment": "Plausible; modern return visits show cultural contact, not a demonstrated ancestral chain."
+    }
+  ],
+  "missing_voices": [
+    "Indigenous corporate communities omitted from 1783 census",
+    "enslaved people speaking in their own words",
+    "ordinary women and children across colonial localities",
+    "migrant workers' own accounts and reciprocal perceptions",
+    "matched Spanish origin households and Mexican destination records"
+  ],
+  "access": {
+    "read": [
+      "S-000093",
+      "S-000098",
+      "S-000129"
+    ],
+    "pdf_pages_checked": 8,
+    "failed": [
+      "S-000130",
+      "S-000099"
+    ],
+    "portal_only": [
+      "S-000094"
+    ],
+    "note": "Selected pages only; no primary manuscripts, no individual Bracero interviews or item clearance. Search result for same-author Fábregas interview not independent."
+  },
+  "formation_decision": "F02 remains candidate; no validated ancestry, regional distinctiveness or long-term transmission chain."
+}

@@ -23,3 +23,7 @@ R02.2: extract dated claims beginning C-000021, separate census-derived househol
 ## R02.2 — Evidence extraction
 
 See [claim ledger](claims.json), [household observations](household-observations.csv), [coverage](coverage.csv) and [evidence notes](evidence-notes.md). Sixteen claims, including three author hypotheses. R02.3 next; no original records or item clearance.
+
+## R02.3 — Comparative investigation
+
+See [comparison log](counterevidence.json) and [notes](counterevidence.md). Six added bounded reports, seven checks, no validated Castilian transmission chain. R02.4 next.

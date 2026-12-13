@@ -371,8 +371,8 @@
       "substep_status": {
         "R02.1": "complete_bounded_access_test",
         "R02.2": "complete_bounded_claim_extraction",
-        "R02.3": "next",
-        "R02.4": "queued"
+        "R02.3": "complete_bounded_counterevidence",
+        "R02.4": "next"
       },
       "outputs": [
         "research/regions/R02/plan.json",
@@ -381,7 +381,9 @@
         "research/regions/R02/claims.json",
         "research/regions/R02/coverage.csv",
         "research/regions/R02/household-observations.csv",
-        "research/regions/R02/evidence-notes.md"
+        "research/regions/R02/evidence-notes.md",
+        "research/regions/R02/counterevidence.json",
+        "research/regions/R02/counterevidence.md"
       ]
     },
     {

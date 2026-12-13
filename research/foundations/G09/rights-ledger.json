@@ -2535,7 +2535,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "abstract_read",
+      "access_status": "pdf_selected_pages_image_checked",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -2552,7 +2552,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract lines 39–41 reports 1995–2016 change to local/regional mobility with households remaining in communities of origin; author interpretation not current universal claim."
+      "notes": "Arias PDF pp.103,128 image checked; abstract also inspected. PDF issue front matter restricts commercial reproduction; no copying."
     },
     {
       "source_id": "S-000094",
@@ -2665,7 +2665,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "indexed_passage_only",
+      "access_status": "pdf_selected_pages_image_checked",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -2682,7 +2682,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed context on land inheritance and internal migration; no timeless family or ethnic characterization adopted."
+      "notes": "Hernández-López PDF pp.78,82–83 image checked; interviews and author interpretation separated; no copied quotations or interview identifiers in claim ledger."
     },
     {
       "source_id": "S-000099",
@@ -3440,6 +3440,50 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ]
+    },
+    {
+      "source_id": "S-000129",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_pages_image_checked",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original record access and rights before reproduction",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Goyas PDF pp.43–44,50 image checked; original sources not inspected."
+    },
+    {
+      "source_id": "S-000130",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "indexed_direct_failed",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original record access and rights before reproduction",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passage distinguishes comparison from a single-origin thesis. Direct retrieval failed; exact title and full context pending; collaboration with Fábregas, not independent genealogical validation."
     }
   ]
 }

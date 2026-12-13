@@ -2201,7 +2201,7 @@
       "url": "https://www.intersticiossociales.com/index.php/is/article/view/281",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
-      "access_status": "abstract_read",
+      "access_status": "pdf_selected_pages_image_checked",
       "access_basis": "G07 web search and selected HTML retrieval; PDF results are leads only",
       "campaigns": [
         "G07",
@@ -2216,7 +2216,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Abstract lines 39–41 reports 1995–2016 change to local/regional mobility with households remaining in communities of origin; author interpretation not current universal claim.",
+      "notes": "Arias PDF pp.103,128 image checked; abstract also inspected. PDF issue front matter restricts commercial reproduction; no copying.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -2318,7 +2318,7 @@
       "url": "https://www.scielo.org.mx/scielo.php?pid=S1665-80272013000100006&script=sci_arttext",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
-      "access_status": "indexed_passage_only",
+      "access_status": "pdf_selected_pages_image_checked",
       "access_basis": "G07 web search and selected HTML retrieval; PDF results are leads only",
       "campaigns": [
         "G07",
@@ -2334,7 +2334,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Indexed context on land inheritance and internal migration; no timeless family or ethnic characterization adopted.",
+      "notes": "Hernández-López PDF pp.78,82–83 image checked; interviews and author interpretation separated; no copied quotations or interview identifiers in claim ledger.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -2992,6 +2992,47 @@
       "rights_status": "R02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
       "claim_extraction_status": "pending_R02.2"
+    },
+    {
+      "id": "S-000129",
+      "citation": "Ramón Goyas Mejía, Asentamientos y pueblos indios desaparecidos en Los Altos de Jalisco durante el virreinato, Signos Históricos 15(30), 2013, 32–63",
+      "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/405/383/",
+      "access_status": "pdf_selected_pages_image_checked",
+      "notes": "Goyas PDF pp.43–44,50 image checked; original sources not inspected.",
+      "campaigns": [
+        "R02",
+        "R03",
+        "A08",
+        "G04",
+        "X03",
+        "X08"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R02.3 targeted web research",
+      "license": null,
+      "allowed_uses": "Original limited factual observations and links only",
+      "rights_status": "R02_limited_facts_only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000130",
+      "citation": "Pedro Tomé Martín, comparative research on Los Altos and Sierra de Ávila, indexed passage p.136",
+      "url": "https://dra.revistas.csic.es/index.php/dra/article/download/49/50Pedro",
+      "access_status": "indexed_direct_failed",
+      "notes": "Indexed passage distinguishes comparison from a single-origin thesis. Direct retrieval failed; exact title and full context pending; collaboration with Fábregas, not independent genealogical validation.",
+      "campaigns": [
+        "R02",
+        "A01",
+        "X08"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R02.3 targeted web research",
+      "license": null,
+      "allowed_uses": "Original limited factual observations and links only",
+      "rights_status": "R02_limited_facts_only",
+      "claim_extraction_status": "lead_only"
     }
   ]
 }
