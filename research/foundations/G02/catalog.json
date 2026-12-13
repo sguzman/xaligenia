@@ -984,7 +984,8 @@
         "A01",
         "A03",
         "R01",
-        "R04"
+        "R04",
+        "A02"
       ],
       "locator": null,
       "rights_holder": null,
@@ -992,7 +993,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual observations and links; no third-party files or geometry",
       "rights_status": "G04_limited_facts_only",
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1: Jesús Gómez Serrano, abstract and introduction HTML lines 50–101 read; later find calls failed; no new provincial counts extracted. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read. A01.1: Prior alternate passage retained; 178/179 inconsistency and elite scope; no new count. Locator: Direct failed; prior A03 pp.21–24,27–29 A01.2 selected passages reopened; see claims.json for locators and bounded observations.",
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1: Jesús Gómez Serrano, abstract and introduction HTML lines 50–101 read; later find calls failed; no new provincial counts extracted. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read. A01.1: Prior alternate passage retained; 178/179 inconsistency and elite scope; no new count. Locator: Direct failed; prior A03 pp.21–24,27–29 A01.2 selected passages reopened; see claims.json for locators and bounded observations. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -4271,8 +4272,8 @@
       "license": null,
       "rights_status": "A02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Brozas 1754 and 1787 household enumeration, 1829 occupation comparison route; six household classifications, tax head may not reflect all social relations. Parsed table 1 gives 879 nuclear households (72.6%) and 1045 (75.5%) respectively; recheck denominators and OCR before extraction. Published date and collection not confirmed. No original fiscal or parish record inspected.",
-      "claim_extraction_status": "not_started"
+      "notes": "Brozas 1754 and 1787 household enumeration, 1829 occupation comparison route; six household classifications, tax head may not reflect all social relations. Parsed table 1 gives 879 nuclear households (72.6%) and 1045 (75.5%) respectively; recheck denominators and OCR before extraction. Published date and collection not confirmed. No original fiscal or parish record inspected. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000195",
@@ -4290,8 +4291,8 @@
       "license": null,
       "rights_status": "A02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Cáceres–Trujillo scope, warns against generalizing regional solidarity; 1559 letters from Pérez brothers in Puebla to Francisco Gutiérrez in Cáceres, 1562 Garciaz family correspondence. Otte-derived letter chain explicitly referenced, AGI Indif. Gen. 2049; not independent of Otte. Diego García de Valverde appointed to Guadalajara presidency but reportedly died before assuming it; appointment is not residence. No original letters inspected; Puebla and Peru not Jalisco.",
-      "claim_extraction_status": "not_started"
+      "notes": "Cáceres–Trujillo scope, warns against generalizing regional solidarity; 1559 letters from Pérez brothers in Puebla to Francisco Gutiérrez in Cáceres, 1562 Garciaz family correspondence. Otte-derived letter chain explicitly referenced, AGI Indif. Gen. 2049; not independent of Otte. Diego García de Valverde appointed to Guadalajara presidency but reportedly died before assuming it; appointment is not residence. No original letters inspected; Puebla and Peru not Jalisco. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000196",
@@ -4309,8 +4310,8 @@
       "license": null,
       "rights_status": "A02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "301 documents, 281 distinct individuals linked to America; 47 matched passenger lists, 193 absent, 41 indeterminate. OCR reports 193 as 60% although 193/281 is 68.7%; preserve discrepancy pending image/edition check. 1596 Camargo travel contracts for Juan de Paredes and Alonso Jiménez de Santillán, no arrival proven. 63 notarial bundles and 14 offices reported. Author cautions on identity and residence linkage. Original protocols uninspected; parsed text noisy.",
-      "claim_extraction_status": "not_started"
+      "notes": "301 documents, 281 distinct individuals linked to America; 47 matched passenger lists, 193 absent, 41 indeterminate. OCR reports 193 as 60% although 193/281 is 68.7%; preserve discrepancy pending image/edition check. 1596 Camargo travel contracts for Juan de Paredes and Alonso Jiménez de Santillán, no arrival proven. 63 notarial bundles and 14 offices reported. Author cautions on identity and residence linkage. Original protocols uninspected; parsed text noisy. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000197",
@@ -4328,8 +4329,8 @@
       "license": null,
       "rights_status": "A02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Selected passenger catalogue vol.III (1539–1559), three southern Badajoz localities. Visually checked named entries Luis Méndez, Francisco Mexía and Francisco Rodríguez bound for Mexico/New Spain; distinctions between lone traveller, servant accompanying employer, spouse and children. Licence records do not prove embarkation, arrival or Jalisco residence. No primary item inspected.",
-      "claim_extraction_status": "not_started"
+      "notes": "Selected passenger catalogue vol.III (1539–1559), three southern Badajoz localities. Visually checked named entries Luis Méndez, Francisco Mexía and Francisco Rodríguez bound for Mexico/New Spain; distinctions between lone traveller, servant accompanying employer, spouse and children. Licence records do not prove embarkation, arrival or Jalisco residence. No primary item inspected. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000198",
@@ -4347,8 +4348,8 @@
       "license": null,
       "rights_status": "A02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Reports 63 settlers at Atemajac in 1542, six classified as extremeños; origin categories sum to 63, but precise primary enumeration and unit not established by inspected passage. This is secondary reported founding cohort, not entire population, no named migration or cultural bridge. Parent chapter related to S-000007 and S-000040; not independent source chain.",
-      "claim_extraction_status": "not_started"
+      "notes": "Reports 63 settlers at Atemajac in 1542, six classified as extremeños; origin categories sum to 63, but precise primary enumeration and unit not established by inspected passage. This is secondary reported founding cohort, not entire population, no named migration or cultural bridge. Parent chapter related to S-000007 and S-000040; not independent source chain. A02.2 selected passages reopened; exact locators in claims.json; original records uninspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000199",

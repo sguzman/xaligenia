@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "campaign": "A02",
+  "substep": "A02.2",
+  "as_of": "2026-12-13",
+  "scope_definitions": {
+    "A02-O": "Brozas origin-side enumerations",
+    "A02-M": "Extremaduran migration, correspondence, contracts and external destinations",
+    "A02-J": "Guadalajara destination evidence and separately marked external comparison"
+  },
+  "sources": {
+    "S-000194": {
+      "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+      "author": "Felicísimo García Barriga",
+      "genre": "historical demography",
+      "cluster": "Garcia-Barriga-Brozas"
+    },
+    "S-000196": {
+      "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+      "author": "Rocío Sánchez Rubio",
+      "genre": "historical scholarship drawing on local notarial records",
+      "cluster": "Sanchez-Rubio-AMT"
+    },
+    "S-000197": {
+      "url": "https://dehesa.unex.es/bitstreams/c1642747-0f66-401b-beeb-45cf287f2074/download",
+      "author": "Raquel Tovar Pulido",
+      "genre": "historical study with published passenger table",
+      "cluster": "Tovar-passenger-catalogue"
+    },
+    "S-000195": {
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+      "author": "Ida Altman",
+      "genre": "historical monograph with edited/translated source passages",
+      "cluster": "Altman-Caceres-Trujillo"
+    },
+    "S-000198": {
+      "url": "https://enciclopedia.udg.mx/capitulos/guadalajara-de-indias",
+      "author": "Universidad de Guadalajara historical synthesis",
+      "genre": "institutional historical synthesis",
+      "cluster": "UDG-founding-synthesis"
+    },
+    "S-000041": {
+      "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+      "author": "Jesús Gómez Serrano",
+      "genre": "secondary",
+      "cluster": "Gomez-Serrano-Calleja"
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000138",
+      "claim_type": "demographic_observation",
+      "statement": "The published table records 879 nuclear households in 1754 and 1,045 in 1787, reported as 72.6% and 75.5% respectively.",
+      "scope": {
+        "scope_id": "A02-O",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Brozas",
+        "date_range": "1754 and 1787",
+        "actors": "Enumerated households",
+        "comparison_context": "origin-side household comparator"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000194",
+          "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+          "locator": "pp.178–180, table 1; HTML 7–14",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical demography",
+          "author_or_speaker": "Felicísimo García Barriga",
+          "original_language": "Spanish",
+          "independence_cluster": "Garcia-Barriga-Brozas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Denominators 1,211 and 1,385 reconstructed by summing six top-level categories in parsed table; no original enumerations or table image inspected. Different fiscal/census sources, not linked households."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000139",
+      "claim_type": "demographic_observation",
+      "statement": "The table reports couples without co-resident children rising from 165 (13.6%) to 364 (26.3%), while couples with children fall from 618 to 539.",
+      "scope": {
+        "scope_id": "A02-O",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Brozas",
+        "date_range": "1754 and 1787",
+        "actors": "Enumerated households",
+        "comparison_context": "origin-side household comparator"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000194",
+          "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+          "locator": "p.179, table 1; HTML 9–14",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical demography",
+          "author_or_speaker": "Felicísimo García Barriga",
+          "original_language": "Spanish",
+          "independence_cluster": "Garcia-Barriga-Brozas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Cross-sectional counts, not proof of fertility decline or changes within same families. Percent denominator all enumerated households, not only couples."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000140",
+      "claim_type": "demographic_observation",
+      "statement": "Recorded female household heads number 109, 228 and 261 in the three enumerations; reported shares 9.0%, 16.5% and 17.1%.",
+      "scope": {
+        "scope_id": "A02-O",
+        "period_ids": [
+          "T03",
+          "T04"
+        ],
+        "place": "Brozas",
+        "date_range": "1754, 1787 and 1829",
+        "actors": "Recorded female heads",
+        "comparison_context": "origin-side household comparator"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000194",
+          "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+          "locator": "p.182, table 3; HTML 31–39",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical demography",
+          "author_or_speaker": "Felicísimo García Barriga",
+          "original_language": "Spanish",
+          "independence_cluster": "Garcia-Barriga-Brozas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Author suggests possible omission of widows in first enumeration; changing coverage and fiscal head definition limit trend interpretation. No exact 1829 denominator inferred."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000141",
+      "claim_type": "demographic_observation",
+      "statement": "Sánchez Rubio reports 301 relevant documents and 281 distinct persons connected to America. Of those, 47 were positively matched to passenger catalogues, 193 absent from those lists and 41 indeterminate.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Trujillo notarial archive",
+        "date_range": "1541–end of sixteenth century",
+        "actors": "Persons identified in notarial corpus",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000196",
+          "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+          "locator": "HTML 17–23,59–61; AMT sixteenth-century protocols",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship drawing on local notarial records",
+          "author_or_speaker": "Rocío Sánchez Rubio",
+          "original_language": "Spanish",
+          "independence_cluster": "Sanchez-Rubio-AMT",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Counts sum to 281. Parsed text reports 193 as 60%, inconsistent with 193/281; percentage not adopted. Persons linked with America are not necessarily emigrants; unmatched does not mean illicit migration."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000142",
+      "claim_type": "observed_practice",
+      "statement": "The study describes cleric Pedro Alonso Catalán granting his brother and nephew in Trujillo authority to sell property inherited from his sister.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Cuzco–Trujillo",
+        "date_range": "1589",
+        "actors": "Pedro Alonso Catalán and relatives",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000196",
+          "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+          "locator": "HTML 25–28, section Las cartas de poder",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship drawing on local notarial records",
+          "author_or_speaker": "Rocío Sánchez Rubio",
+          "original_language": "Spanish",
+          "independence_cluster": "Sanchez-Rubio-AMT",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Reported legal delegation, not verified sale; Peru external comparator, not New Spain or Jalisco."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000143",
+      "claim_type": "observed_practice",
+      "statement": "Juan de Camargo contracted to transport Juan de Paredes, son of a Puebla resident, with 26 ducats payable at fleet departure and 24 upon arrival at Puebla.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Trujillo–Puebla, declared route",
+        "date_range": "1596",
+        "actors": "Juan de Camargo and Juan de Paredes",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000196",
+          "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+          "locator": "HTML 57–64; AMT leg.51 fol.29",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship drawing on local notarial records",
+          "author_or_speaker": "Rocío Sánchez Rubio",
+          "original_language": "Spanish",
+          "independence_cluster": "Sanchez-Rubio-AMT",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Nominal ducats and contractual conditions, not proof of payment or travel completion. Original contract not inspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000144",
+      "claim_type": "observed_practice",
+      "statement": "Camargo also agreed to carry Alonso Jiménez de Santillán, resident of Brozas, covering specified voyage costs in exchange for 614 reales.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Brozas–New Spain, declared destination",
+        "date_range": "1596",
+        "actors": "Camargo and Jiménez de Santillán",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000196",
+          "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+          "locator": "HTML 64; AMT leg.51 fol.101",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship drawing on local notarial records",
+          "author_or_speaker": "Rocío Sánchez Rubio",
+          "original_language": "Spanish",
+          "independence_cluster": "Sanchez-Rubio-AMT",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Nominal reales; no conversion to ducats or modern purchasing power; no verified completion or actual local residence."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000145",
+      "claim_type": "observed_practice",
+      "statement": "The published passenger table lists Luis Méndez, a scribe without recorded company, for Mexico in 1540, and Francisco Mexía, a servant accompanying his employer, for New Spain in 1554.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Jerez de los Caballeros–Mexico/New Spain, declared destinations",
+        "date_range": "1540 and 1554",
+        "actors": "Luis Méndez and Francisco Mexía",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000197",
+          "url": "https://dehesa.unex.es/bitstreams/c1642747-0f66-401b-beeb-45cf287f2074/download",
+          "locator": "p.1967 table 1, PDF index 18, image checked",
+          "access_level": "secondary_passage",
+          "document_basis": "published_table_image",
+          "genre": "historical study with published passenger table",
+          "author_or_speaker": "Raquel Tovar Pulido",
+          "original_language": "Spanish",
+          "independence_cluster": "Tovar-passenger-catalogue",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Catalogue entries of license applicants; no actual embarkation, arrival or Jalisco residence verified. No independent sample beyond table."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000146",
+      "claim_type": "observed_practice",
+      "statement": "The table lists married Francisco Rodríguez for New Spain with his wife and children as companions.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Jerez de los Caballeros–New Spain, declared destination",
+        "date_range": "17 February 1559",
+        "actors": "Francisco Rodríguez and family",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000197",
+          "url": "https://dehesa.unex.es/bitstreams/c1642747-0f66-401b-beeb-45cf287f2074/download",
+          "locator": "p.1967 table 1, PDF index 18, image checked",
+          "access_level": "secondary_passage",
+          "document_basis": "published_table_image",
+          "genre": "historical study with published passenger table",
+          "author_or_speaker": "Raquel Tovar Pulido",
+          "original_language": "Spanish",
+          "independence_cluster": "Tovar-passenger-catalogue",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Number of children not specified; recorded company is not arrival or a household enumeration."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000147",
+      "claim_type": "attributed_perception",
+      "statement": "Altman reports the Pérez brothers in Puebla inviting their brother in Cáceres to join them, describing their prosperity; the two had married sisters and lived in neighboring houses.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Puebla–Cáceres",
+        "date_range": "1559",
+        "actors": "Antonio and Andrés Pérez and Francisco Gutiérrez",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D03",
+        "D04",
+        "D11"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000195",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+          "locator": "pp.229–230, HTML 2686–2693; p.234 HTML 2741–2743",
+          "access_level": "secondary_passage",
+          "document_basis": "scholarly_account",
+          "genre": "historical monograph with edited/translated source passages",
+          "author_or_speaker": "Ida Altman",
+          "original_language": "English (historical evidence in Spanish)",
+          "independence_cluster": "Altman-Caceres-Trujillo",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Author's interpretation of edited/translated correspondence; Otte source chain, not independent original testimony. Invitation and reported prosperity do not prove outcome or representative family practice."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000148",
+      "claim_type": "attributed_perception",
+      "statement": "Altman reports returning migrant Álvaro Rodríguez Chacón's testimony about Francisco Gómez, a tailor from Trujillo with a shop in Mexico City; Chacón returned to Spain to retrieve his children.",
+      "scope": {
+        "scope_id": "A02-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Trujillo–Mexico City",
+        "date_range": "1570s",
+        "actors": "Álvaro Rodríguez Chacón and Francisco Gómez",
+        "comparison_context": "migration or external destination context; not Jalisco settlement proof"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000195",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+          "locator": "p.235, HTML 2750–2752",
+          "access_level": "secondary_passage",
+          "document_basis": "scholarly_account",
+          "genre": "historical monograph with edited/translated source passages",
+          "author_or_speaker": "Ida Altman",
+          "original_language": "English (historical evidence in Spanish)",
+          "independence_cluster": "Altman-Caceres-Trujillo",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Reported testimony, no independent confirmation of shop or later family reunion; Mexico City external to Jalisco."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000149",
+      "claim_type": "demographic_observation",
+      "statement": "The UDG historical synthesis reports six Extremaduran inhabitants among a 63-person founding group in Atemajac.",
+      "scope": {
+        "scope_id": "A02-J",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Atemajac, Guadalajara",
+        "date_range": "February 1542",
+        "actors": "Reported founding inhabitants",
+        "comparison_context": "local historical or explicitly external jurisdictional comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000198",
+          "url": "https://enciclopedia.udg.mx/capitulos/guadalajara-de-indias",
+          "locator": "section Ciudad itinerante, HTML 70–76",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "institutional historical synthesis",
+          "author_or_speaker": "Universidad de Guadalajara historical synthesis",
+          "original_language": "Spanish",
+          "independence_cluster": "UDG-founding-synthesis",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Secondary account, precise unit and original enumeration not established; categories sum to 63 but not entire local population. No named linked migration or household practice."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000150",
+      "claim_type": "observed_practice",
+      "statement": "Altman reports that Diego García de Valverde of Cáceres died before taking up his appointment to the Guadalajara presidency.",
+      "scope": {
+        "scope_id": "A02-J",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Guadalajara presidency (appointed)",
+        "date_range": "1587",
+        "actors": "Diego García de Valverde",
+        "comparison_context": "local historical or explicitly external jurisdictional comparison"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000195",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+          "locator": "p.217, HTML 2547–2550",
+          "access_level": "secondary_passage",
+          "document_basis": "scholarly_account",
+          "genre": "historical monograph with edited/translated source passages",
+          "author_or_speaker": "Ida Altman",
+          "original_language": "English (historical evidence in Spanish)",
+          "independence_cluster": "Altman-Caceres-Trujillo",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Appointment is not evidence of residence or exercise of office; underlying records uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    },
+    {
+      "id": "C-000151",
+      "claim_type": "demographic_observation",
+      "statement": "Gómez Serrano explicitly reports no Extremaduran residents listed in the 1792 Aguascalientes register; the published 1791 Guadalajara table does not separately enumerate Extremadura.",
+      "scope": {
+        "scope_id": "A02-J",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Aguascalientes subdelegation (external comparator) and Guadalajara city",
+        "date_range": "1792 and 1791",
+        "actors": "Enumerated European residents",
+        "comparison_context": "local historical or explicitly external jurisdictional comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "locator": "pp.20–23, HTML 112–121, tables 3–4; AGN Padrones v.5 and v.113 exp.1",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "secondary",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-Calleja",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A02.3",
+      "limitations": [
+        "Guadalajara table has 14 generic European origins and 178/179 total discrepancy; cannot infer zero actual Extremaduran residents or descendants. Different years and jurisdictions; original registers uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reopened 2026-12-13; historical original uninspected."
+    }
+  ],
+  "reused_claims": [
+    {
+      "id": "C-000124",
+      "scope_id": "A02-O",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000182"
+      ],
+      "statement": "The authors directly studied 10,664 secular households containing 40,419 persons; their sample reports 76.4% nuclear households.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior comparison, not Extremaduran-specific; no fresh source inspection or matched household strata."
+    },
+    {
+      "id": "C-000125",
+      "scope_id": "A02-O",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000182"
+      ],
+      "statement": "The authors report 68.0% nuclear households and 13.2% complex households among 1,980 urban households.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior comparison, not Extremaduran-specific; no fresh source inspection or matched household strata."
+    },
+    {
+      "id": "C-000127",
+      "scope_id": "A02-O",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000182"
+      ],
+      "statement": "The adjusted sample of 11,606 households reports 21.76% headed by women.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior comparison, not Extremaduran-specific; no fresh source inspection or matched household strata."
+    },
+    {
+      "id": "C-000022",
+      "scope_id": "A02-J",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Simple households: 74% of 554 español-headed units and 72% of 172 mulato-headed units.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior comparison, not Extremaduran-specific; no fresh source inspection or matched household strata."
+    },
+    {
+      "id": "C-000023",
+      "scope_id": "A02-J",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Multiple-household shares reported as 7.5% and 14%, respectively, for español and mulato heads.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior comparison, not Extremaduran-specific; no fresh source inspection or matched household strata."
+    }
+  ],
+  "coverage": [
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000138",
+        "C-000139",
+        "C-000140"
+      ],
+      "core_claim_ids": [
+        "C-000138",
+        "C-000139",
+        "C-000140"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [
+        "C-000124",
+        "C-000125",
+        "C-000127"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000140"
+      ],
+      "core_claim_ids": [
+        "C-000140"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-O",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000147"
+      ],
+      "core_claim_ids": [
+        "C-000147"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000142",
+        "C-000143",
+        "C-000146",
+        "C-000147",
+        "C-000148"
+      ],
+      "core_claim_ids": [
+        "C-000142",
+        "C-000143",
+        "C-000146",
+        "C-000147",
+        "C-000148"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000141",
+        "C-000142",
+        "C-000143",
+        "C-000144",
+        "C-000145",
+        "C-000148"
+      ],
+      "core_claim_ids": [
+        "C-000141",
+        "C-000142",
+        "C-000143",
+        "C-000144",
+        "C-000145",
+        "C-000148"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000147"
+      ],
+      "core_claim_ids": [
+        "C-000147"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-M",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [
+        "C-000022",
+        "C-000023"
+      ],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000149",
+        "C-000151"
+      ],
+      "core_claim_ids": [
+        "C-000149",
+        "C-000151"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000150"
+      ],
+      "core_claim_ids": [
+        "C-000150"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded observation; no transmission finding."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    },
+    {
+      "scope_id": "A02-J",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No core extraction; not evidence of absence."
+    }
+  ],
+  "numerical_observations": [
+    {
+      "claim_id": "C-000138",
+      "unit": "households",
+      "year1754": {
+        "nuclear": 879,
+        "denominator_reconstructed": 1211,
+        "reported_pct": 72.6
+      },
+      "year1787": {
+        "nuclear": 1045,
+        "denominator_reconstructed": 1385,
+        "reported_pct": 75.5
+      },
+      "limitation": "Top-level count sums from parsed table, not original register."
+    },
+    {
+      "claim_id": "C-000139",
+      "unit": "households",
+      "childless_couples_1754": 165,
+      "childless_couples_1787": 364,
+      "with_children_1754": 618,
+      "with_children_1787": 539,
+      "limitation": "No linked household or fertility inference."
+    },
+    {
+      "claim_id": "C-000140",
+      "unit": "female heads",
+      "counts": [
+        109,
+        228,
+        261
+      ],
+      "reported_pct": [
+        9,
+        16.5,
+        17.1
+      ],
+      "limitation": "Possible omissions; 1829 denominator not inferred."
+    },
+    {
+      "claim_id": "C-000141",
+      "unit": "individuals connected to America",
+      "documents": 301,
+      "persons": 281,
+      "matched": 47,
+      "absent": 193,
+      "indeterminate": 41,
+      "limitation": "Parsed 60% discrepancy; 193/281=68.68%, no source share adopted."
+    },
+    {
+      "claim_id": "C-000143",
+      "unit": "nominal contractual ducats",
+      "departure": 26,
+      "arrival": 24,
+      "limitation": "Conditional payments only."
+    },
+    {
+      "claim_id": "C-000144",
+      "unit": "nominal reales",
+      "amount": 614,
+      "limitation": "Not verified payment."
+    },
+    {
+      "claim_id": "C-000149",
+      "unit": "reported founding inhabitants",
+      "total": 63,
+      "extremaduran": 6,
+      "limitation": "Original enumeration and unit unverified."
+    }
+  ],
+  "access_log": [
+    {
+      "source_id": "S-000194",
+      "outcome": "html_reopened",
+      "locator": "HTML 6–14,31–39"
+    },
+    {
+      "source_id": "S-000195",
+      "outcome": "html_reopened",
+      "locator": "HTML 2547–2550,2685–2695,2740–2752"
+    },
+    {
+      "source_id": "S-000196",
+      "outcome": "html_reopened",
+      "locator": "HTML 17–28,57–65"
+    },
+    {
+      "source_id": "S-000197",
+      "outcome": "pdf_image_rechecked",
+      "locator": "PDF index 18, p.1967"
+    },
+    {
+      "source_id": "S-000198",
+      "outcome": "html_reopened",
+      "locator": "HTML 70–76"
+    },
+    {
+      "source_id": "S-000041",
+      "outcome": "alternate_html_reopened",
+      "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+      "locator": "HTML 112–121"
+    }
+  ],
+  "source_independence_note": "Six claim-bearing works in six study clusters, not six independent replications of a single hypothesis. Altman uses Otte and local sources; Sánchez Rubio and Tovar use overlapping passenger catalogues; UDG synthesis linked to earlier institutional accounts. Five reused claims comparison-only.",
+  "original_historical_manuscripts_inspected": 0,
+  "pdf_page_images_checked": 1,
+  "rights": "Original factual notes and links only; no reproduction clearance, copied images or datasets.",
+  "access_limits": [
+    "S-000199 abstract only; no claim extracted.",
+    "No original historical records or images of Brozas/Trujillo parsed tables checked. 193-person percentage discrepancy unresolved.",
+    "No arrival records, linked household pair or specific Extremaduran practice transmission. No new graph edge."
+  ]
+}

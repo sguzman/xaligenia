@@ -1,0 +1,3 @@
+# A02.2 — Bounded extraction
+
+14 new observations, five comparison-only reused claims, 8/45 bounded coverage cells. Brozas denominators reconstructed from top-level counts, not originals; changing female-head counts may reflect omissions. Trujillo counts reconcile but parsed percentage does not. Contracts, declared destinations, reported letters and actual residence distinguished. No original licenses, household records or manuscript images inspected; one published PDF table image rechecked. 1542 reported founding group is not all inhabitants; 1791 Guadalajara table does not separately enumerate Extremadura, not proof of absence. No linked practice bridge. Next A02.3.
