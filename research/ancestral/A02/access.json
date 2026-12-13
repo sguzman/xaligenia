@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "campaign": "A02",
+  "substep": "A02.1",
+  "as_of": "2026-12-13",
+  "routes": [
+    {
+      "source_id": "S-000006",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://doi.org/10.2307/979988",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000018",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://pares.cultura.gob.es/MovimientosMigratorios/staticContent.form?viewName=fuentes2",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000020",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/151729",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000023",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/bnd/644/w3-article-64242.html",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000033",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/78/02/2020717802/2020717802.pdf#page=70",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000034",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.elem.mx/estgrp/datos/290",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000037",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.cambridge.org/core/journals/americas/article/abs/patterns-of-spanish-emigration-to-the-indies-15791600/322796A84449097FE05B1C0C40B3820F",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000038",
+      "scope": "A02-M",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.corchado.org/upr/patterns_spanish.pdf",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Prior migration route, source overlap and access limitations retained; no new extraction."
+    },
+    {
+      "source_id": "S-000041",
+      "scope": "A02-J",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232020000100003&script=sci_arttext_plus&tlng=es",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Guadalajara late colonial register, 178/179 discrepancy; no new count"
+    },
+    {
+      "source_id": "S-000182",
+      "scope": "A02-O",
+      "outcome": "prior_access_retained_not_retested",
+      "url": "https://www.academia.edu/44057037/Bajo_el_mismo_techo_Los_hogares_en_Andaluc%C3%ADa_a_finales_del_Antiguo_R%C3%A9gimen",
+      "locator": "See prior G03/A01/A03 access notes in catalog; no fresh inspection",
+      "note": "Andalusian comparison only"
+    },
+    {
+      "source_id": "S-000194",
+      "scope": "A02-O",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+      "locator": "HTML 3–23,34; printed pp.177–180,182, table 1",
+      "note": "Brozas 1754 and 1787 household enumeration, 1829 occupation comparison route; six household classifications, tax head may not reflect all social relations. Parsed table 1 gives 879 nuclear households (72.6%) and 1045 (75.5%) respectively; recheck denominators and OCR before extraction. Published date and collection not confirmed. No original fiscal or parish record inspected."
+    },
+    {
+      "source_id": "S-000195",
+      "scope": "A02-O/A02-M",
+      "outcome": "html_passages_read",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+      "locator": "HTML 178–189,2549,2576,2684–2695,2742,5065; printed pp.12,229–230, notes",
+      "note": "Cáceres–Trujillo scope, warns against generalizing regional solidarity; 1559 letters from Pérez brothers in Puebla to Francisco Gutiérrez in Cáceres, 1562 Garciaz family correspondence. Otte-derived letter chain explicitly referenced, AGI Indif. Gen. 2049; not independent of Otte. Diego García de Valverde appointed to Guadalajara presidency but reportedly died before assuming it; appointment is not residence. No original letters inspected; Puebla and Peru not Jalisco."
+    },
+    {
+      "source_id": "S-000196",
+      "scope": "A02-M",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+      "locator": "HTML 10–27,56–69; AMT leg.51 fols.29,101; leg.43 fol.92; leg.21 fol.11",
+      "note": "301 documents, 281 distinct individuals linked to America; 47 matched passenger lists, 193 absent, 41 indeterminate. OCR reports 193 as 60% although 193/281 is 68.7%; preserve discrepancy pending image/edition check. 1596 Camargo travel contracts for Juan de Paredes and Alonso Jiménez de Santillán, no arrival proven. 63 notarial bundles and 14 offices reported. Author cautions on identity and residence linkage. Original protocols uninspected; parsed text noisy."
+    },
+    {
+      "source_id": "S-000197",
+      "scope": "A02-M",
+      "outcome": "pdf_selected_page_image_checked",
+      "url": "https://dehesa.unex.es/bitstreams/c1642747-0f66-401b-beeb-45cf287f2074/download",
+      "locator": "PDF index 18, printed p.1967 table 1, parsed lines 19–25,67,386–405",
+      "note": "Selected passenger catalogue vol.III (1539–1559), three southern Badajoz localities. Visually checked named entries Luis Méndez, Francisco Mexía and Francisco Rodríguez bound for Mexico/New Spain; distinctions between lone traveller, servant accompanying employer, spouse and children. Licence records do not prove embarkation, arrival or Jalisco residence. No primary item inspected."
+    },
+    {
+      "source_id": "S-000198",
+      "scope": "A02-J",
+      "outcome": "html_passages_read",
+      "url": "https://enciclopedia.udg.mx/capitulos/guadalajara-de-indias",
+      "locator": "HTML 22–29,70–76, section Ciudad itinerante",
+      "note": "Reports 63 settlers at Atemajac in 1542, six classified as extremeños; origin categories sum to 63, but precise primary enumeration and unit not established by inspected passage. This is secondary reported founding cohort, not entire population, no named migration or cultural bridge. Parent chapter related to S-000007 and S-000040; not independent source chain."
+    },
+    {
+      "source_id": "S-000199",
+      "scope": "A02-M",
+      "outcome": "abstract_read",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9264106",
+      "locator": "HTML 34–45",
+      "note": "Abstract identifies return migration, goods, capital and ideas as research themes. Full volume not opened; no substantive claim from abstract."
+    }
+  ],
+  "search_log": [
+    {
+      "scope": "A02-O",
+      "queries": [
+        "Extremadura siglo XVIII hogares estructura familiar catastro Ensenada Cáceres Badajoz hogares familia estudio"
+      ],
+      "outcome": "Brozas published HTML selected passages read; broader monograph and youth study indexed but not opened or adopted."
+    },
+    {
+      "scope": "A02-M",
+      "queries": [
+        "emigración extremeña América Nueva España siglo XVI Trujillo cartas emigrantes Extremadura estudio",
+        "Emigrar solos o en compañía pasajeros Indias Jerez Salvatierra Salvaleón pdf"
+      ],
+      "outcome": "Altman and Sánchez Rubio HTML passages read, Tovar table page image checked; Mira abstract only. Prior passenger archive access failures retained, not retried."
+    },
+    {
+      "scope": "A02-J",
+      "queries": [
+        "extremeños Nueva Galicia Guadalajara siglo XVI emigración Extremadura pobladores archivo",
+        "Emigrants and Society Ida Altman Guadalajara Nueva Galicia Extremadura Trujillo Guadalajara"
+      ],
+      "outcome": "UDG founding cohort secondary account read; Altman appointment-not-residence counterexample; no new original local records or linked arrivals inspected."
+    }
+  ],
+  "independence_notes": [
+    "Boyd-Bowman records S-000006/037 same work; S-000038 and S-000033/034 share index/derivatives.",
+    "Altman cites Otte for specific letters; do not treat edited letters as independent confirmations.",
+    "Tovar uses published passenger catalogue; Sánchez Rubio compares local protocols to passenger catalogues; not wholly independent when using same passenger entries.",
+    "S-000198 parent chapter overlaps S-000007/040; no new independent corroboration."
+  ],
+  "gaps": [
+    "Western/southern origin household and property/labor evidence limited; no matched local fiscal sample beyond Brozas.",
+    "No original passenger, notarial, marriage, land or arrival records inspected.",
+    "UDG founding cohort requires original enumeration and named identities; no local Jalisco household link.",
+    "Sánchez Rubio OCR percentage discrepancy requires source image/edition check; do not adopt percentage."
+  ],
+  "read_counts": {
+    "new_sources": 6,
+    "new_readable_works": 5,
+    "abstract_leads": 1,
+    "prior_routes_retained_not_retested": 10,
+    "pdf_page_images_checked": 1,
+    "original_historical_manuscripts_inspected": 0,
+    "claims_allocated": 0
+  },
+  "next": "A02.2 extract dated bounded observations from C-000138; verify numerical denominators and distinguish reported licences, local residence and source-side household comparisons."
+}

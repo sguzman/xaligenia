@@ -5064,6 +5064,149 @@
         "relicense_third_party_material"
       ],
       "notes": "Reports Veracruz merchant Juan José Puche with Cádiz-born wife and mother-in-law in Cádiz; other Mexico-born relatives in extended households, selected examples. Domestic workers and enslaved people excluded from analysis of extended families; no comparable denominator with eastern Andalusia or Jalostotitlán. Reverse-direction transatlantic context, not Jalisco practice transfer."
+    },
+    {
+      "source_id": "S-000194",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Brozas 1754 and 1787 household enumeration, 1829 occupation comparison route; six household classifications, tax head may not reflect all social relations. Parsed table 1 gives 879 nuclear households (72.6%) and 1045 (75.5%) respectively; recheck denominators and OCR before extraction. Published date and collection not confirmed. No original fiscal or parish record inspected."
+    },
+    {
+      "source_id": "S-000195",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Cáceres–Trujillo scope, warns against generalizing regional solidarity; 1559 letters from Pérez brothers in Puebla to Francisco Gutiérrez in Cáceres, 1562 Garciaz family correspondence. Otte-derived letter chain explicitly referenced, AGI Indif. Gen. 2049; not independent of Otte. Diego García de Valverde appointed to Guadalajara presidency but reportedly died before assuming it; appointment is not residence. No original letters inspected; Puebla and Peru not Jalisco."
+    },
+    {
+      "source_id": "S-000196",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "301 documents, 281 distinct individuals linked to America; 47 matched passenger lists, 193 absent, 41 indeterminate. OCR reports 193 as 60% although 193/281 is 68.7%; preserve discrepancy pending image/edition check. 1596 Camargo travel contracts for Juan de Paredes and Alonso Jiménez de Santillán, no arrival proven. 63 notarial bundles and 14 offices reported. Author cautions on identity and residence linkage. Original protocols uninspected; parsed text noisy."
+    },
+    {
+      "source_id": "S-000197",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_page_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected passenger catalogue vol.III (1539–1559), three southern Badajoz localities. Visually checked named entries Luis Méndez, Francisco Mexía and Francisco Rodríguez bound for Mexico/New Spain; distinctions between lone traveller, servant accompanying employer, spouse and children. Licence records do not prove embarkation, arrival or Jalisco residence. No primary item inspected."
+    },
+    {
+      "source_id": "S-000198",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports 63 settlers at Atemajac in 1542, six classified as extremeños; origin categories sum to 63, but precise primary enumeration and unit not established by inspected passage. This is secondary reported founding cohort, not entire population, no named migration or cultural bridge. Parent chapter related to S-000007 and S-000040; not independent source chain."
+    },
+    {
+      "source_id": "S-000199",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "abstract_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract identifies return migration, goods, capital and ideas as research themes. Full volume not opened; no substantive claim from abstract."
     }
   ]
 }

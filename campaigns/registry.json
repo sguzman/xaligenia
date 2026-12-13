@@ -191,7 +191,14 @@
         "G02",
         "G09"
       ],
-      "execution_plan": "research/ancestral/A02/plan.json"
+      "execution_plan": "research/ancestral/A02/plan.json",
+      "substep_status": {
+        "A02.1": "complete_bounded_access_test"
+      },
+      "outputs": [
+        "research/ancestral/A02/plan.json",
+        "research/ancestral/A02/access.json"
+      ]
     },
     {
       "id": "A03",

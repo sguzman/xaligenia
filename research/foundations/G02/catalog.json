@@ -4254,6 +4254,120 @@
       "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
       "notes": "Reports Veracruz merchant Juan José Puche with Cádiz-born wife and mother-in-law in Cádiz; other Mexico-born relatives in extended households, selected examples. Domestic workers and enslaved people excluded from analysis of extended families; no comparable denominator with eastern Andalusia or Jalostotitlán. Reverse-direction transatlantic context, not Jalisco practice transfer.",
       "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000194",
+      "citation": "Felicísimo García Barriga, Estructuras y composición de las familias extremeñas a finales del Antiguo Régimen: el caso de Brozas en los siglos XVIII y XIX",
+      "url": "https://www.academia.edu/124654244/Estructuras_y_composici%C3%B3n_de_las_familias_extreme%C3%B1as_a_finales_del_Antiguo_R%C3%A9gimen_el_caso_de_Brozas_en_los_siglos_XVIII_y_XIX",
+      "source_type": "historical demography",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-O",
+      "locator": "HTML 3–23,34; printed pp.177–180,182, table 1",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Brozas 1754 and 1787 household enumeration, 1829 occupation comparison route; six household classifications, tax head may not reflect all social relations. Parsed table 1 gives 879 nuclear households (72.6%) and 1045 (75.5%) respectively; recheck denominators and OCR before extraction. Published date and collection not confirmed. No original fiscal or parish record inspected.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000195",
+      "citation": "Ida Altman, Emigrants and Society: Extremadura and Spanish America in the Sixteenth Century (University of California Press, 1989)",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/emigrants-and-society-extremadura-and-spanish-america-in-the-sixteenth-century.html",
+      "source_type": "historical monograph with edited/translated source passages",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-O/A02-M",
+      "locator": "HTML 178–189,2549,2576,2684–2695,2742,5065; printed pp.12,229–230, notes",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Cáceres–Trujillo scope, warns against generalizing regional solidarity; 1559 letters from Pérez brothers in Puebla to Francisco Gutiérrez in Cáceres, 1562 Garciaz family correspondence. Otte-derived letter chain explicitly referenced, AGI Indif. Gen. 2049; not independent of Otte. Diego García de Valverde appointed to Guadalajara presidency but reportedly died before assuming it; appointment is not residence. No original letters inspected; Puebla and Peru not Jalisco.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000196",
+      "citation": "Rocío Sánchez Rubio, La emigración extremeña a Indias en las fuentes locales: los protocolos notariales de Trujillo durante el siglo XVI",
+      "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+      "source_type": "historical scholarship drawing on local notarial records",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-M",
+      "locator": "HTML 10–27,56–69; AMT leg.51 fols.29,101; leg.43 fol.92; leg.21 fol.11",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "301 documents, 281 distinct individuals linked to America; 47 matched passenger lists, 193 absent, 41 indeterminate. OCR reports 193 as 60% although 193/281 is 68.7%; preserve discrepancy pending image/edition check. 1596 Camargo travel contracts for Juan de Paredes and Alonso Jiménez de Santillán, no arrival proven. 63 notarial bundles and 14 offices reported. Author cautions on identity and residence linkage. Original protocols uninspected; parsed text noisy.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000197",
+      "citation": "Raquel Tovar Pulido, Emigrar solos o en compañía: pasajeros a Indias (siglo XVI). Jerez de los Caballeros, Salvatierra y Salvaleón, Revista de Estudios Extremeños 71(3) (2015), 1949–1972",
+      "url": "https://dehesa.unex.es/bitstreams/c1642747-0f66-401b-beeb-45cf287f2074/download",
+      "source_type": "historical study with published passenger table",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_page_image_checked",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-M",
+      "locator": "PDF index 18, printed p.1967 table 1, parsed lines 19–25,67,386–405",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Selected passenger catalogue vol.III (1539–1559), three southern Badajoz localities. Visually checked named entries Luis Méndez, Francisco Mexía and Francisco Rodríguez bound for Mexico/New Spain; distinctions between lone traveller, servant accompanying employer, spouse and children. Licence records do not prove embarkation, arrival or Jalisco residence. No primary item inspected.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000198",
+      "citation": "Universidad de Guadalajara, Guadalajara de Indias, chapter in Tomo primero: La Real Universidad de Guadalajara, 1791–1821",
+      "url": "https://enciclopedia.udg.mx/capitulos/guadalajara-de-indias",
+      "source_type": "institutional historical synthesis",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-J",
+      "locator": "HTML 22–29,70–76, section Ciudad itinerante",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Reports 63 settlers at Atemajac in 1542, six classified as extremeños; origin categories sum to 63, but precise primary enumeration and unit not established by inspected passage. This is secondary reported founding cohort, not entire population, no named migration or cultural bridge. Parent chapter related to S-000007 and S-000040; not independent source chain.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000199",
+      "citation": "Esteban Mira Caballos, La emigración extremeña a América en la Edad Moderna: Un estado de la cuestión, in Extremadura y América. Un viaje de ida y vuelta (2023), 25–59",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9264106",
+      "source_type": "historiographic abstract and full-volume lead",
+      "access_date": "2026-12-13",
+      "access_status": "abstract_read",
+      "access_basis": "A02.1 bounded direct source retrieval",
+      "campaigns": [
+        "A02"
+      ],
+      "scope": "A02-M",
+      "locator": "HTML 34–45",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Abstract identifies return migration, goods, capital and ideas as research themes. Full volume not opened; no substantive claim from abstract.",
+      "claim_extraction_status": "not_started"
     }
   ]
 }
