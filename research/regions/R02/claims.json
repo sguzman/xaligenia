@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "campaign": "R02",
+  "substep": "R02.2",
+  "as_of": "2026-12-12",
+  "sources": {
+    "S-000123": {
+      "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+      "level": "secondary_passage",
+      "genre": "historical demography from parish census and registers",
+      "cluster": "Becerra-Jalostotitlan-census",
+      "note": "Printed pp.57–58,63–68 image checked this tranche. Original records uninspected. No publication permission."
+    },
+    "S-000126": {
+      "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+      "level": "secondary_passage",
+      "genre": "anthropological historical synthesis",
+      "cluster": "Fabregas-frontier",
+      "note": "Printed pp.158–159 image checked. CC BY-NC-ND footer. Author hypotheses only."
+    },
+    "S-000127": {
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "level": "secondary_passage",
+      "genre": "historical demographic study",
+      "cluster": "Becerra-earlier-Jalostotitlan-archives",
+      "note": "Printed p.8 image checked; same scholar as S-000123, underlying 1655 record distinct from 1783 census but independence across studies not assumed."
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000021",
+      "claim_type": "demographic_observation",
+      "statement": "1783 section omits five Indigenous pueblos and four barrios; 1784 records cover the barrios and two pueblos.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783–1784",
+        "actors": "enumerated populations",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 57–58",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Not complete parish coverage; missing three pueblos."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000022",
+      "claim_type": "demographic_observation",
+      "statement": "Simple households: 74% of 554 español-headed units and 72% of 172 mulato-headed units.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "heads classified español or mulato",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 64, note 6",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Rounded published shares, no inferred integer counts; historical classifications, not ancestry."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000023",
+      "claim_type": "demographic_observation",
+      "statement": "Multiple-household shares reported as 7.5% and 14%, respectively, for español and mulato heads.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "same census strata",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 64–65",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Same denominators as previous claim; no significance test or independent replication."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000024",
+      "claim_type": "demographic_observation",
+      "statement": "Three generations co-resided in 67 of 1,086 domestic units.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "enumerated domestic units",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 68",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Co-residence is not extended kinship strength; partial census."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000025",
+      "claim_type": "observed_practice",
+      "statement": "Three older widows shared a dwelling; kinship between them is unknown.",
+      "scope": {
+        "place": "Teocaltitán",
+        "date_range": "1784",
+        "actors": "widows and other residents",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 63–64",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Selected case, not prevalence; no inferred motives."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000026",
+      "claim_type": "observed_practice",
+      "statement": "A tenant farmer's household included his wife and nine children.",
+      "scope": {
+        "place": "Paso de Támara",
+        "date_range": "1783",
+        "actors": "tenant cultivator and family",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Selected census case; no land title checked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000027",
+      "claim_type": "observed_practice",
+      "statement": "Baptismal links connected workers' children with landowners' children as godparents.",
+      "scope": {
+        "place": "La Venta",
+        "date_range": "1782–1783",
+        "actors": "landowner family and workers",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D06",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65–66, notes 7–8",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Compadrazgo does not imply equality or voluntary labor; original registers unread."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000028",
+      "claim_type": "demographic_observation",
+      "statement": "Albina's recorded calidad changed from india to mulata between records.",
+      "scope": {
+        "place": "La Venta",
+        "date_range": "1782–1783",
+        "actors": "one child, census and baptism registers",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65, note 7; APJ Bautismos vol.13 fol.108v",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Classification change, not biological ancestry change; reason unknown."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000029",
+      "claim_type": "demographic_observation",
+      "statement": "Ten households had enslaved heads; nine comprised a single parental nucleus and children.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "enslaved household heads",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D03",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 66–67",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Selected legal-status group; not all enslaved people or households."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000030",
+      "claim_type": "observed_practice",
+      "statement": "An enslaved man lived separately from his owner with a free spouse and other residents.",
+      "scope": {
+        "place": "Tecameca",
+        "date_range": "1783",
+        "actors": "Juan José de la Cruz and residents",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 66",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Separate residence does not imply ownership or freedom; some kinship inferred."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000031",
+      "claim_type": "observed_practice",
+      "statement": "Another enslaved man lived with his free wife and children; her recorded calidad differed between marriage and census.",
+      "scope": {
+        "place": "La Llave",
+        "date_range": "1777–1783",
+        "actors": "Pablo and spouse",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 67, note 10; APJ Matrimonios vol.5 fol.4f",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "No individual motives or ancestry inferred."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000032",
+      "claim_type": "demographic_observation",
+      "statement": "Of 20 units classified solitary, only ten contained one resident.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "units classified solitary",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 68",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Researcher's kinship-based definition may include servants and enslaved residents; not physical solitude."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000033",
+      "claim_type": "observed_practice",
+      "statement": "An enslaved woman and her five locally born children were recorded at a livestock estate.",
+      "scope": {
+        "place": "Mirandilla, Jalostotitlán parish",
+        "date_range": "1655",
+        "actors": "María and her children",
+        "comparison_context": "local household evidence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000127",
+          "locator": "printed p./pp. 8",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demographic study",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-earlier-Jalostotitlan-archives",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Historian's earliest located local mention, not first arrival; original record uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Printed scholarly account image checked; original archive not independently verified."
+    },
+    {
+      "id": "C-000034",
+      "claim_type": "transmission_hypothesis",
+      "statement": "Fábregas proposes kin-group migration from Salamanca's Campo Charro and Peña de Francia as a contributor to ranchero organization.",
+      "scope": {
+        "place": "Los Altos, colonial frontier",
+        "date_range": "colonial formation; interpretation published 2020",
+        "actors": "settlers and landholders",
+        "comparison_context": "regional explanatory hypothesis"
+      },
+      "dimension_ids": [
+        "D04",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000126",
+          "locator": "printed p./pp. 158, section III(b)",
+          "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+          "access_level": "secondary_passage",
+          "genre": "anthropological historical synthesis",
+          "author_or_speaker": "Andrés Fábregas Puig",
+          "original_language": "Spanish",
+          "independence_cluster": "Fabregas-frontier",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "No matched origin/destination households or migration chain independently verified."
+      ],
+      "status": "candidate",
+      "confidence_rationale": "Author's hypothesis recorded, not established by independent evidence."
+    },
+    {
+      "id": "C-000035",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Fábregas connects frontier settlement and livestock production with equestrian and religious traditions.",
+      "scope": {
+        "place": "Los Altos",
+        "date_range": "colonial formation; interpretation published 2020",
+        "actors": "ranchero communities",
+        "comparison_context": "regional explanatory hypothesis"
+      },
+      "dimension_ids": [
+        "D06",
+        "D07",
+        "D10",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000126",
+          "locator": "printed p./pp. 158–159, III(b–c)",
+          "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+          "access_level": "secondary_passage",
+          "genre": "anthropological historical synthesis",
+          "author_or_speaker": "Andrés Fábregas Puig",
+          "original_language": "Spanish",
+          "independence_cluster": "Fabregas-frontier",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "Author's model; avoid universal landholding, religious or equestrian claims."
+      ],
+      "status": "candidate",
+      "confidence_rationale": "Author's hypothesis recorded, not established by independent evidence."
+    },
+    {
+      "id": "C-000036",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Fábregas recognizes Indigenous and African participation and revises some earlier conclusions.",
+      "scope": {
+        "place": "Los Altos",
+        "date_range": "historical formation and later ethnography",
+        "actors": "regional populations",
+        "comparison_context": "regional explanatory hypothesis"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000126",
+          "locator": "printed p./pp. 159, III(d–e) and concluding paragraph",
+          "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+          "access_level": "secondary_passage",
+          "genre": "anthropological historical synthesis",
+          "author_or_speaker": "Andrés Fábregas Puig",
+          "original_language": "Spanish",
+          "independence_cluster": "Fabregas-frontier",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "counterevidence_search": "R02.3 pending; internal limitations recorded",
+      "limitations": [
+        "No quantified contribution or validated continuity; specific origins and later resistance hypotheses require independent checks."
+      ],
+      "status": "candidate",
+      "confidence_rationale": "Author's hypothesis recorded, not established by independent evidence."
+    }
+  ],
+  "coverage": [
+    {
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000025",
+        "C-000030",
+        "C-000031",
+        "C-000032"
+      ],
+      "core_claim_ids": [
+        "C-000025",
+        "C-000030",
+        "C-000031",
+        "C-000032"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local documented reports, not regional norms."
+    },
+    {
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000029",
+        "C-000030",
+        "C-000031"
+      ],
+      "core_claim_ids": [
+        "C-000029",
+        "C-000030",
+        "C-000031"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local documented reports, not regional norms."
+    },
+    {
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000021",
+        "C-000022",
+        "C-000023",
+        "C-000024",
+        "C-000025",
+        "C-000026",
+        "C-000027",
+        "C-000028",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000032",
+        "C-000033",
+        "C-000034"
+      ],
+      "core_claim_ids": [
+        "C-000021",
+        "C-000022",
+        "C-000023",
+        "C-000024",
+        "C-000025",
+        "C-000026",
+        "C-000027",
+        "C-000028",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000032",
+        "C-000033"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local documented reports, not regional norms."
+    },
+    {
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "lead_only",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [
+        "S-000088"
+      ],
+      "limitations": "Hypothesis or discovery lead only."
+    },
+    {
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000027",
+        "C-000035"
+      ],
+      "core_claim_ids": [
+        "C-000027"
+      ],
+      "lead_source_ids": [
+        "S-000075",
+        "S-000121"
+      ],
+      "limitations": "Local documented reports, not regional norms."
+    },
+    {
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000026",
+        "C-000027",
+        "C-000033",
+        "C-000035"
+      ],
+      "core_claim_ids": [
+        "C-000026",
+        "C-000027",
+        "C-000033"
+      ],
+      "lead_source_ids": [
+        "S-000097"
+      ],
+      "limitations": "Local documented reports, not regional norms."
+    },
+    {
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000035"
+      ],
+      "core_claim_ids": [],
+      "lead_source_ids": [
+        "S-000126"
+      ],
+      "limitations": "Hypothesis or discovery lead only."
+    },
+    {
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000034",
+        "C-000035",
+        "C-000036"
+      ],
+      "core_claim_ids": [],
+      "lead_source_ids": [
+        "S-000126"
+      ],
+      "limitations": "Hypothesis or discovery lead only."
+    }
+  ],
+  "numerical_observations": [
+    {
+      "id": "N01",
+      "claim_id": "C-000022",
+      "unit": "households",
+      "scope": "1783 selected non-Indigenous census, español head",
+      "denominator": 554,
+      "numerator": null,
+      "reported_percent": 74,
+      "precision": "rounded"
+    },
+    {
+      "id": "N02",
+      "claim_id": "C-000022",
+      "unit": "households",
+      "scope": "1783 selected non-Indigenous census, mulato head",
+      "denominator": 172,
+      "numerator": null,
+      "reported_percent": 72,
+      "precision": "rounded"
+    },
+    {
+      "id": "N03",
+      "claim_id": "C-000023",
+      "unit": "multiple households",
+      "scope": "same español head stratum",
+      "denominator": 554,
+      "numerator": null,
+      "reported_percent": 7.5,
+      "precision": "rounded"
+    },
+    {
+      "id": "N04",
+      "claim_id": "C-000023",
+      "unit": "multiple households",
+      "scope": "same mulato head stratum",
+      "denominator": 172,
+      "numerator": null,
+      "reported_percent": 14,
+      "precision": "rounded"
+    },
+    {
+      "id": "N05",
+      "claim_id": "C-000024",
+      "unit": "three-generation domestic units",
+      "scope": "1783 enumerated domestic units",
+      "denominator": 1086,
+      "numerator": 67,
+      "reported_percent": 6,
+      "computed_percent": 6.169429097605893,
+      "precision": "reported rounded; calculated from published counts"
+    },
+    {
+      "id": "N06",
+      "claim_id": "C-000029",
+      "unit": "single parental nucleus households",
+      "scope": "1783 enslaved household heads",
+      "denominator": 10,
+      "numerator": 9,
+      "computed_percent": 90,
+      "precision": "calculated from published counts; small selected subset"
+    },
+    {
+      "id": "N07",
+      "claim_id": "C-000032",
+      "unit": "single resident units",
+      "scope": "1783 units classified solitary by researcher",
+      "denominator": 20,
+      "numerator": 10,
+      "computed_percent": 50,
+      "precision": "calculated from reported half"
+    }
+  ],
+  "access_failures": [
+    {
+      "source_id": "S-000075",
+      "outcome": "alternate SciELO HTML retrieval failed; indexed text remains lead only"
+    },
+    {
+      "source_id": "S-000097",
+      "outcome": "publisher retrieval failed; no substantive claim extracted"
+    }
+  ],
+  "source_independence_note": "Three works, two authors; Becerra's two studies not independent author corroboration. No actual primary record read. All numerical observations from one chapter, not independent samples.",
+  "rights": "Original factual notes, no third-party expression, scans or bulk data reproduced."
+}

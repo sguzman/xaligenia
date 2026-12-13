@@ -19,3 +19,7 @@ Fábregas's 2019 book file was inaccessible, but his 2020 article is readable (S
 
 ## Next
 R02.2: extract dated claims beginning C-000021, separate census-derived household observations, author hypotheses and local religious leads. Preserve denominators, missing Indigenous settlements, class and legal status, uncertain relationships and source independence. The pastoral-visitation article remains inaccessible directly; its indexed passages are leads, not fully inspected evidence. G09 applies: no original scans inspected or copying, no item clearance; no outreach or purchases. R02 remains in progress.
+
+## R02.2 — Evidence extraction
+
+See [claim ledger](claims.json), [household observations](household-observations.csv), [coverage](coverage.csv) and [evidence notes](evidence-notes.md). Sixteen claims, including three author hypotheses. R02.3 next; no original records or item clearance.

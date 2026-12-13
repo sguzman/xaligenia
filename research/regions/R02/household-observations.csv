@@ -1,0 +1,8 @@
+id,claim_id,unit,scope,denominator,numerator,reported_percent,computed_percent,precision
+"N01","C-000022","households","1783 selected non-Indigenous census, español head","554","","74","","rounded"
+"N02","C-000022","households","1783 selected non-Indigenous census, mulato head","172","","72","","rounded"
+"N03","C-000023","multiple households","same español head stratum","554","","7.5","","rounded"
+"N04","C-000023","multiple households","same mulato head stratum","172","","14","","rounded"
+"N05","C-000024","three-generation domestic units","1783 enumerated domestic units","1086","67","6","6.169429097605893","reported rounded; calculated from published counts"
+"N06","C-000029","single parental nucleus households","1783 enslaved household heads","10","9","","90","calculated from published counts; small selected subset"
+"N07","C-000032","single resident units","1783 units classified solitary by researcher","20","10","","50","calculated from reported half"

@@ -3299,7 +3299,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "indexed_pdf_lead_only",
+      "access_status": "pdf_selected_pages_image_checked",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -3316,7 +3316,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed introduction challenges stereotyped family structures; author confirmed via UDG faculty bibliography. PDF not analyzed; no counts adopted."
+      "notes": "Selected page images read; no copying, item clearance or dataset reuse authorized."
     },
     {
       "source_id": "S-000124",

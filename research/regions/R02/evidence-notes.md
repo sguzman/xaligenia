@@ -1,0 +1,7 @@
+# R02.2 — Household and ranchero evidence
+
+2026-12-12. Sixteen new claim records (C-000021–036), thirteen bounded reports and three attributed hypotheses; seven selected numerical observations from one scholarly chapter. Three works, two authors, no primary scans. Printed page images checked: S-000123 pp.57–58,63–68, S-000126 pp.158–159, S-000127 p.8. See claims.json for locators and exact scopes. No original datasets or source expression copied.
+
+The 1783 and partial 1784 coverage differs; never combine it into a total parish estimate. The predominance of simple households does not establish individualistic family values. Differences in multiple-household shares are descriptive only; rounded values do not permit reconstruction of exact numerator. Cases of mixed legal status, godparent ties, changing recorded calidad and shared residence illustrate complexity, not general prevalence. Fábregas's regional origin and frontier mechanism remain hypotheses: a matched origin and destination chain is absent. Institutional, ecological, class and documentary alternatives remain open. See R02.3 for comparison and independent corroboration attempts.
+
+Parish devotional study S-000075 and women's work S-000097 failed direct retrieval again. No indexed-only claims promoted. S-000088 is a lead for education, not a verified Los Altos household observation. No source expansion; source S-000123 access updated with earlier log preserved. Coverage: 5 bounded, 3 lead only, 7 unsearched. No cultural formation validated.

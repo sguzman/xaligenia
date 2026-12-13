@@ -2872,8 +2872,8 @@
       "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf#page=55",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
-      "access_status": "indexed_pdf_lead_only",
-      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "R02.1 and R02.2: printed pages 57–58,63–68 image checked; prior indexed status superseded",
       "campaigns": [
         "R01",
         "R02",
@@ -2886,8 +2886,8 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
       "rights_status": "R01_limited_facts_only",
-      "notes": "Indexed introduction challenges stereotyped family structures; author confirmed via UDG faculty bibliography. PDF not analyzed; no counts adopted.",
-      "claim_extraction_status": "lead_or_abstract"
+      "notes": "Selected chapter pages inspected; exact locators in R02/claims.json. Copyright UAA 2020; no item clearance. Prior lead status preserved in R01 and R02 access logs.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000124",
@@ -2951,7 +2951,7 @@
       ],
       "rights_status": "R02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "claim_extraction_status": "pending_R02.2"
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000127",
@@ -2971,7 +2971,7 @@
       ],
       "rights_status": "R02_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "claim_extraction_status": "pending_R02.2"
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000128",
