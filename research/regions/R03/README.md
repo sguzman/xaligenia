@@ -32,3 +32,7 @@ See [claim ledger](claims.json), [separate locality coverage](coverage.csv), and
 ## R03.3 — Comparative checks
 
 See [counterevidence](counterevidence.md) and [structured log](counterevidence.json). Six new claim records, seven checks. Technology origin unresolved; external archaeological evidence excluded from local core coverage. R03.4 next.
+
+## R03.4 — Bounded pilot complete
+
+See [dossier](DOSSIER.md), [audit](audit.json) and [Jalisco pilot review](../JALISCO-PILOT.md). Process passed; formation not established. A03 next.

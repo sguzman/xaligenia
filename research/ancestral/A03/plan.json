@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "campaign": "A03",
+  "candidate": "O03",
+  "scope": {
+    "focus": "Castile and León, with Salamanca Campo Charro/Peña de Francia as bounded origin hypotheses",
+    "destination": "Nueva Galicia/Los Altos; comparison with central New Spain",
+    "note": "Distinguish historical jurisdictions, regional origin, migration cohort and occupation. No assumption that modern autonomous community corresponds to historical Castile."
+  },
+  "steps": [
+    {
+      "id": "A03.1",
+      "task": "Retrieve dated origin-side scholarship and migration evidence, including actual passenger/letter editions where possible; assess source access and rights.",
+      "sources": [
+        "S-000018",
+        "S-000020",
+        "S-000023",
+        "S-000033",
+        "S-000037",
+        "S-000041",
+        "S-000126"
+      ],
+      "acceptance": "Source manifest with inspected passages, temporal/geographic scope and failed routes; distinguish documentary migrant sample from total flows."
+    },
+    {
+      "id": "A03.2",
+      "task": "Extract origin and destination observations on household, agriculture, institutions, everyday practice and regional variation; record distinct sample units.",
+      "sources": [
+        "S-000033",
+        "S-000036",
+        "S-000041",
+        "S-000126"
+      ],
+      "acceptance": "New claim IDs from C-000069, explicit origin/destination labels, 15-domain coverage separated by dated context; no duplicate R02 claims."
+    },
+    {
+      "id": "A03.3",
+      "task": "Test the Salamanca hypothesis against independently linked records and rivals; distinguish direct migration, similarity, economic convergence and institution transfer.",
+      "sources": [
+        "S-000126",
+        "S-000130",
+        "S-000129",
+        "S-000123"
+      ],
+      "acceptance": "Bridge-evidence test, actual counterevidence, no forced transmission edge; preserve failed matches."
+    },
+    {
+      "id": "A03.4",
+      "task": "Audit dossier and decide candidate status; route unresolved evidence to other queued campaigns.",
+      "sources": [],
+      "acceptance": "Process vs formation decision separate; no manuscript or publication clearance."
+    }
+  ],
+  "stop_rule": "Bounded retrieval; log inaccessible sources without repetitive retries, no paid or restricted data, no outreach, no FamilySearch absent clearance."
+}

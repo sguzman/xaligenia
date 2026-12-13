@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "R03",
+  "substep": "R03.4",
+  "scope": "Audit of persisted records only; no new source retrieval",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Three provisional geographic scopes; dated localities, modern comparisons and external archaeology distinguished."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Selected page and section locators recorded, no original manuscript or independent external reinspection in this audit."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level limited factual notes; no original item or commercial reproduction clearance."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Authors and genres present; distinguish prescriptions, allegations, experiments and reported practice."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "Three separate 15-domain matrices; coverage is neither completeness nor demonstrated cultural distinctiveness."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Seven bounded checks; independent coastal domestic evidence missing."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Six mechanisms considered, no ranked causal attribution."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Eight work clusters, with Goyas shared across four original works, Lizama possible overlapping records, and external experimental comparison not local replication."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Autlán/coastal Nayarit households, women, children, Indigenous and Afro-descended testimony explicitly missing."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "F03 retained as an administrative research umbrella, not a validated common folkway."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Distinct local institutions and land/labor practices; not matched household series or a common regional trait."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "New independent author groups add technology and agrarian comparisons, but coastal historical evidence remains concentrated."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Raicilla technical resemblance, feasibility and negative residue evidence do not establish an adoption route; no ancestral link."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Seven scoped checks; external archaeology excluded from local core; independent matched evidence absent."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Technology chronology and agricultural causality contested; aggregate regional claim unjustified."
+    }
+  ],
+  "decision": {
+    "candidate_id": "F03",
+    "status": "candidate",
+    "role": "provisional comparison umbrella with Valles, southern and coastal scopes; no evidence sufficient for formal folkway split",
+    "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 26,
+    "documented_reports": 25,
+    "candidate_claims": 1,
+    "reused_claims": 3,
+    "work_clusters": 8,
+    "coverage_by_scope": {
+      "R03-V": {
+        "not_searched": 7,
+        "bounded_observation": 8
+      },
+      "R03-S": {
+        "bounded_observation": 7,
+        "not_searched": 8
+      },
+      "R03-C": {
+        "bounded_observation": 5,
+        "not_searched": 10
+      }
+    },
+    "comparison_checks": 7,
+    "primary_manuscripts_inspected": 0
+  },
+  "interpretation_caveats": [
+    {
+      "ids": [
+        "C-000047",
+        "C-000053",
+        "C-000055",
+        "C-000067"
+      ],
+      "note": "Attributions within disputes; never read as group traits or independent validation."
+    },
+    {
+      "ids": [
+        "C-000054",
+        "C-000056"
+      ],
+      "note": "Reported norms or instruction, not effective possession."
+    },
+    {
+      "ids": [
+        "C-000059",
+        "C-000060",
+        "C-000061"
+      ],
+      "note": "Different counting units and dates, no total population, fertility rate, exact abandonment date or continuity claim."
+    },
+    {
+      "ids": [
+        "C-000063",
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "note": "Modern technical comparison, candidate transfer, experiment and residue study answer different questions. External Colima excluded from core."
+    }
+  ],
+  "missing_voices": [
+    "Autlán and coastal Nayarit household records",
+    "women's and children's accounts",
+    "Indigenous and Afro-descended testimony",
+    "matched cross-regional household samples",
+    "dated original evidence of technology transfer"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "phase": 2,
+  "decision": "ready_for_bounded_phase_3_research_only",
+  "scope": "Internal audit of persisted pilot outputs, not independent external verification",
+  "regions": [
+    {
+      "id": "R01",
+      "claims": 20,
+      "audit": "research/regions/R01/audit.json"
+    },
+    {
+      "id": "R02",
+      "claims": 22,
+      "audit": "research/regions/R02/audit.json"
+    },
+    {
+      "id": "R03",
+      "claims": 26,
+      "audit": "research/regions/R03/audit.json"
+    }
+  ],
+  "counts": {
+    "unique_claims": 68,
+    "documented_bounded_reports": 63,
+    "candidates": 5,
+    "sources": 140,
+    "rights_entries": 140,
+    "comparison_checks": 21,
+    "coverage_rows": 75,
+    "coverage_status": {
+      "lead_only": 6,
+      "bounded_observation": 38,
+      "not_searched": 31
+    },
+    "primary_manuscript_scans_inspected": 0,
+    "edited_primary_texts_inspected": 1,
+    "validated_formations": 0
+  },
+  "quality_gate": {
+    "process": "pass_bounded",
+    "historical_formation": "not_met",
+    "publication": "not_authorized"
+  },
+  "limitations": [
+    "Recorded source access is not independently verified in this audit.",
+    "Most evidence secondary and institution-centered; no original archival scans inspected; source-level rights review does not authorize reproduction.",
+    "Multiple claims from same source or shared author/archives not independent; numerical coverage not a culture score.",
+    "Uneven temporal coverage, missing households and first-person testimony; no promoted perception or transmission edges."
+  ],
+  "rubric_refinements": [
+    "Require an explicit time window and comparison unit in every A/R claim; do not combine colonial and contemporary observations into continuity.",
+    "Carry exact source manifestation, page/section, actor attribution and source dependence into claim records.",
+    "Separate origin-side practice, destination-side practice, migration evidence, and bridge evidence. Similarity alone cannot establish transmission.",
+    "Use per-scope coverage, distinguish allegations from observations and compare like units. Keep external comparator evidence out of local coverage.",
+    "At audit, mark any source not externally rechecked as such; prioritize actual archival/edited-text access and independent corroboration."
+  ],
+  "priorities": [
+    {
+      "campaign": "A03",
+      "reason": "Test concrete Castile/León origin hypothesis in C-000034, origin-side evidence, matched migration records and alternatives."
+    },
+    {
+      "campaign": "A08",
+      "reason": "Western Indigenous communities and colonial displacement/continuity gaps."
+    },
+    {
+      "campaign": "A12",
+      "reason": "Afro-descended household status and neglected voices."
+    },
+    {
+      "campaign": "A13",
+      "reason": "Pacific technology transmission controversy, not ancestry equivalence."
+    }
+  ],
+  "priority_note": "Order selected from existing queue based on pilot gaps; no new campaigns or mandates. Other A/R dossiers remain queued. Prior pilot records unchanged."
+}

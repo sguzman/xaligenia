@@ -182,8 +182,10 @@
       "depends_on": [
         "G01",
         "G02",
-        "G09"
-      ]
+        "G09",
+        "R03"
+      ],
+      "execution_plan": "research/ancestral/A03/plan.json"
     },
     {
       "id": "A04",
@@ -394,7 +396,7 @@
       "group": "Emergent regional folkways",
       "title": "Valles, southern Jalisco and coastal west",
       "deliverable": "Distinguish valleys, towns and coastal populations; refine geography from sources.",
-      "status": "in_progress",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -407,7 +409,7 @@
         "R03.1": "complete_bounded_access_test",
         "R03.2": "complete_bounded_claim_extraction",
         "R03.3": "complete_bounded_counterevidence",
-        "R03.4": "next"
+        "R03.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/regions/R03/plan.json",
@@ -417,8 +419,13 @@
         "research/regions/R03/coverage.csv",
         "research/regions/R03/evidence-notes.md",
         "research/regions/R03/counterevidence.json",
-        "research/regions/R03/counterevidence.md"
-      ]
+        "research/regions/R03/counterevidence.md",
+        "research/regions/R03/DOSSIER.md",
+        "research/regions/R03/audit.json",
+        "research/regions/JALISCO-PILOT.json",
+        "research/regions/JALISCO-PILOT.md"
+      ],
+      "completion_scope": "Bounded pilot complete; F03 remains provisional umbrella, formation gate not met."
     },
     {
       "id": "R04",
