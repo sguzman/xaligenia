@@ -336,14 +336,17 @@
       "execution_plan": "research/ancestral/A12/plan.json",
       "substep_status": {
         "A12.1": "complete_bounded_access_test",
-        "A12.2": "complete_bounded_claim_extraction"
+        "A12.2": "complete_bounded_claim_extraction",
+        "A12.3": "complete_bounded_counterevidence"
       },
       "outputs": [
         "research/ancestral/A12/plan.json",
         "research/ancestral/A12/access.json",
         "research/ancestral/A12/claims.json",
         "research/ancestral/A12/coverage.csv",
-        "research/ancestral/A12/evidence-notes.md"
+        "research/ancestral/A12/evidence-notes.md",
+        "research/ancestral/A12/counterevidence.json",
+        "research/ancestral/A12/counterevidence.md"
       ]
     },
     {

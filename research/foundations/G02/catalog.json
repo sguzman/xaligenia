@@ -2007,7 +2007,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation. Locator: HTML 100–128, pp.26–31 Route: https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917 A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation. Locator: HTML 100–128, pp.26–31 Route: https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917 A12.2 selected passages reinspected; see claims.json for exact locators and limits. A12.3: selected HTML pp.15–17 and state constitutions table; 1817 notarial power reported in n.16, original uninspected.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -3734,6 +3734,63 @@
       "allowed_uses": "Original limited factual notes and links only",
       "notes": "Describes coverage gaps, overlap with Atlantic journeys and imputed counts. Voyage units are not unique individuals or inland population; no data download, query or estimates extracted.",
       "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000167",
+      "citation": "Jorge E. Delgadillo Núñez, Becoming Citizens: Afro-Mexicans, Identity, and Historical Memory in Guadalajara, 17th to 19th Centuries, Vanderbilt dissertation (2021)",
+      "url": "https://ir.vanderbilt.edu/items/aec79d77-bea0-478e-abd9-4290787cb159",
+      "source_type": "historical dissertation; selected scholarly synthesis",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "A12.3 selected direct retrieval",
+      "campaigns": [
+        "A12",
+        "X09"
+      ],
+      "locator": "pp.183–184, PDF indices 190–191; lines 4550–4584; chapter 5",
+      "license": null,
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Reports parish-specific dates for cessation of calidad in baptism and marriage records, some before independence. Author interprets label changes as more than a single government order; underlying registers not inspected. Shares author/research program with S-000162. Dissertation cites FamilySearch in some chapters; no underlying FamilySearch record, transcription, image or individual linked data imported; do not use as a substitute for restricted records.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000168",
+      "citation": "José Luis Cervantes Cortés, Familia, honor y elección de pareja: aplicación de la Real Pragmática de Matrimonios en la Nueva Galicia, 1778–1806 (Universidad de Guadalajara, 2023), ISBN 978-607-581-075-1",
+      "url": "https://www.academia.edu/114268994/Familia_honor_y_eleccion_de_pareja_aplicaci%C3%B3n_de_la_Real_Pragm%C3%A1tica_de_Matrimonios_en_la_Nueva_Galicia_1778_1806",
+      "source_type": "historical scholarship from judicial files",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A12.3 selected direct retrieval",
+      "campaigns": [
+        "A12",
+        "X09"
+      ],
+      "locator": "pp.172–177,188–190; HTML 1138–1156,1212–1224; ARAG Civil caja 289 exp.11 f.2–3v",
+      "license": null,
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Reports 1789 Galarza case, combining attributed ancestry/status and economic objections; inconclusive judicial file. Author cites FamilySearch for subsequent marriage inference; that inference excluded from this dossier. Court records not independently inspected. Copyright UdeG.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000169",
+      "citation": "Derechos político-electorales de las mujeres afrodescendientes en México, TEPJF publication, interview with Hilda Serrano, 19 September 2020",
+      "url": "https://www.te.gob.mx/paridad_genero/media/pdf/b6b586bddaf217b.pdf",
+      "source_type": "published contemporary interview and editorial context",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "A12.3 selected direct retrieval",
+      "campaigns": [
+        "A12",
+        "X09"
+      ],
+      "locator": "printed pp.342–343, PDF indices 340–341; lines 4410–4425",
+      "license": null,
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Interviewee self-identifies with Jalisco and Guanajuato roots, recounts family sugarcane work in Tala and identity reflection through workshops. Lived account of self-identification, not independently verified genealogy or colonial transmission. No personal contact or unnecessary phenotypic details retained. Exact edition date and item rights not verified.",
+      "claim_extraction_status": "comparative_context"
     }
   ]
 }

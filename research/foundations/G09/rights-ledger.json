@@ -2318,7 +2318,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: html_passages_read; no reproduction clearance. A12.2 limited factual observations, no reproduction clearance."
+      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: html_passages_read; no reproduction clearance. A12.2 limited factual observations, no reproduction clearance. A12.3 original notarial file not inspected; no reproduction clearance."
     },
     {
       "source_id": "S-000085",
@@ -4393,6 +4393,81 @@
         "relicense_third_party_material"
       ],
       "notes": "Describes coverage gaps, overlap with Atlantic journeys and imputed counts. Voyage units are not unique individuals or inland population; no data download, query or estimates extracted."
+    },
+    {
+      "source_id": "S-000167",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item rights before reproduction; no restricted database records or personal data collection.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports parish-specific dates for cessation of calidad in baptism and marriage records, some before independence. Author interprets label changes as more than a single government order; underlying registers not inspected. Shares author/research program with S-000162. Dissertation cites FamilySearch in some chapters; no underlying FamilySearch record, transcription, image or individual linked data imported; do not use as a substitute for restricted records."
+    },
+    {
+      "source_id": "S-000168",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item rights before reproduction; no restricted database records or personal data collection.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports 1789 Galarza case, combining attributed ancestry/status and economic objections; inconclusive judicial file. Author cites FamilySearch for subsequent marriage inference; that inference excluded from this dossier. Court records not independently inspected. Copyright UdeG."
+    },
+    {
+      "source_id": "S-000169",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item rights before reproduction; no restricted database records or personal data collection.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Interviewee self-identifies with Jalisco and Guanajuato roots, recounts family sugarcane work in Tala and identity reflection through workshops. Lived account of self-identification, not independently verified genealogy or colonial transmission. No personal contact or unnecessary phenotypic details retained. Exact edition date and item rights not verified."
     }
   ]
 }

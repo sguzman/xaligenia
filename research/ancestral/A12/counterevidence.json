@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "substep": "A12.3",
+  "checks": [
+    {
+      "id": "CE-A12-01",
+      "claim_ids": [
+        "C-000100",
+        "C-000101",
+        "C-000102",
+        "C-000111"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000162",
+        "S-000125",
+        "S-000166"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H05"
+      ],
+      "result": "Prior sale and baptism series count different events; market activity can remain high despite changing Atlantic imports, and a documented Santo Domingo birthplace supplies neither a complete route nor an African origin. Fernández's price reconstruction is a narrower selected sample. SlaveVoyages method previously inspected, not retested; no data query. 310+1055=1365, but uneven intervals and archive survival prevent inferring growth in unique persons or population.",
+      "decision": "Retain dated sample descriptions; no pooled rates, population estimates, or origin-to-local transmission edge."
+    },
+    {
+      "id": "CE-A12-02",
+      "claim_ids": [
+        "C-000103",
+        "C-000104",
+        "C-000109"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000163",
+        "S-000165",
+        "S-000168"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Three differently situated cases distinguish withdrawn marriage allegation, conditional freedom agreement enforced on appeal, and edited freedom instrument. Cervantes's 1789 Galarza case separately records opposition based on attributed status and livelihood; file inconclusive. Author's later marriage inference relies on FamilySearch citation and is not adopted. No final payment receipt or linked post-emancipation record for María Josefa inspected.",
+      "decision": "No universal emancipation success or marriage outcome; retain agency, institutional constraints and differing procedural outcomes."
+    },
+    {
+      "id": "CE-A12-03",
+      "claim_ids": [
+        "C-000105",
+        "C-000108"
+      ],
+      "prior_claim_ids": [
+        "C-000028",
+        "C-000031"
+      ],
+      "source_ids": [
+        "S-000164",
+        "S-000127",
+        "S-000123",
+        "S-000168",
+        "S-000167"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Guild officers' privileges, local recording conventions, changed calidad between registers and 1789 judicial objections show distinct contexts of status. Cervantes explicitly treats calidad as legal and reputational as well as a social classification. Delgadillo's later parish analysis reports staggered label changes. Neither occupational office nor changed label establishes equal treatment, ancestry or genetic identity.",
+      "decision": "Separate free/enslaved legal status, occupational rank, attributed labels and self-identification; avoid fixed ethnic partitions."
+    },
+    {
+      "id": "CE-A12-04",
+      "claim_ids": [
+        "C-000106",
+        "C-000107"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000023",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000033"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000127",
+        "S-000162"
+      ],
+      "hypotheses": [
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Rural register households and urban notarial sales represent different units and periods. Reused Jalostotitlán cases show mixed legal-status residence and varied household forms. Becerra studies overlap researcher and parish source chain. Changes in baptisms may reflect birth patterns, freedom, migration or recording rather than a uniquely identified demographic mechanism. No new inspection of prior rural source in this check.",
+      "decision": "No pooled urban/rural rate or population-wide household type; no causal explanation established."
+    },
+    {
+      "id": "CE-A12-05",
+      "claim_ids": [
+        "C-000106",
+        "C-000110",
+        "C-000104"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000084",
+        "S-000127",
+        "S-000163"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Olveda (pp.15–16, n.16) reports Teresa Ramos removed her two enslaved daughters from an owner's Guadalajara home after Hidalgo's December 1810 decree; the owner authorized their recovery in an 1817 notarial power. No evidence of successful recapture inspected. The same study reproduces Jalisco's 1824 constitutional prohibition and discusses 1829 decree; these are legal texts, not compliance statistics. This case and prior 1817 parish register contradict immediate universal emancipation after 1810.",
+      "decision": "Distinguish decree, individual assertion of freedom, owner claim, enforcement and verified outcome. No claim of universal compliance at any date."
+    },
+    {
+      "id": "CE-A12-06",
+      "claim_ids": [
+        "C-000102",
+        "C-000108"
+      ],
+      "prior_claim_ids": [
+        "C-000028",
+        "C-000031"
+      ],
+      "source_ids": [
+        "S-000167",
+        "S-000169",
+        "S-000123",
+        "S-000127"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05",
+        "H06"
+      ],
+      "result": "Delgadillo pp.183–184 reports Jesús baptismal calidad ceased in October 1820 and Santuario in June 1821, while Sagrario changed in May 1822 and removed remaining marriage-margin categories later. This challenges a single-date disappearance account. The 2020 interview recounts Jalisco/Guanajuato roots, family sugarcane work in Tala and identity development through civic and family-history work. Contemporary testimony is a separate context; no linked colonial genealogy established.",
+      "decision": "Disappearance of archival terms is not population disappearance. Modern self-identification does not require documentary continuity; no inferred lineage or inherited folkway."
+    }
+  ],
+  "access": [
+    {
+      "source_id": "S-000167",
+      "url": "https://ir.vanderbilt.edu/items/aec79d77-bea0-478e-abd9-4290787cb159",
+      "outcome": "pdf_selected_pages_image_checked",
+      "locator": "pp.183–184, PDF indices 190–191; lines 4550–4584; chapter 5",
+      "note": "Reports parish-specific dates for cessation of calidad in baptism and marriage records, some before independence. Author interprets label changes as more than a single government order; underlying registers not inspected. Shares author/research program with S-000162. Dissertation cites FamilySearch in some chapters; no underlying FamilySearch record, transcription, image or individual linked data imported; do not use as a substitute for restricted records."
+    },
+    {
+      "source_id": "S-000168",
+      "url": "https://www.academia.edu/114268994/Familia_honor_y_eleccion_de_pareja_aplicaci%C3%B3n_de_la_Real_Pragm%C3%A1tica_de_Matrimonios_en_la_Nueva_Galicia_1778_1806",
+      "outcome": "html_passages_read",
+      "locator": "pp.172–177,188–190; HTML 1138–1156,1212–1224; ARAG Civil caja 289 exp.11 f.2–3v",
+      "note": "Reports 1789 Galarza case, combining attributed ancestry/status and economic objections; inconclusive judicial file. Author cites FamilySearch for subsequent marriage inference; that inference excluded from this dossier. Court records not independently inspected. Copyright UdeG."
+    },
+    {
+      "source_id": "S-000169",
+      "url": "https://www.te.gob.mx/paridad_genero/media/pdf/b6b586bddaf217b.pdf",
+      "outcome": "pdf_selected_pages_image_checked",
+      "locator": "printed pp.342–343, PDF indices 340–341; lines 4410–4425",
+      "note": "Interviewee self-identifies with Jalisco and Guanajuato roots, recounts family sugarcane work in Tala and identity reflection through workshops. Lived account of self-identification, not independently verified genealogy or colonial transmission. No personal contact or unnecessary phenotypic details retained. Exact edition date and item rights not verified."
+    },
+    {
+      "source_id": "S-000084",
+      "url": "https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
+      "outcome": "html_passages_read",
+      "locator": "HTML 43–56,86,107; printed pp.15–17, table of state constitutions; AHJ Libros de Notarios José Antonio Mallén 18 Aug 1817 n.16",
+      "note": "Teresa Ramos episode, competing proposals and Jalisco constitutional provision. Alternate SciELO manifestation direct failed; original power not inspected."
+    },
+    {
+      "source_id": "S-000081",
+      "url": "https://www.trayectoriasafro.org/Archivos/",
+      "outcome": "indexed_direct_no_text",
+      "locator": "Directory indexed; direct page zero readable lines",
+      "note": "No dataset or transcriptions imported; no license established."
+    }
+  ],
+  "prior_sources_not_retested": [
+    "S-000123",
+    "S-000125",
+    "S-000127",
+    "S-000162",
+    "S-000163",
+    "S-000164",
+    "S-000165",
+    "S-000166"
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "No linked African-origin, migration, local practice and intergenerational record chain."
+    },
+    {
+      "id": "H02",
+      "assessment": "Freedom litigation, militia jurisdiction, emancipation law and parish categories are material institutional contexts."
+    },
+    {
+      "id": "H03",
+      "assessment": "Labor demand, local exchange and rural/urban settings remain viable explanations; samples not matched."
+    },
+    {
+      "id": "H04",
+      "assessment": "Legal status, gender, occupation, wealth and household roles vary; selected cases not population-representative."
+    },
+    {
+      "id": "H05",
+      "assessment": "Sales versus baptisms, changing labels and surviving legal files sample distinct units; shared source chains remain."
+    },
+    {
+      "id": "H06",
+      "assessment": "Negotiated status and self-identification provide alternatives to unchanged transmission."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin practice",
+        "status": "not_met"
+      },
+      {
+        "id": "B2",
+        "label": "Named forced or free migration route",
+        "status": "not_met"
+      },
+      {
+        "id": "B3",
+        "label": "Linked destination and intervening records",
+        "status": "not_met"
+      },
+      {
+        "id": "B4",
+        "label": "Dated local practice",
+        "status": "partial"
+      },
+      {
+        "id": "B5",
+        "label": "Independent comparison excluding rivals",
+        "status": "not_met"
+      }
+    ],
+    "matched_pairs": 0,
+    "edge_promoted": false
+  },
+  "missing_voices": [
+    "Direct African-born testimony and migration route",
+    "Original freedom instruments, receipts and post-judgment records",
+    "Matched free and enslaved rural household strata",
+    "Independent historical and present-day family links; interview is testimony not verified genealogy"
+  ],
+  "read_counts": {
+    "new_sources": 3,
+    "new_pdf_page_images_checked": 4,
+    "original_historical_manuscripts_inspected": 0,
+    "restricted_dataset_imports": 0
+  },
+  "decision": "O12 remains candidate. No promoted transmission or ancestry edge. Separate urban, rural, wider Nueva Galicia, national law and contemporary comparison; latter not counted in existing historical coverage.",
+  "new_claim_ids": [],
+  "new_sources": [
+    "S-000167",
+    "S-000168",
+    "S-000169"
+  ]
+}
