@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "campaign": "R01",
+  "substep": "R01.2",
+  "as_of": "2026-12-12",
+  "sources": {
+    "S-000077": {
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+      "level": "edited_primary_transcription",
+      "genre": "collective petition",
+      "language": "Nahuatl",
+      "cluster": "Sayula-petition",
+      "note": "Published paleography and editors' translation, numbered lines 1–25 inspected. No original image. Article noncommercial license per prior access log."
+    },
+    "S-000070": {
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+      "level": "secondary_passage",
+      "genre": "historical study of confraternity accounts",
+      "language": "Spanish with Nahuatl examples",
+      "cluster": "SanGaspar-Zalatitan-accounts",
+      "note": "Printed pages 19 and 28 screenshot checked; pp.20,29 and abstract parsed. No manuscript access or FamilySearch use. CC BY-NC 4.0 per catalog."
+    },
+    "S-000074": {
+      "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+      "level": "secondary_passage",
+      "genre": "archival economic history",
+      "language": "Spanish",
+      "cluster": "DeLeon-wheat-study",
+      "note": "Publisher HTML introduction, paragraphs discussing repartimiento and earlier historiography, read. Original archive not independently checked."
+    },
+    "S-000073": {
+      "url": "https://www.letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/7444",
+      "level": "abstract",
+      "genre": "municipal fiscal history",
+      "language": "Spanish",
+      "cluster": "Torres-fiscal-study",
+      "note": "Abstract inspected; XML landing page did not expose article text in retrieval. No substantive practice claim beyond author summary."
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000001",
+      "claim_type": "observed_practice",
+      "statement": "The published petition names local officeholders as collective petitioners and is written in Nahuatl.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners: local officers and principales",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "dimension_ids": [
+        "D08",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 1–7, 19–25",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Attests a particular written action, not general literacy or political autonomy."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000002",
+      "claim_type": "attributed_perception",
+      "statement": "Petitioners report leasing religious corporate property and assert an intended transfer of a house to their hospital after the lessee's death.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "dimension_ids": [
+        "D01",
+        "D04",
+        "D06",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 7–15",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Allegation within a dispute; testament, ownership and outcome unverified; D04 only testamentary intention, not a household inheritance pattern."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000003",
+      "claim_type": "attributed_perception",
+      "statement": "Petitioners invoke a familial relationship to the governor and employ deferential religious language in seeking aid.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners addressing governor",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "dimension_ids": [
+        "D08",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 4–6, 14–18",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Petition rhetoric; not evidence of sincere private sentiments or universal self-conception. D13 limited collective rhetorical positioning."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000004",
+      "claim_type": "observed_practice",
+      "statement": "The researchers identify expenditures supporting sick and impoverished people and religious services.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "1672–1683",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D06",
+        "D12"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, expense categories 1–2",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Secondary report of institutional spending, not all households; no population coverage."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000005",
+      "claim_type": "observed_practice",
+      "statement": "The accounts distinguish local Marian feast dates and document costs of hospitality, music and pyrotechnics.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "1672–1683",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D06",
+        "D10",
+        "D11"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, expense category 3",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Institutional festival hospitality only; no inference about emotional temperament or everyday hosting."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000006",
+      "claim_type": "observed_practice",
+      "statement": "A collection of 50 pesos was recorded for a bell.",
+      "scope": {
+        "place": "San Gaspar",
+        "date_range": "1675",
+        "actors": "confraternity",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D06",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, note 16",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "The article does not establish whether the amount was the full price."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000007",
+      "claim_type": "observed_practice",
+      "statement": "The authors report a donation associated with a visitor using hot water baths.",
+      "scope": {
+        "place": "San Gaspar",
+        "date_range": "June 1682",
+        "actors": "visitor identified in accounts",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, note 13",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Single episode; visitor's purpose uncertain; no verified modern site identification."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000008",
+      "claim_type": "observed_practice",
+      "statement": "Monthly receipts in one annual report bear confirmation from four offices.",
+      "scope": {
+        "place": "San Gaspar",
+        "date_range": "1673",
+        "actors": "confraternity officers",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.20, paragraph on signatures",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Authors treat practice as unusual; their reason for multiple signatures is a hypothesis."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000009",
+      "claim_type": "observed_practice",
+      "statement": "One report alternates income contributions between town and confraternity.",
+      "scope": {
+        "place": "Zalatitán",
+        "date_range": "1681",
+        "actors": "confraternity and town",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.20, paragraph on alternating income",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Reported as unusual; other years absent or different; not a stable rule."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000010",
+      "claim_type": "observed_practice",
+      "statement": "Written Nahuatl accounts incorporate Spanish terms for liturgical objects and medical supplies.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "late 17th century",
+        "actors": "scribes",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D09",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.28, La cotidianidad a través del contacto lingüístico",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Written administrative register only; evidence of lexical contact, not spoken-language prevalence or complete cultural genealogy."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000011",
+      "claim_type": "observed_practice",
+      "statement": "Reported food purchases for sick people include both introduced and locally established foods.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "late 17th century",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "dimension_ids": [
+        "D02"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.29, paragraph on alimentación",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Institutional diet in illness, not normal domestic meals or relative frequencies. Text parsed; this page not image checked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000012",
+      "claim_type": "interpretive_synthesis",
+      "statement": "De León argues compulsory Indigenous labor remained important to regional wheat cultivation into the early eighteenth century.",
+      "scope": {
+        "place": "Guadalajara and surrounding estates",
+        "date_range": "17th–early 18th centuries",
+        "actors": "estate owners and assigned Indigenous laborers",
+        "comparison_context": "urban-regional comparison"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000074",
+          "locator": "Introduction, paragraphs on repartimiento and its persistence",
+          "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "archival economic history",
+          "original_language": "Spanish",
+          "independence_cluster": "DeLeon-wheat-study",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Author interpretation from assignment records, not independently examined; assignment does not establish actual days worked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000013",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The historian attributes recurrent urban wheat scarcity partly to commercial withholding and municipal complicity rather than insufficient aggregate output alone.",
+      "scope": {
+        "place": "Guadalajara",
+        "date_range": "17th century",
+        "actors": "residents, officials and merchants",
+        "comparison_context": "urban-regional comparison"
+      },
+      "dimension_ids": [
+        "D02",
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000074",
+          "locator": "Introduction, paragraphs on shortages and author's central hypothesis",
+          "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "archival economic history",
+          "original_language": "Spanish",
+          "independence_cluster": "DeLeon-wheat-study",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Causal hypothesis attributed to historian; no production balance or household consumption independently reconstructed."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000014",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Torres Morales describes municipal tax revenue and alternative financing when normal revenue failed to meet needs.",
+      "scope": {
+        "place": "Guadalajara",
+        "date_range": "17th century",
+        "actors": "municipal government",
+        "comparison_context": "urban-regional comparison"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000073",
+          "locator": "Abstract, paragraphs 1–3",
+          "url": "https://www.letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/7444",
+          "access_level": "abstract",
+          "genre": "municipal fiscal history",
+          "original_language": "Spanish",
+          "independence_cluster": "Torres-fiscal-study",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Abstract only; institutional context lead, not independent evidence of household practices."
+      ],
+      "status": "candidate",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000015",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Researchers did not confirm an epidemic explanation for death patterns in the examined sources.",
+      "scope": {
+        "place": "Guadalajara and adjacent communities",
+        "date_range": "late 17th century",
+        "actors": "modern researchers",
+        "comparison_context": "urban-regional comparison"
+      },
+      "dimension_ids": [
+        "D12"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "Abstract pp.1–2",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "limitations": [
+        "Negative finding bounded to study; does not prove no local outbreak occurred."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    }
+  ],
+  "coverage": [
+    {
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000002"
+      ],
+      "core_claim_ids": [],
+      "limitations": "Contextual or abstract evidence only; no core practice established."
+    },
+    {
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000011",
+        "C-000013"
+      ],
+      "core_claim_ids": [
+        "C-000011",
+        "C-000013"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "limitations": "No core claim established in this tranche."
+    },
+    {
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000002"
+      ],
+      "core_claim_ids": [],
+      "limitations": "Contextual or abstract evidence only; no core practice established."
+    },
+    {
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "limitations": "No core claim established in this tranche."
+    },
+    {
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000002",
+        "C-000004",
+        "C-000005",
+        "C-000006"
+      ],
+      "core_claim_ids": [
+        "C-000004",
+        "C-000005",
+        "C-000006"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000002",
+        "C-000006",
+        "C-000007",
+        "C-000009",
+        "C-000012",
+        "C-000013"
+      ],
+      "core_claim_ids": [
+        "C-000006",
+        "C-000007",
+        "C-000009",
+        "C-000012",
+        "C-000013"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000001",
+        "C-000003",
+        "C-000008",
+        "C-000009",
+        "C-000013",
+        "C-000014"
+      ],
+      "core_claim_ids": [
+        "C-000008",
+        "C-000009",
+        "C-000013"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000001",
+        "C-000010"
+      ],
+      "core_claim_ids": [
+        "C-000010"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000005"
+      ],
+      "core_claim_ids": [
+        "C-000005"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000005"
+      ],
+      "core_claim_ids": [
+        "C-000005"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000004",
+        "C-000015"
+      ],
+      "core_claim_ids": [
+        "C-000004",
+        "C-000015"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    },
+    {
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000003"
+      ],
+      "core_claim_ids": [],
+      "limitations": "Contextual or abstract evidence only; no core practice established."
+    },
+    {
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "limitations": "No explicit self/outsider characterization extracted; visitor label not a stereotype."
+    },
+    {
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000010",
+        "C-000012"
+      ],
+      "core_claim_ids": [
+        "C-000010",
+        "C-000012"
+      ],
+      "limitations": "Only narrow source-specific evidence; no regional generalization."
+    }
+  ],
+  "source_independence_note": "Four consulted works, three with substantive readable text, one abstract. Multiple entries from one work are not independent corroboration. The two village accounts are described by the same study, not independently inspected.",
+  "primary_scans_inspected": 0,
+  "edited_primary_texts_inspected": 1,
+  "rights": "No copying of source expression, images or datasets; original limited factual paraphrases and links only."
+}

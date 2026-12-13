@@ -13,3 +13,7 @@ R01.1 access reconnaissance complete within bounded scope; R01 itself remains in
 
 ## Unresolved
 Original Audiencia scans, exact Sayula shelfmark, original Zalatitán/Sagrario records, Analco/Mexicaltzingo map, municipal portal retrieval, notarial online access, and item-level reuse permissions. Sayula and Amatitán are contextual comparison cases routed also to R03, not assumed part of an Atemajac household sample.
+
+## R01.2 — Claim ledger
+
+See [evidence notes](evidence-notes.md), [claims](claims.json) and [coverage matrix](coverage.csv). 15 records, all explicitly bounded by source access and context. Three substantive texts and one abstract inspected; article pages 19 and 28 image checked. No primary scans or item clearance. R01.3 next; R01 remains in progress.
