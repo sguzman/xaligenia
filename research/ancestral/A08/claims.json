@@ -1,0 +1,1575 @@
+{
+  "schema_version": 1,
+  "campaign": "A08",
+  "substep": "A08.2",
+  "as_of": "2026-12-13",
+  "sources": {
+    "S-000150": {
+      "url": "https://www.revistadelauniversidad.mx/articles/cb53f546-12c4-464e-b202-12402c6900ac/pintura-que-hicieron-los-yndios-el-mapa-caxcan-de-teocaltiche-y-la-guerra-del-mixton",
+      "author": "Modern essay author not named in retrieved passage",
+      "genre": "Modern interpretive essay on Indigenous-authored colonial map",
+      "cluster": "Map-Teocaltiche"
+    },
+    "S-000151": {
+      "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+      "author": "Ricardo Medina García",
+      "genre": "Scholarly dissertation with edited primary-source material",
+      "cluster": "Medina-petitions"
+    },
+    "S-000152": {
+      "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+      "author": "Covarrubias and Rosas; attributed interviewees",
+      "genre": "Journalistic/academic report incorporating interviews and community publication",
+      "cluster": "Mezcala-report"
+    },
+    "S-000154": {
+      "url": "https://www.academia.edu/41268410/De_buenos_mexicanos_cristianos_soldados_y_valientes_pueblos_coras_y_huicholes_en_la_configuraci%C3%B3n_de_una_regi%C3%B3n_1840_1880",
+      "author": "Regina Lira Larios",
+      "genre": "Historical scholarship",
+      "cluster": "Lira-mission-history"
+    },
+    "S-000060": {
+      "url": "https://www.inali.gob.mx/detalle/lengua-wixarika-huichol",
+      "author": "INALI",
+      "genre": "institutional_or_scholarly_reference",
+      "cluster": "INALI-2020-census"
+    },
+    "S-000153": {
+      "url": "https://www.wixarika.org/es/plan-de-justicia-de-los-pueblos-wixarika-naayeri-odam-y-meshikan",
+      "author": "INPI and participating traditional authorities (reported)",
+      "genre": "Institutional plan reporting joint traditional-authority and government consultations",
+      "cluster": "INPI-joint-plan"
+    },
+    "S-000061": {
+      "url": "https://www.inali.gob.mx/detalle/lengua-naayeri-cora",
+      "author": "INALI and reported council consensus",
+      "genre": "institutional_or_scholarly_reference",
+      "cluster": "INALI-2020-census"
+    },
+    "S-000155": {
+      "url": "https://www.academia.edu/78602753/Costumbre_y_cosmopol%C3%ADtica_n%C3%A1ayeri_El_dilema_del_hermetismo_y_la_lucha_por_el_territorio_en_contra_de_los_megaproyectos",
+      "author": "Maria Benciolini",
+      "genre": "Ethnohistorical synthesis and ethnography",
+      "cluster": "Benciolini-ethnography"
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000087",
+      "claim_type": "attributed_perception",
+      "statement": "The essay attributes a late-sixteenth-century map's narrative to Caxcan illustrators and its Spanish annotations to Hernando de Gallegos.",
+      "scope": {
+        "scope_id": "I01",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Teocaltiche",
+        "date_range": "ca. 1584–1585",
+        "actors": "Modern essay author not named in retrieved passage",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D13",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000150",
+          "locator": "HTML 8–10,17–19",
+          "url": "https://www.revistadelauniversidad.mx/articles/cb53f546-12c4-464e-b202-12402c6900ac/pintura-que-hicieron-los-yndios-el-mapa-caxcan-de-teocaltiche-y-la-guerra-del-mixton",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Modern interpretive essay on Indigenous-authored colonial map",
+          "author_or_speaker": "Modern essay author not named in retrieved passage",
+          "original_language": "Spanish",
+          "independence_cluster": "Map-Teocaltiche",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Retrospective narrative; caption 1584 versus prose circa 1585; no direct map inspection or validation of precontact chronology."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000088",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Medina distinguishes the geographic label La Tequexa from population labels and notes that the Teocaltiche account does not allocate each listed town to that plateau.",
+      "scope": {
+        "scope_id": "I02",
+        "period_ids": [
+          "T01",
+          "T02"
+        ],
+        "place": "Teocaltiche province",
+        "date_range": "late 16th–17th centuries",
+        "actors": "Ricardo Medina García",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D09",
+        "D14"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000151",
+          "locator": "pp.99–100, notes 296–300; HTML 503–508",
+          "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Scholarly dissertation with edited primary-source material",
+          "author_or_speaker": "Ricardo Medina García",
+          "original_language": "English; Nahuatl and Spanish source material",
+          "independence_cluster": "Medina-petitions",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Colonial chroniclers and Baus-dependent interpretation; no native-language identification or exact ethnic border."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000089",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Medina records competing Caxcan and Tecuexe classifications of Tala and mixed Tecuexe/Coca attestations for Tonalá and Tlajomulco.",
+      "scope": {
+        "scope_id": "I02",
+        "period_ids": [
+          "T01",
+          "T02"
+        ],
+        "place": "Tala, Tonalá, Tlajomulco",
+        "date_range": "late 16th–17th centuries",
+        "actors": "Ricardo Medina García",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D14"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000151",
+          "locator": "p.101, table 2-5, notes 301–304; HTML 512–517",
+          "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Scholarly dissertation with edited primary-source material",
+          "author_or_speaker": "Ricardo Medina García",
+          "original_language": "English; Nahuatl and Spanish source material",
+          "independence_cluster": "Medina-petitions",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Different authors, periods and administrative units; no exclusive assignment or direct self-identification."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000090",
+      "claim_type": "observed_practice",
+      "statement": "Medina reports late-sixteenth-century descriptions of Coca speech alongside Nahuatl in the Poncitlán–Cuitzeo area.",
+      "scope": {
+        "scope_id": "I03",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Poncitlán–Cuitzeo",
+        "date_range": "1580s",
+        "actors": "Ricardo Medina García",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000151",
+          "locator": "pp.104–105, note 314; HTML 528–530",
+          "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Scholarly dissertation with edited primary-source material",
+          "author_or_speaker": "Ricardo Medina García",
+          "original_language": "English; Nahuatl and Spanish source material",
+          "independence_cluster": "Medina-petitions",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Not a population count or proof of later identity."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000091",
+      "claim_type": "observed_practice",
+      "statement": "Medina describes local trading and fishing activity, including Arregui's report of fish sales in Guadalajara.",
+      "scope": {
+        "scope_id": "I03",
+        "period_ids": [
+          "T01",
+          "T02"
+        ],
+        "place": "Poncitlán, Xamain and Guadalajara",
+        "date_range": "late 16th–early 17th centuries",
+        "actors": "Ricardo Medina García",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000151",
+          "locator": "pp.105–106, notes 317–322; HTML 531–540",
+          "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Scholarly dissertation with edited primary-source material",
+          "author_or_speaker": "Ricardo Medina García",
+          "original_language": "English; Nahuatl and Spanish source material",
+          "independence_cluster": "Medina-petitions",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Selected colonial observations, not an occupational generalization to all Coca communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000092",
+      "claim_type": "observed_practice",
+      "statement": "Bastos describes reconsideration of land inheritance and cooperation between elders and younger participants in territorial defense beginning around 2007.",
+      "scope": {
+        "scope_id": "I03",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Mezcala de la Asunción",
+        "date_range": "2007 and subsequent years as reported",
+        "actors": "Covarrubias and Rosas; attributed interviewees",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D04",
+        "D08",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000152",
+          "locator": "HTML 30–36",
+          "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Journalistic/academic report incorporating interviews and community publication",
+          "author_or_speaker": "Covarrubias and Rosas; attributed interviewees",
+          "original_language": "Spanish",
+          "independence_cluster": "Mezcala-report",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Mediated interview; no assembly minutes or inheritance files inspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000093",
+      "claim_type": "attributed_perception",
+      "statement": "The report records Coca self-identification among Mezcala residents despite reported local loss of the Coca language.",
+      "scope": {
+        "scope_id": "I03",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Mezcala de la Asunción",
+        "date_range": "report discussing 2012-era recognition",
+        "actors": "Covarrubias and Rosas; attributed interviewees",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D13",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000152",
+          "locator": "HTML 10–15",
+          "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Journalistic/academic report incorporating interviews and community publication",
+          "author_or_speaker": "Covarrubias and Rosas; attributed interviewees",
+          "original_language": "Spanish",
+          "independence_cluster": "Mezcala-report",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Exact language loss date uncertain; no continuous genealogy or present legal status established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000094",
+      "claim_type": "observed_practice",
+      "statement": "Lira describes mission rebuilding, interpreters used by missionaries and continuing regional commerce during nineteenth-century evangelization.",
+      "scope": {
+        "scope_id": "I05",
+        "period_ids": [
+          "T04"
+        ],
+        "place": "Wixárika mission communities, Sierra del Nayar",
+        "date_range": "1842–1858",
+        "actors": "Regina Lira Larios",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D06",
+        "D07",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000154",
+          "locator": "pp.1110–1112; HTML 83–90",
+          "url": "https://www.academia.edu/41268410/De_buenos_mexicanos_cristianos_soldados_y_valientes_pueblos_coras_y_huicholes_en_la_configuraci%C3%B3n_de_una_regi%C3%B3n_1840_1880",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Historical scholarship",
+          "author_or_speaker": "Regina Lira Larios",
+          "original_language": "Spanish",
+          "independence_cluster": "Lira-mission-history",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Selected ecclesiastical reports filtered through scholarship; no claim of unchanged ritual or uniform practice."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000095",
+      "claim_type": "demographic_observation",
+      "statement": "INALI reports 60,263 Wixárika speakers and four catalogued linguistic variants.",
+      "scope": {
+        "scope_id": "I05",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Mexico",
+        "date_range": "2020 census, reported 2025",
+        "actors": "INALI",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000060",
+          "locator": "HTML 19–38; Datos lingüísticos, Población hablante",
+          "url": "https://www.inali.gob.mx/detalle/lengua-wixarika-huichol",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "institutional_or_scholarly_reference",
+          "author_or_speaker": "INALI",
+          "original_language": "Spanish",
+          "independence_cluster": "INALI-2020-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Speakers not total ethnic population; census not independently inspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000096",
+      "claim_type": "observed_practice",
+      "statement": "The joint justice plan records a regional assembly at Nueva Colonia involving Naayeri, O'dam and Mexicanero authorities and expanding planning to four peoples.",
+      "scope": {
+        "scope_id": "I05",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Nueva Colonia, Mezquitic, Jalisco",
+        "date_range": "21–23 April 2022",
+        "actors": "INPI and participating traditional authorities (reported)",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000153",
+          "locator": "HTML 45–64",
+          "url": "https://www.wixarika.org/es/plan-de-justicia-de-los-pueblos-wixarika-naayeri-odam-y-meshikan",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Institutional plan reporting joint traditional-authority and government consultations",
+          "author_or_speaker": "INPI and participating traditional authorities (reported)",
+          "original_language": "Spanish",
+          "independence_cluster": "INPI-joint-plan",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Joint institutional account; not independent testimony from each group or proof of policy outcomes."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000097",
+      "claim_type": "attributed_perception",
+      "statement": "In the edited Nahuatl letter, Francisco Nayari presents himself as a Christian ruler and invokes recognition by royal and noble authorities while addressing the bishop.",
+      "scope": {
+        "scope_id": "I06",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Tzacamota, El Gran Nayar",
+        "date_range": "1649 (editor's dating)",
+        "actors": "Francisco Nayari addressing bishop",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D08",
+        "D09",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000151",
+          "locator": "Appendix B, 1649a Tzacamota, document lines 6–15, printed pp.363–364; HTML 1781–1786",
+          "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_primary_transcription_translation",
+          "genre": "Scholarly dissertation with edited primary-source material",
+          "author_or_speaker": "Francisco Nayari, edited by Medina García",
+          "original_language": "English; Nahuatl and Spanish source material",
+          "independence_cluster": "Medina-petitions",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Selected edited transcription and translation, not archival original; diplomatic self-presentation does not independently establish royal appointment."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000098",
+      "claim_type": "demographic_observation",
+      "statement": "INALI reports 33,226 Naayeri speakers and a council-and-speaker agreement on five linguistic variants replacing an earlier eight-variant description.",
+      "scope": {
+        "scope_id": "I06",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Mexico",
+        "date_range": "2020 census, reported 2025",
+        "actors": "INALI and reported council consensus",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000061",
+          "locator": "HTML 30–45, Datos lingüísticos, Población hablante",
+          "url": "https://www.inali.gob.mx/detalle/lengua-naayeri-cora",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "institutional_or_scholarly_reference",
+          "author_or_speaker": "INALI and reported council consensus",
+          "original_language": "Spanish",
+          "independence_cluster": "INALI-2020-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Speakers not total ethnic population. Older risk classification uses older categories. Female counts conflict (16,981 vs 16,891), excluded."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    },
+    {
+      "id": "C-000099",
+      "claim_type": "observed_practice",
+      "statement": "Benciolini describes formation of the Consejo Náayeri in 2013 and cooperation with Wixárika representatives over territorial and cultural concerns about a hydroelectric proposal.",
+      "scope": {
+        "scope_id": "I06",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Nayarit, San Pedro river basin",
+        "date_range": "2013–2014, reported 2019",
+        "actors": "Maria Benciolini",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "dimension_ids": [
+        "D06",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000155",
+          "locator": "p.170, HTML 85–89; p.177, HTML 129–133",
+          "url": "https://www.academia.edu/78602753/Costumbre_y_cosmopol%C3%ADtica_n%C3%A1ayeri_El_dilema_del_hermetismo_y_la_lucha_por_el_territorio_en_contra_de_los_megaproyectos",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Ethnohistorical synthesis and ethnography",
+          "author_or_speaker": "Maria Benciolini",
+          "original_language": "Spanish",
+          "independence_cluster": "Benciolini-ethnography",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A08.3",
+      "limitations": [
+        "Dated reported coalition, not current dam status or universal consensus; sensitive ritual specifics excluded."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected source passage inspected 2026-12-13; underlying original not independently inspected."
+    }
+  ],
+  "reused_claims": [],
+  "coverage": [
+    {
+      "scope_id": "I01",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000087"
+      ],
+      "core_claim_ids": [
+        "C-000087"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I01",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000087"
+      ],
+      "core_claim_ids": [
+        "C-000087"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000088"
+      ],
+      "core_claim_ids": [
+        "C-000088"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000088",
+        "C-000089"
+      ],
+      "core_claim_ids": [
+        "C-000088",
+        "C-000089"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I02",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000092"
+      ],
+      "core_claim_ids": [
+        "C-000092"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000091"
+      ],
+      "core_claim_ids": [
+        "C-000091"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000092"
+      ],
+      "core_claim_ids": [
+        "C-000092"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000090",
+        "C-000093"
+      ],
+      "core_claim_ids": [
+        "C-000090",
+        "C-000093"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000093"
+      ],
+      "core_claim_ids": [
+        "C-000093"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I03",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000092"
+      ],
+      "core_claim_ids": [
+        "C-000092"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000094"
+      ],
+      "core_claim_ids": [
+        "C-000094"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000094"
+      ],
+      "core_claim_ids": [
+        "C-000094"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000096"
+      ],
+      "core_claim_ids": [
+        "C-000096"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000094",
+        "C-000095"
+      ],
+      "core_claim_ids": [
+        "C-000094",
+        "C-000095"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I05",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000099"
+      ],
+      "core_claim_ids": [
+        "C-000099"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000097",
+        "C-000099"
+      ],
+      "core_claim_ids": [
+        "C-000097",
+        "C-000099"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000097",
+        "C-000098"
+      ],
+      "core_claim_ids": [
+        "C-000097",
+        "C-000098"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000097"
+      ],
+      "core_claim_ids": [
+        "C-000097"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated selected report; see claim limitations."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "I06",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    }
+  ],
+  "primary_manuscripts_inspected": 0,
+  "edited_primary_document_passages_checked": 1,
+  "source_independence_note": "Medina is partly derivative of Baus and colonial authors; multiple passages are not independent. INALI shares census basis. Joint plan is not independent evidence for each group.",
+  "rights": "Original factual notes and links only. No item clearance, copied text, maps or sensitive ritual details.",
+  "access_limits": [
+    "Baus works unread; S-000156/157 index only.",
+    "S-000071/076/077 and prior Sayula/Cacoma/Los Altos observations retained as regional context, not reassigned ethnic identities.",
+    "No original map, AHAG manuscript, community newspaper or title inspected; precontact chronology and current legal status unverified."
+  ]
+}
