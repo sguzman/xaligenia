@@ -974,7 +974,7 @@
       "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232020000100003&script=sci_arttext_plus&tlng=es",
       "source_type": "secondary",
       "access_date": "2026-12-12",
-      "access_status": "relevant_passage_read",
+      "access_status": "html_intro_read",
       "access_basis": "G04 web research; specific limits recorded in notes",
       "campaigns": [
         "G04",
@@ -990,7 +990,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual observations and links; no third-party files or geometry",
       "rights_status": "G04_limited_facts_only",
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well.",
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1: Jesús Gómez Serrano, abstract and introduction HTML lines 50–101 read; later find calls failed; no new provincial counts extracted.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -3232,6 +3232,106 @@
       "allowed_uses": "Original limited factual notes and links only",
       "rights_status": "R03_limited_facts_only",
       "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000141",
+      "citation": "María Pamela Rubio Velasco, El ciclo vital de los hogares de la Tierra de Ciudad Rodrigo según el Catastro de Ensenada, in Inflexiones vitales. Trayectorias familiares y cursos de vida en España (siglos XVII-XX), pp.91 ff.",
+      "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+      "access_status": "html_passages_read",
+      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending.",
+      "campaigns": [
+        "A03",
+        "R02",
+        "X01",
+        "X09"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.1 actual web retrieval or search-indexed lead, see access log",
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
+      "rights_status": "A03_limited_facts_only",
+      "claim_extraction_status": "pending_A03.2"
+    },
+    {
+      "id": "S-000142",
+      "citation": "Eufemio Lorenzo Sanz, La emigración de castellanos y leoneses a América en los siglos XVI y XVII, in El sueño de muchos: La emigración castellana y leonesa a América, exhibition catalogue, UNED Zamora and Diputación Provincial de Zamora (2005), ISBN 84-933376-1-7",
+      "url": "https://publicaciones.unedzamora.es/wp-content/uploads/2024/04/2005-El-Sueno-de-Muchos.-Estudios.pdf",
+      "access_status": "pdf_selected_pages_image_checked",
+      "notes": "Printed pp.18 and 25, PDF indices 15 and 22, image checked. p.18 early Antillean-stage data derived from Boyd-Bowman; p.25 reported destination share New Spain 31%, Peru 30%. No denominator from that page adopted; corpus not all migration or Jalisco-specific. Copyright authors and Centro UNED de Zamora.",
+      "campaigns": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "G03"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.1 actual web retrieval or search-indexed lead, see access log",
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
+      "rights_status": "A03_limited_facts_only",
+      "claim_extraction_status": "pending_A03.2"
+    },
+    {
+      "id": "S-000143",
+      "citation": "PARES, Expediente de información y licencia de pasajero a Indias de Catalina Hernández, description 135702",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/135702",
+      "access_status": "indexed_catalog_direct_failed",
+      "notes": "Indexed description names Catalina Hernández, servant of Miguel Gasco de Velasco, born and resident in Salamanca, daughter of Francisco Merchan and Francisca Hernández, intended destination Nueva España. Direct retrieval failed. Date/signature and original record unverified; license does not establish travel or residence.",
+      "campaigns": [
+        "A03",
+        "X01",
+        "X09"
+      ],
+      "source_type": "primary_catalog",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.1 actual web retrieval or search-indexed lead, see access log",
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
+      "rights_status": "A03_limited_facts_only",
+      "claim_extraction_status": "lead_only"
+    },
+    {
+      "id": "S-000144",
+      "citation": "Clara Isabel López Benito, study of four letters of Isabel Maldonado, Salamanca Revista de Estudios (exact article title and issue to verify)",
+      "url": "https://www.lasalina.es/documentacion/revistadeestudios/53-2-2.pdf",
+      "access_status": "indexed_pdf_direct_failed",
+      "notes": "Search-indexed excerpts at URL fragments page=315–317,335; article refers to four letters by elite Salamanca-born Isabel Maldonado and other emigrants' letters. Direct PDF retrieval failed; no text or facts promoted. Compilation filename may not identify original issue; verify title and destination.",
+      "campaigns": [
+        "A03",
+        "X01",
+        "X06",
+        "X07",
+        "X09"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.1 actual web retrieval or search-indexed lead, see access log",
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
+      "rights_status": "A03_limited_facts_only",
+      "claim_extraction_status": "lead_only"
+    },
+    {
+      "id": "S-000145",
+      "citation": "Distribución de la propiedad del suelo en la provincia de Salamanca a mediados del siglo XVIII, bibliographic lead",
+      "url": "https://www.heras-santos.net/Publicaciones/Distribucion%20propiedad%20suelo%20provincia%20salamanca.pdf#page=3",
+      "access_status": "indexed_pdf_lead_only",
+      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead.",
+      "campaigns": [
+        "A03",
+        "X03"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.1 actual web retrieval or search-indexed lead, see access log",
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
+      "rights_status": "A03_limited_facts_only",
+      "claim_extraction_status": "lead_only"
     }
   ]
 }

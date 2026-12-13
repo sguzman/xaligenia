@@ -1177,7 +1177,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "relevant_passage_read",
+      "access_status": "html_intro_read",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -1194,7 +1194,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well."
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1 selected introductory passages; no item clearance."
     },
     {
       "source_id": "S-000042",
@@ -3738,6 +3738,131 @@
         "relicense_third_party_material"
       ],
       "notes": "Abstract reports dating of burned artifacts in Xochitécatl-Cacaxtla, Tlaxcala; full study not read. Date of oven use distinct from demonstrated distillation."
+    },
+    {
+      "source_id": "S-000141",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition and item rights before any reproduction; original archival items uninspected.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending."
+    },
+    {
+      "source_id": "S-000142",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition and item rights before any reproduction; original archival items uninspected.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Printed pp.18 and 25, PDF indices 15 and 22, image checked. p.18 early Antillean-stage data derived from Boyd-Bowman; p.25 reported destination share New Spain 31%, Peru 30%. No denominator from that page adopted; corpus not all migration or Jalisco-specific. Copyright authors and Centro UNED de Zamora."
+    },
+    {
+      "source_id": "S-000143",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_catalog_direct_failed",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition and item rights before any reproduction; original archival items uninspected.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed description names Catalina Hernández, servant of Miguel Gasco de Velasco, born and resident in Salamanca, daughter of Francisco Merchan and Francisca Hernández, intended destination Nueva España. Direct retrieval failed. Date/signature and original record unverified; license does not establish travel or residence."
+    },
+    {
+      "source_id": "S-000144",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_pdf_direct_failed",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition and item rights before any reproduction; original archival items uninspected.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Search-indexed excerpts at URL fragments page=315–317,335; article refers to four letters by elite Salamanca-born Isabel Maldonado and other emigrants' letters. Direct PDF retrieval failed; no text or facts promoted. Compilation filename may not identify original issue; verify title and destination."
+    },
+    {
+      "source_id": "S-000145",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_pdf_lead_only",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition and item rights before any reproduction; original archival items uninspected.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead."
     }
   ]
 }

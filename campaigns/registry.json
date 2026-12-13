@@ -178,14 +178,25 @@
       "group": "Ancestral population dossiers",
       "title": "Castile and León",
       "deliverable": "Separate relevant subregions, class differences and institutional traditions.",
-      "status": "queued",
+      "status": "in_progress",
       "depends_on": [
         "G01",
         "G02",
         "G09",
         "R03"
       ],
-      "execution_plan": "research/ancestral/A03/plan.json"
+      "execution_plan": "research/ancestral/A03/plan.json",
+      "substep_status": {
+        "A03.1": "complete_bounded_access_test",
+        "A03.2": "next",
+        "A03.3": "queued",
+        "A03.4": "queued"
+      },
+      "outputs": [
+        "research/ancestral/A03/plan.json",
+        "research/ancestral/A03/access.json",
+        "research/ancestral/A03/README.md"
+      ]
     },
     {
       "id": "A04",
