@@ -54,10 +54,17 @@
       "group": "Global foundations",
       "title": "Historical geography",
       "deliverable": "Build temporal place gazetteer and boundary crosswalk; distinguish settlements from modern states.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G04/README.md",
+        "research/foundations/G04/gazetteer.json",
+        "research/foundations/G04/crosswalk.csv",
+        "research/templates/place.json"
+      ],
+      "completion_scope": "Bounded Jalisco-first temporal gazetteer and nationwide routing crosswalk; geometries, precise historical boundaries and exhaustive local reconstruction deferred to existing dossiers."
     },
     {
       "id": "G05",

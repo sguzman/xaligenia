@@ -1,0 +1,18 @@
+{
+  "id": null,
+  "name": null,
+  "aliases": [],
+  "type": null,
+  "source_id": null,
+  "locator": null,
+  "attested_from": null,
+  "attested_to": null,
+  "date_precision": null,
+  "geometry": null,
+  "geometry_source": null,
+  "geometry_uncertainty": null,
+  "modern_reference": null,
+  "relations": [],
+  "ambiguity": null,
+  "status": "candidate"
+}

@@ -1117,6 +1117,292 @@
         "relicense_third_party_material"
       ],
       "notes": "Search-indexed passage explicitly cautions against comparing raw sample sizes across periods; original full paper and publication metadata remain to verify."
+    },
+    {
+      "source_id": "S-000039",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Founding-site sequence and 16 June 1823 declaration; direct fetch failed."
+    },
+    {
+      "source_id": "S-000040",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "relevant_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Paragraph on Compostela and transfer of Audiencia and episcopal seat; exact transfer dates not extracted."
+    },
+    {
+      "source_id": "S-000041",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "relevant_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well."
+    },
+    {
+      "source_id": "S-000042",
+      "policy_id": "P06",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "parsed_text_image_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "PDF pages 8, 63, 83–84, 274–275 (1-based); selected factual codes and legal chronology; screenshots of pages 8 and 63 failed, no images imported."
+    },
+    {
+      "source_id": "S-000043",
+      "policy_id": "P06",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Modern identifier service; endpoint version and individual records not fetched."
+    },
+    {
+      "source_id": "S-000044",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "relevant_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Twelve planning regions, explicitly modern administrative planning units. Operational regions can differ."
+    },
+    {
+      "source_id": "S-000045",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "metadata_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Spatial dataset lead; file and licensing terms not retrieved."
+    },
+    {
+      "source_id": "S-000046",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_map_description_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Map of jurisdictions circa 1785; direct PDF access failed; no geometry or labels treated as independently verified."
+    },
+    {
+      "source_id": "S-000047",
+      "policy_id": "P06",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passage on Tepic's military district and 1884 territory; no PDF image inspection; lead only."
+    },
+    {
+      "source_id": "S-000048",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports 1541 for final Guadalajara founding, conflicting with 1542 in S-000039; retain discrepancy for local source review; also identifies older settlements Analco, Mexicaltzingo and Mezquitán."
+    },
+    {
+      "source_id": "S-000049",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck source and item permissions before bulk extraction, maps or publication.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports 14 February 1542 foundation; corroborating institutional account, not primary foundation record."
     }
   ]
 }

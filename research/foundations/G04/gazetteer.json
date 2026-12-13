@@ -1,0 +1,891 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "scope": "Jalisco-first temporal place and jurisdiction baseline; national research routing only",
+  "places": [
+    {
+      "id": "L001",
+      "name": "Nochistlán",
+      "type": "settlement",
+      "modern_state": "Zacatecas",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "Guadalajara founding sequence; precise historical site not georeferenced"
+    },
+    {
+      "id": "L002",
+      "name": "Tonalá",
+      "type": "settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14101",
+        "reference_year": 2020,
+        "kind": "associated_municipality_not_identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "Founding sequence; modern code is municipality, not settlement identifier"
+    },
+    {
+      "id": "L003",
+      "name": "Tlacotán",
+      "type": "historical_settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "Historical site to locate; no modern municipality or coordinates assigned"
+    },
+    {
+      "id": "L004",
+      "name": "Valle de Atemajac",
+      "type": "physical_region",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "Valley not equivalent to municipal or metropolitan boundary"
+    },
+    {
+      "id": "L005",
+      "name": "Guadalajara",
+      "type": "settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14039",
+        "reference_year": 2020,
+        "kind": "associated_municipality_not_identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "Final settlement associated with valley; 1541/1542 discrepancy logged"
+    },
+    {
+      "id": "L006",
+      "name": "Compostela",
+      "type": "settlement",
+      "modern_state": "Nayarit",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000040",
+      "note": "Former capital; distinguish settlement from jurisdiction"
+    },
+    {
+      "id": "L007",
+      "name": "Zacatecas",
+      "type": "settlement",
+      "modern_state": "Zacatecas",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "Separate city from intendancy"
+    },
+    {
+      "id": "L008",
+      "name": "Aguascalientes",
+      "type": "settlement",
+      "modern_state": "Aguascalientes",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "Separate city from subdelegation"
+    },
+    {
+      "id": "L009",
+      "name": "Tepic",
+      "type": "settlement",
+      "modern_state": "Nayarit",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "Former Jalisco cantonal seat; distinct from territory"
+    },
+    {
+      "id": "L010",
+      "name": "Analco",
+      "type": "historical_settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000048",
+      "note": "Historical neighborhood/locality identity pending"
+    },
+    {
+      "id": "L011",
+      "name": "Mexicaltzingo",
+      "type": "historical_settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000048",
+      "note": "Historical neighborhood/locality identity pending"
+    },
+    {
+      "id": "L012",
+      "name": "Mezquitán",
+      "type": "historical_settlement",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000048",
+      "note": "Historical neighborhood/locality identity pending"
+    },
+    {
+      "id": "L013",
+      "name": "Ameca",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14006",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L014",
+      "name": "Cocula",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14024",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L015",
+      "name": "Lagos de Moreno",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14053",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L016",
+      "name": "Tepatitlán de Morelos",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14093",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L017",
+      "name": "Colotlán",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14025",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L018",
+      "name": "Tequila",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14094",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L019",
+      "name": "Sayula",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14082",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L020",
+      "name": "La Barca",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14018",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L021",
+      "name": "Autlán de Navarro",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14015",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L022",
+      "name": "Villa Purificación",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14068",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L023",
+      "name": "Zapopan",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14120",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L024",
+      "name": "San Pedro Tlaquepaque",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14098",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L025",
+      "name": "Guadalajara",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14039",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "Separate from L005 city"
+    },
+    {
+      "id": "L026",
+      "name": "Tonalá",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14101",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "Separate from L002 settlement"
+    },
+    {
+      "id": "L027",
+      "name": "Villa Corona",
+      "type": "municipality",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": {
+        "code": "14114",
+        "reference_year": 2020,
+        "kind": "identity",
+        "status": "provisional_parsed_text"
+      },
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "2020 modern municipal identity only"
+    },
+    {
+      "id": "L028",
+      "name": "Estipac",
+      "type": "historical_hacienda",
+      "modern_state": "Jalisco",
+      "modern_municipality_reference": null,
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "1918 segregation event, modern locality identity pending"
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "J001",
+      "name": "Reino de Nueva Galicia",
+      "type": "colonial_realm",
+      "from_year": null,
+      "to_year": 1786,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "Administrative division in 1786; historical usage and judicial extent may persist; beginning not established"
+    },
+    {
+      "id": "J002",
+      "name": "Intendencia de Guadalajara",
+      "type": "colonial_intendancy",
+      "from_year": 1786,
+      "to_year": 1821,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000007",
+      "note": "Working end follows UDG account; transition to province/state needs precise legal chronology"
+    },
+    {
+      "id": "J003",
+      "name": "Intendencia de Zacatecas",
+      "type": "colonial_intendancy",
+      "from_year": 1786,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "End not established"
+    },
+    {
+      "id": "J004",
+      "name": "Provincia de Ávalos",
+      "type": "colonial_province",
+      "from_year": null,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "Earlier dependence on Audiencia de México; precise local extent pending"
+    },
+    {
+      "id": "J005",
+      "name": "Subdelegación de Aguascalientes",
+      "type": "colonial_subdelegation",
+      "from_year": null,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000041",
+      "note": "Transfer 1803; dates of existence unresolved"
+    },
+    {
+      "id": "J006",
+      "name": "Estado de Jalisco",
+      "type": "republican_state",
+      "from_year": 1823,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000039",
+      "note": "State declared 16 June; interruptions in federal status represented as events not continuous jurisdiction"
+    },
+    {
+      "id": "J007",
+      "name": "Séptimo cantón de Jalisco (Tepic)",
+      "type": "historical_canton",
+      "from_year": null,
+      "to_year": 1884,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "Formal segregation 1884; intermediate military district and centralist status; do not assume uninterrupted canton"
+    },
+    {
+      "id": "J008",
+      "name": "Territorio de Tepic",
+      "type": "federal_territory",
+      "from_year": 1884,
+      "to_year": 1917,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000047",
+      "note": "End year provisional; source lead; verify constitutional record"
+    },
+    {
+      "id": "J009",
+      "name": "Estado de Nayarit",
+      "type": "republican_state",
+      "from_year": 1917,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000047",
+      "note": "Start provisional from historical context; exact enactment to verify"
+    },
+    {
+      "id": "J010",
+      "name": "Audiencia de Guadalajara",
+      "type": "judicial_jurisdiction",
+      "from_year": null,
+      "to_year": null,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000040",
+      "note": "Not equivalent to reino or intendancy; no extent inferred"
+    },
+    {
+      "id": "J011",
+      "name": "Provincia de Guadalajara",
+      "type": "transitional_province",
+      "from_year": null,
+      "to_year": 1823,
+      "date_precision": "year_or_unknown",
+      "geometry": null,
+      "source_id": "S-000042",
+      "note": "Independent-era province; exact beginning unresolved"
+    }
+  ],
+  "events": [
+    {
+      "id": "E01",
+      "type": "foundation_sequence",
+      "date": null,
+      "participants": [
+        "L001",
+        "L002",
+        "L003",
+        "L004",
+        "L005"
+      ],
+      "source_id": "S-000039",
+      "status": "provisional_documented_observation",
+      "note": "Ordered preceding sites; specific dates and relocation footprints unresolved"
+    },
+    {
+      "id": "E02",
+      "type": "final_foundation",
+      "date": "1542-02-14",
+      "participants": [
+        "L005",
+        "L004"
+      ],
+      "source_id": "S-000049",
+      "status": "provisional_documented_observation",
+      "note": "Indexed institutional account; alternate 1541 in S-000048, flagged"
+    },
+    {
+      "id": "E03",
+      "type": "capital_transfer",
+      "date": null,
+      "participants": [
+        "L006",
+        "L005",
+        "J001"
+      ],
+      "source_id": "S-000040",
+      "status": "provisional_documented_observation",
+      "note": "Compostela displaced by Guadalajara; exact year not asserted"
+    },
+    {
+      "id": "E04",
+      "type": "administrative_division",
+      "date": "1786",
+      "participants": [
+        "J001",
+        "J002",
+        "J003"
+      ],
+      "source_id": "S-000041",
+      "status": "provisional_documented_observation",
+      "note": "Nueva Galicia divided between intendancies; not equal-area replacement"
+    },
+    {
+      "id": "E05",
+      "type": "territorial_addition",
+      "date": "1786",
+      "participants": [
+        "J004",
+        "J002"
+      ],
+      "source_id": "S-000041",
+      "status": "provisional_documented_observation",
+      "note": "Ávalos added during reform; exact effective date and footprint pending"
+    },
+    {
+      "id": "E06",
+      "type": "jurisdiction_transfer",
+      "date": "1803-10",
+      "participants": [
+        "J005",
+        "J002",
+        "J003"
+      ],
+      "source_id": "S-000041",
+      "status": "provisional_documented_observation",
+      "note": "Aguascalientes subdelegation transferred to Zacatecas; no modern-state equivalence"
+    },
+    {
+      "id": "E07",
+      "type": "state_declaration",
+      "date": "1823-06-16",
+      "participants": [
+        "J006",
+        "J011"
+      ],
+      "source_id": "S-000039",
+      "status": "provisional_documented_observation",
+      "note": "Declaration distinguished from provisional government plan"
+    },
+    {
+      "id": "E08",
+      "type": "government_plan",
+      "date": "1823-06-21",
+      "participants": [
+        "J006",
+        "J011"
+      ],
+      "source_id": "S-000042",
+      "status": "provisional_documented_observation",
+      "note": "Plan of provisional government; indexed p. 63 and parsed book; no full legal text imported"
+    },
+    {
+      "id": "E09",
+      "type": "federal_territory_creation",
+      "date": "1884-12-12",
+      "participants": [
+        "J007",
+        "J008",
+        "J006"
+      ],
+      "source_id": "S-000042",
+      "status": "provisional_documented_observation",
+      "note": "Constitutional reform formal segregation; see PDF pp. 274–275; military district intermediate not dated here"
+    },
+    {
+      "id": "E10",
+      "type": "municipal_boundary_change",
+      "date": "1918-06-05",
+      "participants": [
+        "L014",
+        "L027",
+        "L028"
+      ],
+      "source_id": "S-000042",
+      "status": "provisional_documented_observation",
+      "note": "Decree 1899 removes Estipac hacienda from Cocula and attaches to Villa Corona; PDF p.84"
+    },
+    {
+      "id": "E11",
+      "type": "municipality_framework",
+      "date": "1917-04-06",
+      "participants": [
+        "J006"
+      ],
+      "source_id": "S-000042",
+      "status": "provisional_documented_observation",
+      "note": "State constitution uses free municipality as administrative basis; PDF p.83"
+    }
+  ],
+  "planning_regions": [
+    {
+      "id": "PR01",
+      "name": "Norte",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR02",
+      "name": "Altos Norte",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F02",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR03",
+      "name": "Altos Sur",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F02",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR04",
+      "name": "Ciénega",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR05",
+      "name": "Sureste",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR06",
+      "name": "Sur",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR07",
+      "name": "Sierra de Amula",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR08",
+      "name": "Costa Sur",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR09",
+      "name": "Costa Sierra Occidental",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR10",
+      "name": "Valles",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR11",
+      "name": "Lagunas",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F03",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    },
+    {
+      "id": "PR12",
+      "name": "Centro",
+      "type": "modern_planning_region",
+      "reference_period": "2023–2024",
+      "source_id": "S-000044",
+      "candidate_dossier_route": "F01",
+      "relation": "research_routing_only_not_historical_equivalence",
+      "geometry": null
+    }
+  ],
+  "candidate_crosswalk": [
+    {
+      "candidate_id": "F01",
+      "campaign": "R01",
+      "modern_reference_scope": "Nueva Galicia / Guadalajara-Atemajac",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Historical Nueva Galicia extends beyond modern Jalisco; pilot Guadalajara/Atemajac, do not equate jurisdiction with region."
+    },
+    {
+      "candidate_id": "F02",
+      "campaign": "R02",
+      "modern_reference_scope": "Los Altos de Jalisco",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Modern Altos Norte/Sur are planning references, not proof of historical folkway boundaries."
+    },
+    {
+      "candidate_id": "F03",
+      "campaign": "R03",
+      "modern_reference_scope": "Jalisco valleys, south and coast",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F04",
+      "campaign": "R04",
+      "modern_reference_scope": "Bajío",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F05",
+      "campaign": "R05",
+      "modern_reference_scope": "Michoacán",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F06",
+      "campaign": "R06",
+      "modern_reference_scope": "Central Mexico / Mexico City",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F07",
+      "campaign": "R07",
+      "modern_reference_scope": "Northern frontier and northeast",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F08",
+      "campaign": "R08",
+      "modern_reference_scope": "Sonora, Sinaloa and northwest",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F09",
+      "campaign": "R09",
+      "modern_reference_scope": "Veracruz and Gulf",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F10",
+      "campaign": "R10",
+      "modern_reference_scope": "Oaxaca and Costa Chica",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F11",
+      "campaign": "R11",
+      "modern_reference_scope": "Yucatán peninsula",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    },
+    {
+      "candidate_id": "F12",
+      "campaign": "R12",
+      "modern_reference_scope": "Chiapas and southern borderlands",
+      "relationship": "search_scope_only",
+      "historical_boundary_status": "unresolved",
+      "note": "Boundaries must be investigated in relevant regional campaign; overlapping research scopes allowed."
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "U01",
+      "subject": "Guadalajara final foundation",
+      "sources": [
+        "S-000039",
+        "S-000048",
+        "S-000049"
+      ],
+      "values": [
+        "1542",
+        "1541",
+        "1542-02-14"
+      ],
+      "resolution": "working date 1542; consult primary records and distinguish settlement decision from formal founding."
+    },
+    {
+      "id": "U02",
+      "subject": "Nueva Galicia extent versus intendancy",
+      "sources": [
+        "S-000007",
+        "S-000041"
+      ],
+      "resolution": "UDG summary is coarse; Ávalos addition and Aguascalientes transfer demonstrate time-dependent boundaries; no polygon equivalence."
+    },
+    {
+      "id": "U03",
+      "subject": "modern municipality code verification",
+      "sources": [
+        "S-000042",
+        "S-000043"
+      ],
+      "resolution": "2020 codes from parsed PDF; screenshot failed; verify individual codes through official API before joins."
+    }
+  ]
+}
