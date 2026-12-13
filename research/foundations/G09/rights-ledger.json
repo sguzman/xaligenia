@@ -111,7 +111,7 @@
       "urls": [
         "https://legacy.slavevoyages.org/blog/legal"
       ],
-      "notes": "Legacy legal page distinguishes historical documentary data described as public domain from imputed data licensed CC BY-NC 3.0 US. Other materials have distinct permissions, including software under GPL and images by custodians.",
+      "notes": "Legacy legal page distinguishes historical documentary data described as public domain from imputed data licensed CC BY-NC 3.0 US. Other materials have distinct permissions, including software under GPL and images by custodians. A12.1 legacy legal page lines 36–65 rechecked, methodology S-000166 read; no current release or field-level license verification and no data obtained.",
       "basis": "legal page inspected; current download/field terms not checked",
       "next": "Validate current release terms and field-level codebook; exclude imputed fields, estimates and restricted materials from unrestricted or commercial reuse unless separately cleared."
     }
@@ -498,7 +498,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "AGN describes a publication authorization procedure; March 2026 administrative simplification provides for updates to procedures. Do not assume older forms or requirements remain current."
+      "notes": "AGN describes a publication authorization procedure; March 2026 administrative simplification provides for updates to procedures. Do not assume older forms or requirements remain current. A12.1: direct_no_text; no reproduction clearance."
     },
     {
       "source_id": "S-000016",
@@ -831,7 +831,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Legacy legal page distinguishes historical documentary data described as public domain from imputed data licensed CC BY-NC 3.0 US. Other materials have distinct permissions, including software under GPL and images by custodians."
+      "notes": "Legacy legal page distinguishes historical documentary data described as public domain from imputed data licensed CC BY-NC 3.0 US. Other materials have distinct permissions, including software under GPL and images by custodians. A12.1: legacy_policy_read; no reproduction clearance."
     },
     {
       "source_id": "S-000028",
@@ -1922,7 +1922,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Institutional inventory, sections 1.1.1–1.1.4; database links listed, individual records not opened."
+      "notes": "Institutional inventory, sections 1.1.1–1.1.4; database links listed, individual records not opened. A12.1: finding_aid_read; no reproduction clearance."
     },
     {
       "source_id": "S-000070",
@@ -2162,7 +2162,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Repository metadata; article title and abstract have different chronological ranges, resolve in A12; no quantitative extraction."
+      "notes": "Repository metadata; article title and abstract have different chronological ranges, resolve in A12; no quantitative extraction. A12.1: metadata_read; no reproduction clearance."
     },
     {
       "source_id": "S-000079",
@@ -2240,7 +2240,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Directory lead for western notarial archives and custody; direct retrieval returned no readable text."
+      "notes": "Directory lead for western notarial archives and custody; direct retrieval returned no readable text. A12.1: indexed_direct_no_text; no reproduction clearance."
     },
     {
       "source_id": "S-000082",
@@ -2297,11 +2297,11 @@
     {
       "source_id": "S-000084",
       "policy_id": null,
-      "reviewed_on": "2026-12-12",
+      "reviewed_on": "2026-12-13",
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "abstract_read",
+      "access_status": "html_passages_read",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -2318,7 +2318,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records."
+      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: html_passages_read; no reproduction clearance."
     },
     {
       "source_id": "S-000085",
@@ -2760,7 +2760,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Primary printed decree leads, no original documents examined."
+      "notes": "Primary printed decree leads, no original documents examined. A12.1: direct_failed; no reproduction clearance."
     },
     {
       "source_id": "S-000102",
@@ -3347,11 +3347,11 @@
     {
       "source_id": "S-000125",
       "policy_id": null,
-      "reviewed_on": "2026-12-12",
+      "reviewed_on": "2026-12-13",
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "indexed_direct_failed",
+      "access_status": "pdf_selected_pages_image_checked",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -3368,7 +3368,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted."
+      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted. A12.1: pdf_selected_pages_image_checked; no reproduction clearance."
     },
     {
       "source_id": "S-000126",
@@ -3397,10 +3397,10 @@
     },
     {
       "source_id": "S-000127",
-      "reviewed_on": "2026-12-12",
+      "reviewed_on": "2026-12-13",
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
-      "access_status": "pdf_selected_page_image_checked",
+      "access_status": "pdf_selected_pages_image_checked",
       "license": null,
       "provider_policy_evidence": [],
       "clearance": "none_item_specific",
@@ -3416,7 +3416,8 @@
         "public_reproduction",
         "commercial_reproduction",
         "relicense_third_party_material"
-      ]
+      ],
+      "notes": " A12.1: pdf_selected_pages_image_checked; no reproduction clearance."
     },
     {
       "source_id": "S-000128",
@@ -4265,6 +4266,133 @@
         "relicense_third_party_material"
       ],
       "notes": "Reports joint action by named councils, legal challenge and prior commitments dating to 2011; advocacy account may share participants with ethnographic reporting. Exact publication date not verified, not current dam status."
+    },
+    {
+      "source_id": "S-000162",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_selected_page_image_checked",
+      "license": "Copyright 2023 Informa UK Limited; no reuse clearance",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and rights before reproduction; no data ingestion.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Printed abstract and introduction checked; challenges post-1640 decline narrative, distinguishes local sale market from baptismal series; Magdalena from Santo Domingo, route unknown. No complete tables or original sale record examined."
+    },
+    {
+      "source_id": "S-000163",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "UAA/author copyright notice; no item clearance",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and rights before reproduction; no data ingestion.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected case of María Guadalupe Cid, negotiations and freedom instrument; analytical narrative dates freedom June 7 1773, transcribed instrument June 8; keep discrepancy, original not inspected. Ten case headings identified, not all read. Aguascalientes within historical Nueva Galicia, not present-day Jalisco."
+    },
+    {
+      "source_id": "S-000164",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified item terms",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and rights before reproduction; no data ingestion.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports militia obligations, regional companies and artisan occupations; table counts militia members not all Afro-descended residents. No original AGS/AGN file or table image checked."
+    },
+    {
+      "source_id": "S-000165",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified reproduction rights; no copying",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and rights before reproduction; no data ingestion.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used."
+    },
+    {
+      "source_id": "S-000166",
+      "policy_id": "P07",
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://legacy.slavevoyages.org/blog/legal"
+      ],
+      "access_status": "html_passages_read",
+      "license": "Legacy component-specific terms; see P07",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and rights before reproduction; no data ingestion.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Describes coverage gaps, overlap with Atlantic journeys and imputed counts. Voyage units are not unique individuals or inland population; no data download, query or estimates extracted."
     }
   ]
 }

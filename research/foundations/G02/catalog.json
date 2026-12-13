@@ -352,7 +352,7 @@
       "permission_evidence": null,
       "allowed_uses": "Link and original metadata notes only; no copying or redistribution cleared",
       "rights_status": "pending_G09",
-      "notes": "Digitized historical documents; search item-level signatures and access; no images copied.",
+      "notes": "Digitized historical documents; search item-level signatures and access; no images copied. A12.1: No original item inspected. Locator: Landing page returned zero readable lines Route: https://repositorio.agn.gob.mx/",
       "claim_extraction_status": "not_started"
     },
     {
@@ -648,7 +648,7 @@
       "permission_evidence": null,
       "allowed_uses": "Link and original metadata notes only; no copying or redistribution cleared",
       "rights_status": "pending_G09",
-      "notes": "Database entry point; filter routes to Mexico and distinguish voyage coverage from population; dataset terms pending.",
+      "notes": "Database entry point; filter routes to Mexico and distinguish voyage coverage from population; dataset terms pending. A12.1: Historical document data distinguished from imputed data CC BY-NC 3.0 US; legacy terms only. No current release/field permission established, no download or query. Locator: HTML 36–65, especially data rows 52–54 Route: https://legacy.slavevoyages.org/blog/legal",
       "claim_extraction_status": "not_started"
     },
     {
@@ -1645,7 +1645,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original factual notes and citation only; no copied text, images or tables",
       "rights_status": "G06_limited_facts_only",
-      "notes": "Institutional inventory, sections 1.1.1–1.1.4; database links listed, individual records not opened.",
+      "notes": "Institutional inventory, sections 1.1.1–1.1.4; database links listed, individual records not opened. A12.1: Civil series includes property disputes, wills and inventories; collection opened, no item obtained; not a count of enslaved people. Locator: HTML 47–64; Civil collection https://virtual.bpej.udg.mx/coleccion/111 opened Route: https://bpej.udg.mx/node/267",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -1865,8 +1865,9 @@
       "permission_evidence": "https://ru.historicas.unam.mx/handle/20.500.12525/5765?show=full",
       "allowed_uses": "Original factual notes and citation only; no copied text, images or tables",
       "rights_status": "G06_limited_facts_only",
-      "notes": "Repository metadata; article title and abstract have different chronological ranges, resolve in A12; no quantitative extraction.",
-      "claim_extraction_status": "lead_only"
+      "notes": "Repository metadata; article title and abstract have different chronological ranges, resolve in A12; no quantitative extraction. A12.1: Catalog title XVI/XVII; abstract XVII/XIX; article scan XVII/XVIII. UNAM repository confirms pp.71–84 and CC BY-NC-SA 4.0. Same work as S-000125; no duplicate independent evidence. Locator: HTML 41–60,68; DOI 10.22201/iih.24486922e.1991.011.3346 Route: https://ru.historicas.unam.mx/handle/20.500.12525/5765?show=full",
+      "claim_extraction_status": "lead_only",
+      "work_group": "Fernandez-1991-3346"
     },
     {
       "id": "S-000079",
@@ -1936,7 +1937,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original factual notes and citation only; no copied text, images or tables",
       "rights_status": "G06_limited_facts_only",
-      "notes": "Directory lead for western notarial archives and custody; direct retrieval returned no readable text.",
+      "notes": "Directory lead for western notarial archives and custody; direct retrieval returned no readable text. A12.1: Guadalajara notarial database promising; no license established, no rows/aggregate imported; indexed counts not adopted. Locator: Indexed directory and project description; direct directory/home zero readable lines Route: https://www.trayectoriasafro.org/Archivos/",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -1990,8 +1991,8 @@
       "citation": "Jaime Olveda Legaspi, La abolición de la esclavitud en México, 1810-1917 (2013), Signos Históricos 15(29)",
       "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/view/395",
       "source_type": "secondary_or_finding_aid",
-      "access_date": "2026-12-12",
-      "access_status": "abstract_read",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
       "access_basis": "G07 web search and selected HTML retrieval; PDF results are leads only",
       "campaigns": [
         "G07",
@@ -2006,7 +2007,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records.",
+      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation. Locator: HTML 100–128, pp.26–31 Route: https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -2404,7 +2405,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Primary printed decree leads, no original documents examined.",
+      "notes": "Primary printed decree leads, no original documents examined. A12.1: No decree inspected independently. Locator: Landing page failed Route: https://www.inehrm.gob.mx/es/inehrm/Hidalgo_Constituyente",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -2913,11 +2914,11 @@
     },
     {
       "id": "S-000125",
-      "citation": "Rodolfo Fernández, Esclavos de ascendencia negra en Guadalajara en los siglos XVI y XVII, journal record",
+      "citation": "Rodolfo Fernández, Esclavos de ascendencia negra en Guadalajara en los siglos XVII y XVIII (printed title), Estudios de Historia Novohispana 11 (1991), 71–84; alternate metadata title XVI y XVII",
       "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/3346",
       "source_type": "secondary_or_finding_aid",
-      "access_date": "2026-12-12",
-      "access_status": "indexed_direct_failed",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_pages_image_checked",
       "access_basis": "R01.3 targeted web research; access limits in notes",
       "campaigns": [
         "R01",
@@ -2926,12 +2927,13 @@
       ],
       "locator": null,
       "rights_holder": null,
-      "license": null,
+      "license": "CC BY-NC-SA 4.0 (UNAM repository statement for work; no commercial reuse cleared)",
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
       "rights_status": "R01_limited_facts_only",
-      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted.",
-      "claim_extraction_status": "lead_or_abstract"
+      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted. A12.1: Publisher landing failed, direct article PDF accessible. Printed title XVII/XVIII, opening text XVII–XIX, 115 notarial protocols with irregular coverage late XVII to second third XVIII. Calvo figures derivative. Keep catalog title variants, no claim of uniform coverage. Locator: PDF indices 0–1, printed pp.71–72 Route: https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297",
+      "claim_extraction_status": "lead_or_abstract",
+      "work_group": "Fernandez-1991-3346"
     },
     {
       "id": "S-000126",
@@ -2957,11 +2959,11 @@
       "id": "S-000127",
       "citation": "Celina Guadalupe Becerra, Población africana en una sociedad ranchera, Estudios Jaliscienses 49 (2002), 7–19",
       "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
-      "access_status": "pdf_selected_page_image_checked",
+      "access_status": "pdf_selected_pages_image_checked",
       "license": null,
-      "notes": "PDF page index 1, printed p.8 inspected; describes enslaved María and children at Mirandilla in 1655. No primary record or complete article inspected; no population share extracted.",
+      "notes": "PDF page index 1, printed p.8 inspected; describes enslaved María and children at Mirandilla in 1655. No primary record or complete article inspected; no population share extracted. A12.1: 1655 María household and 1817 status enumeration; page 11 opens with 1763 but attributes figures to 1783 register; discrepancy preserved, no demographic rate computed. Locator: PDF indices 1 and 4, printed pp.8,11 Route: https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
       "source_type": "secondary_or_finding_aid",
-      "access_date": "2026-12-12",
+      "access_date": "2026-12-13",
       "access_basis": "R02.1 targeted retrieval; see access log",
       "campaigns": [
         "R02",
@@ -3641,6 +3643,97 @@
       "rights_status": "A08_limited_facts_only",
       "notes": "Reports joint action by named councils, legal challenge and prior commitments dating to 2011; advocacy account may share participants with ethnographic reporting. Exact publication date not verified, not current dam status.",
       "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000162",
+      "citation": "Jorge E. Delgadillo Núñez, Enslaved Women and Creoles in Guadalajara’s Slave Market, 1615–1735 (2023), Slavery & Abolition, DOI 10.1080/0144039X.2023.2188202",
+      "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+      "source_type": "secondary scholarship from notarial sales",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_page_image_checked",
+      "access_basis": "A12.1 selected direct retrieval",
+      "campaigns": [
+        "A12"
+      ],
+      "locator": "PDF index 1, article first page; parsed lines 35–51,61–71",
+      "license": "Copyright 2023 Informa UK Limited; no reuse clearance",
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Printed abstract and introduction checked; challenges post-1640 decline narrative, distinguishes local sale market from baptismal series; Magdalena from Santo Domingo, route unknown. No complete tables or original sale record examined.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000163",
+      "citation": "Víctor M. González Esparza, Valiéndome del derecho natural. La lucha de mujeres esclavas por sus derechos en la Nueva Galicia, siglo XVIII (2020 electronic edition), UAA, ISBN 978-607-8782-06-2",
+      "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+      "source_type": "scholarship and edited historical judicial documents",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A12.1 selected direct retrieval",
+      "campaigns": [
+        "A12"
+      ],
+      "locator": "HTML 1–4,16,113–128,214–222,291–295; pp.27–29,64–65; AHEA Fondo Protocolos Notariales C.84 E.8 ff.76f–77f",
+      "license": "UAA/author copyright notice; no item clearance",
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Selected case of María Guadalupe Cid, negotiations and freedom instrument; analytical narrative dates freedom June 7 1773, transcribed instrument June 8; keep discrepancy, original not inspected. Ten case headings identified, not all read. Aguascalientes within historical Nueva Galicia, not present-day Jalisco.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000164",
+      "citation": "José Rojas Galván, Milicias de pardos en la región de Nueva Galicia (Virreinato de Nueva España). Un análisis de sus prácticas sociales y políticas durante segunda mitad del siglo XVIII, HiSTOReLo 8(15), 2016",
+      "url": "https://www.academia.edu/72247550/Milicias_de_pardos_en_la_regi%C3%B3n_de_Nueva_Galicia_Virreinato_de_Nueva_Espa%C3%B1a_Un_an%C3%A1lisis_de_sus_pr%C3%A1cticas_sociales_y_pol%C3%ADticas_durante_segunda_mitad_del_siglo_XVIII",
+      "source_type": "historical scholarship on free populations and compulsory militia service",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A12.1 selected direct retrieval",
+      "campaigns": [
+        "A12"
+      ],
+      "locator": "HTML 91–102; pp.149–151, notes 19–22",
+      "license": "Unverified item terms",
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Reports militia obligations, regional companies and artisan occupations; table counts militia members not all Afro-descended residents. No original AGS/AGN file or table image checked.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000165",
+      "citation": "Sociedad Genealógica y de Historia Familiar de México, Demanda de Promesa de Casamiento en Guadalajara, 1653; excerpt credited to María de la Luz Montejano Hilton, Sagrada mitra de Guadalajara, expedientes de matrimonios, ficha 55",
+      "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+      "source_type": "web reproduction of edited case extract",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A12.1 selected direct retrieval",
+      "campaigns": [
+        "A12",
+        "A13"
+      ],
+      "locator": "HTML 70–78, ficha 55, 42 folios reported",
+      "license": "Unverified reproduction rights; no copying",
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000166",
+      "citation": "SlaveVoyages, The Intra-American Slave Trade Database, methodology",
+      "url": "https://legacy.slavevoyages.org/blog/methodology-intra-american",
+      "source_type": "dataset methodology",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A12.1 selected direct retrieval",
+      "campaigns": [
+        "A12"
+      ],
+      "locator": "HTML 51–62,89–93,97–118,170–190",
+      "license": "Legacy component-specific terms; see P07",
+      "rights_status": "A12_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Describes coverage gaps, overlap with Atlantic journeys and imputed counts. Voyage units are not unique individuals or inland population; no data download, query or estimates extracted.",
+      "claim_extraction_status": "not_started"
     }
   ]
 }

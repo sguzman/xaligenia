@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A12",
+  "substep": "A12.1",
+  "scope": "Bounded source retrieval; no claim IDs allocated",
+  "routes": [
+    {
+      "source_id": "S-000015",
+      "role": "archive",
+      "outcome": "direct_no_text",
+      "url": "https://repositorio.agn.gob.mx/",
+      "locator": "Landing page returned zero readable lines",
+      "note": "No original item inspected."
+    },
+    {
+      "source_id": "S-000027",
+      "role": "forced_migration_method",
+      "outcome": "legacy_policy_read",
+      "url": "https://legacy.slavevoyages.org/blog/legal",
+      "locator": "HTML 36–65, especially data rows 52–54",
+      "note": "Historical document data distinguished from imputed data CC BY-NC 3.0 US; legacy terms only. No current release/field permission established, no download or query."
+    },
+    {
+      "source_id": "S-000069",
+      "role": "archive",
+      "outcome": "finding_aid_read",
+      "url": "https://bpej.udg.mx/node/267",
+      "locator": "HTML 47–64; Civil collection https://virtual.bpej.udg.mx/coleccion/111 opened",
+      "note": "Civil series includes property disputes, wills and inventories; collection opened, no item obtained; not a count of enslaved people."
+    },
+    {
+      "source_id": "S-000078",
+      "role": "urban",
+      "outcome": "metadata_read",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/5765?show=full",
+      "locator": "HTML 41–60,68; DOI 10.22201/iih.24486922e.1991.011.3346",
+      "note": "Catalog title XVI/XVII; abstract XVII/XIX; article scan XVII/XVIII. UNAM repository confirms pp.71–84 and CC BY-NC-SA 4.0. Same work as S-000125; no duplicate independent evidence."
+    },
+    {
+      "source_id": "S-000125",
+      "role": "urban",
+      "outcome": "pdf_selected_pages_image_checked",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297",
+      "locator": "PDF indices 0–1, printed pp.71–72",
+      "note": "Publisher landing failed, direct article PDF accessible. Printed title XVII/XVIII, opening text XVII–XIX, 115 notarial protocols with irregular coverage late XVII to second third XVIII. Calvo figures derivative. Keep catalog title variants, no claim of uniform coverage."
+    },
+    {
+      "source_id": "S-000081",
+      "role": "archive",
+      "outcome": "indexed_direct_no_text",
+      "url": "https://www.trayectoriasafro.org/Archivos/",
+      "locator": "Indexed directory and project description; direct directory/home zero readable lines",
+      "note": "Guadalajara notarial database promising; no license established, no rows/aggregate imported; indexed counts not adopted."
+    },
+    {
+      "source_id": "S-000084",
+      "role": "abolition",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
+      "locator": "HTML 100–128, pp.26–31",
+      "note": "SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation."
+    },
+    {
+      "source_id": "S-000101",
+      "role": "abolition",
+      "outcome": "direct_failed",
+      "url": "https://www.inehrm.gob.mx/es/inehrm/Hidalgo_Constituyente",
+      "locator": "Landing page failed",
+      "note": "No decree inspected independently."
+    },
+    {
+      "source_id": "S-000127",
+      "role": "rural",
+      "outcome": "pdf_selected_pages_image_checked",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "locator": "PDF indices 1 and 4, printed pp.8,11",
+      "note": "1655 María household and 1817 status enumeration; page 11 opens with 1763 but attributes figures to 1783 register; discrepancy preserved, no demographic rate computed."
+    },
+    {
+      "source_id": "S-000162",
+      "role": "urban",
+      "outcome": "pdf_selected_page_image_checked",
+      "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+      "locator": "PDF index 1, article first page; parsed lines 35–51,61–71",
+      "note": "Printed abstract and introduction checked; challenges post-1640 decline narrative, distinguishes local sale market from baptismal series; Magdalena from Santo Domingo, route unknown. No complete tables or original sale record examined."
+    },
+    {
+      "source_id": "S-000163",
+      "role": "legal_voices",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+      "locator": "HTML 1–4,16,113–128,214–222,291–295; pp.27–29,64–65; AHEA Fondo Protocolos Notariales C.84 E.8 ff.76f–77f",
+      "note": "Selected case of María Guadalupe Cid, negotiations and freedom instrument; analytical narrative dates freedom June 7 1773, transcribed instrument June 8; keep discrepancy, original not inspected. Ten case headings identified, not all read. Aguascalientes within historical Nueva Galicia, not present-day Jalisco."
+    },
+    {
+      "source_id": "S-000164",
+      "role": "free_population",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/72247550/Milicias_de_pardos_en_la_regi%C3%B3n_de_Nueva_Galicia_Virreinato_de_Nueva_Espa%C3%B1a_Un_an%C3%A1lisis_de_sus_pr%C3%A1cticas_sociales_y_pol%C3%ADticas_durante_segunda_mitad_del_siglo_XVIII",
+      "locator": "HTML 91–102; pp.149–151, notes 19–22",
+      "note": "Reports militia obligations, regional companies and artisan occupations; table counts militia members not all Afro-descended residents. No original AGS/AGN file or table image checked."
+    },
+    {
+      "source_id": "S-000165",
+      "role": "household_voices",
+      "outcome": "html_passages_read",
+      "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+      "locator": "HTML 70–78, ficha 55, 42 folios reported",
+      "note": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used."
+    },
+    {
+      "source_id": "S-000166",
+      "role": "forced_migration_method",
+      "outcome": "html_passages_read",
+      "url": "https://legacy.slavevoyages.org/blog/methodology-intra-american",
+      "locator": "HTML 51–62,89–93,97–118,170–190",
+      "note": "Describes coverage gaps, overlap with Atlantic journeys and imputed counts. Voyage units are not unique individuals or inland population; no data download, query or estimates extracted."
+    }
+  ],
+  "work_identity": {
+    "ids": [
+      "S-000078",
+      "S-000125"
+    ],
+    "work_group": "Fernandez-1991-3346",
+    "doi": "10.22201/iih.24486922e.1991.011.3346",
+    "metadata_title_centuries": "XVI–XVII",
+    "printed_title_centuries": "XVII–XVIII",
+    "opening_scope_centuries": "XVII–XIX",
+    "notarial_coverage": "irregular, late XVII to second third XVIII",
+    "decision": "Preserve all manifestations and discrepancies; one independent work only."
+  },
+  "search_log": [
+    {
+      "role": "urban/rural",
+      "queries": [
+        "Rodolfo Fernández Esclavos de ascendencia negra Guadalajara siglos XVI XVII 1991 texto",
+        "Celina Becerra población africana sociedad ranchera Jalisco esclavos texto"
+      ],
+      "outcome": "Direct PDFs, selected page images checked."
+    },
+    {
+      "role": "legal voices/free population",
+      "queries": [
+        "Nueva Galicia esclavitud mujeres libertad demanda Guadalajara Gamiño Estrada esclavas",
+        "Guadalajara Jalisco esclavos libertad litigios afrodescendientes siglo XVIII mujeres Nueva Galicia"
+      ],
+      "outcome": "Edited cases, free militia scholarship and marriage extract accessed; no archival originals."
+    },
+    {
+      "role": "forced migration and rights",
+      "queries": [
+        "SlaveVoyages legal terms intra American database methodology historical data imputed",
+        "Trayectorias Afro condiciones uso licencia base datos MSTDB"
+      ],
+      "outcome": "Legacy methodology/policy accessible; no current release terms or Trayectorias license established."
+    }
+  ],
+  "numerical_cautions": [
+    "Becerra p.11 1763 versus 1783 register: no rate before date and denominator resolved.",
+    "Fernández notarial protocols not population or sale counts; Calvo figures cited secondhand.",
+    "Delgadillo sales, Becerra censuses and SlaveVoyages voyages are non-equivalent observation units.",
+    "González Esparza June 7 narrative versus June 8 transcribed freedom instrument; preserve dates separately."
+  ],
+  "read_counts": {
+    "new_sources": 5,
+    "reused_routes": 9,
+    "selected_pdf_images_checked": 5,
+    "original_historical_manuscripts_inspected": 0,
+    "edited_historical_document_extracts_accessed": 2,
+    "datasets_downloaded": 0,
+    "claims_allocated": 0
+  },
+  "missing_voices": [
+    "Direct African-born testimony and inland forced migration routes",
+    "Locally documented free households beyond militia sources",
+    "Original notarial and judicial records, rural women and children outside selected cases",
+    "Direct Afro-descended contemporary voices not researched in this tranche"
+  ],
+  "next": "A12.2 bounded extraction with separate urban, rural, wider Nueva Galicia and abolition contexts; start C-000100."
+}
