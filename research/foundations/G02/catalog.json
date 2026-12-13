@@ -2500,6 +2500,204 @@
       "rights_status": "G07_limited_facts_only",
       "notes": "Same work as S-000093, alternate manifestation; indexed local connectivity and rural/urban mobility discussion; not independent corroboration.",
       "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000106",
+      "citation": "Luis González y González, Microhistoria y ciencias sociales, in Otra invitación a la microhistoria",
+      "url": "https://bibliotecadigital.ilce.edu.mx/sites/fondo2000/vol1/otra-invitacion/html/2.html",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "html_passages_read",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "R01",
+        "R02",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Sections El pueblo terruño and La microhistoria; lines 25–49, 55–62, 70–75; author's own methodological essay. No claim of full book reading.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000107",
+      "citation": "Luis González y González, Invitación a la microhistoria, Secretaría de Cultura CID catalog",
+      "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-biblioteca/invitacion-a-la-microhistoria-luis-gonzalez-y-gonzalez/",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_catalog",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Catalog description only; full book not read.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000108",
+      "citation": "Eric Van Young, Haciendo historia regional. Consideraciones metodológicas y teóricas, Anuario IEHS 2 (1987), 255–281",
+      "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2648",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "metadata_read_pdf_unread",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "R01",
+        "X08"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": "CC BY-NC 4.0 (journal landing page)",
+      "permission_evidence": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2648",
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Journal landing page read; PDF viewer link returned wrapper only. Journal states CC BY-NC 4.0; no text or file imported. Suspicious unrelated links on page; do not follow them.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000109",
+      "citation": "Acerca de los conceptos de región y región histórica. Un ejercicio de reflexión epistemológica y metodológica, Historia Regional",
+      "url": "https://historiaregional.org/ojs/index.php/historiaregional/article/download/514/949?inline=1",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_direct_failed",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "X08"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Indexed passage critiques reduction of regional relations to economic relations; direct retrieval failed. No full text read.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000110",
+      "citation": "David Hackett Fischer, Albion's Seed (1989), Google Books publisher description",
+      "url": "https://books.google.com/books/about/Albion_s_Seed.html?id=Lh7mk1z8zjkC",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_description",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "A01",
+        "X08"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Publisher summary; four migration waves and persistence thesis. Existing S-000009 catalog is same book, not independent evidence. Full book and preface not read.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000111",
+      "citation": "The Customs of the Country, review of Albion's Seed, Washington Post, 11 February 1990",
+      "url": "https://www.washingtonpost.com/archive/entertainment/books/1990/02/11/the-customs-of-the-country/c25e56eb-e822-4f53-afab-066e6265f825/",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_passage",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Indexed critical review challenges isolation of groups and generalization to broader history; no full review read; criticism motivates tests, not a verdict.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000112",
+      "citation": "James Lockhart, Los nahuas después de la conquista según las fuentes en náhuatl, Historias",
+      "url": "https://revistas.inah.gob.mx/index.php/historias/article/view/14236",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_direct_failed",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "A06",
+        "A08",
+        "X04",
+        "X07"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Author's article is an overview of 1992 monograph; direct retrieval failed. Method description from title and indexed abstract/notes; original article unread.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000113",
+      "citation": "Caterina Pizzigoni, The Life Within: Local Indigenous Society in Mexico's Toluca Valley, 1650–1800, Stanford University Press (2013)",
+      "url": "https://academic.oup.com/stanford-scholarship-online/book/16080",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_book_description",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "A06",
+        "X01",
+        "R06"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "Publisher describes subregional variation and household approach; full book not read.",
+      "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000114",
+      "citation": "Caterina Pizzigoni, The Life Within, chapter 4 Interactions, pp. 118–141",
+      "url": "https://academic.oup.com/stanford-scholarship-online/book/16080/chapter-abstract/171081890",
+      "source_type": "methodological_or_secondary_reference",
+      "access_date": "2026-12-12",
+      "access_status": "abstract_read",
+      "access_basis": "G08 web research; only scope stated in notes",
+      "campaigns": [
+        "G08",
+        "X01",
+        "X07"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original analytical notes and links; no third-party text or file imported",
+      "rights_status": "G08_limited_facts_only",
+      "notes": "HTML abstract and contents read, lines 64–99. Full chapter explicitly not accessible. Same book as S-000113; not independent evidence.",
+      "claim_extraction_status": "method_context"
     }
   ]
 }

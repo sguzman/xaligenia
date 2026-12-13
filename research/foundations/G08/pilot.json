@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "campaign": "R01",
+  "candidate": "F01",
+  "scope": {
+    "focus": "Guadalajara/Atemajac and neighboring documented communities",
+    "periods": [
+      "T02",
+      "T03"
+    ],
+    "comparison": "Urban Guadalajara versus nearby Indigenous corporate communities, with rural/agricultural comparison where source chronology supports it",
+    "outside_scope": "Modern statewide generalizations and exhaustive Nueva Galicia history"
+  },
+  "steps": [
+    {
+      "id": "R01.1",
+      "task": "Resolve public access to Royal Audiencia inventory and selected item records; locate original Sayula/Zalatitán/Analco/Guadalajara materials where allowed.",
+      "sources": [
+        "S-000069",
+        "S-000070",
+        "S-000072",
+        "S-000077",
+        "S-000010",
+        "S-000012"
+      ],
+      "acceptance": "Log actual searches, dates, exact references and access/rights outcomes; distinguish original from cited record."
+    },
+    {
+      "id": "R01.2",
+      "task": "Extract bounded practice observations from directly readable sources; compare urban and local-community evidence.",
+      "sources": [
+        "S-000069",
+        "S-000070",
+        "S-000073",
+        "S-000074",
+        "S-000040"
+      ],
+      "acceptance": "Claim ledger with source locator, access level, genre, actors and limitations; each dimension assigned coverage status."
+    },
+    {
+      "id": "R01.3",
+      "task": "Investigate counterexamples, self/outsider descriptions and competing institutional, economic and migration explanations.",
+      "sources": [
+        "S-000070",
+        "S-000072",
+        "S-000071",
+        "S-000078"
+      ],
+      "acceptance": "Document alternative explanations, source dependence, absence and actual counterevidence; no forced mutual-perception records."
+    },
+    {
+      "id": "R01.4",
+      "task": "Produce audited pilot dossier and decide if a formation is supported or remains candidate.",
+      "sources": [],
+      "acceptance": "Dossier passes process gates; explicitly report evidence insufficiency if formation gate fails; retain gaps for R02/R03."
+    }
+  ],
+  "phase_gate": "All nine G campaigns completed for bounded foundations, not full primary-source validation. R01 may begin discovery, not claim promotion. No new campaign IDs; substeps are internal tasks. R02/R03 follow only after pilot review.",
+  "stop_rule": "If item access/rights prevents primary evidence, use accessible secondary analysis honestly, record failed routes and keep candidate status; do not treat a research plan as completed historical reconstruction."
+}

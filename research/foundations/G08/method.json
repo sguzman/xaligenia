@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "dimensions": [
+    {
+      "id": "D01",
+      "label": "Domestic space and possessions",
+      "source_examples": "inventories; archaeology; wills"
+    },
+    {
+      "id": "D02",
+      "label": "Food and daily rhythms",
+      "source_examples": "market accounts; household accounts; diaries"
+    },
+    {
+      "id": "D03",
+      "label": "Marriage and courtship",
+      "source_examples": "marriage cases; letters; parish records"
+    },
+    {
+      "id": "D04",
+      "label": "Kinship and inheritance",
+      "source_examples": "wills; genealogies; estate disputes"
+    },
+    {
+      "id": "D05",
+      "label": "Childhood and education",
+      "source_examples": "school records; letters; manuals"
+    },
+    {
+      "id": "D06",
+      "label": "Religion and ritual",
+      "source_examples": "confraternity accounts; devotional records; testimonies"
+    },
+    {
+      "id": "D07",
+      "label": "Work and economic ethics",
+      "source_examples": "contracts; wages; litigation; accounts"
+    },
+    {
+      "id": "D08",
+      "label": "Authority and honor",
+      "source_examples": "petitions; disputes; council records"
+    },
+    {
+      "id": "D09",
+      "label": "Speech and language",
+      "source_examples": "original-language records; letters; glossaries"
+    },
+    {
+      "id": "D10",
+      "label": "Aesthetics and recreation",
+      "source_examples": "material objects; music; celebrations"
+    },
+    {
+      "id": "D11",
+      "label": "Emotion and hospitality",
+      "source_examples": "letters; memoirs; narratives"
+    },
+    {
+      "id": "D12",
+      "label": "Death and remembrance",
+      "source_examples": "wills; burial records; mortuary evidence"
+    },
+    {
+      "id": "D13",
+      "label": "Self-perception",
+      "source_examples": "attributed self-description; letters; petitions"
+    },
+    {
+      "id": "D14",
+      "label": "Outsider perception",
+      "source_examples": "attributed travel accounts; disputes; correspondence"
+    },
+    {
+      "id": "D15",
+      "label": "Transmission and change",
+      "source_examples": "linked records across places and generations"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "label": "Transmission via migration or kinship",
+      "test": "Document route and temporal sequence, practice in origin and destination, and plausible transmission mechanism.",
+      "rival": "Independent convergence; institutional imposition; evidence of prior local practice."
+    },
+    {
+      "id": "H02",
+      "label": "Institutional convergence",
+      "test": "Compare similarly governed but differently connected settlements and different institutions within comparable settlements.",
+      "rival": "Distinct practices under same institution; preexisting local custom."
+    },
+    {
+      "id": "H03",
+      "label": "Economic or ecological adaptation",
+      "test": "Compare equivalent occupations/ecologies across origins and contrast settings within origin group.",
+      "rival": "Practice predates setting; different practice under similar conditions."
+    },
+    {
+      "id": "H04",
+      "label": "Class or gender rather than regional difference",
+      "test": "Compare matched time/place/occupation/wealth and gender contexts where available.",
+      "rival": "Persistent contrast within comparable strata; sample bias."
+    },
+    {
+      "id": "H05",
+      "label": "Archival or rhetorical artifact",
+      "test": "Compare genres, scribes, audiences, record survival and independent witnesses.",
+      "rival": "Independent genre and source chains corroborate bounded observation."
+    },
+    {
+      "id": "H06",
+      "label": "Local innovation or hybridization",
+      "test": "Establish timing, local agency and evidence of borrowing or new combinations.",
+      "rival": "Earlier attestation elsewhere; imposed change rather than local choice."
+    }
+  ],
+  "access_levels": [
+    "lead",
+    "metadata",
+    "abstract",
+    "secondary_passage",
+    "primary_record_inspected"
+  ],
+  "coverage_states": [
+    "not_searched",
+    "searched_no_usable_evidence",
+    "lead_only",
+    "bounded_observation",
+    "contested"
+  ],
+  "claim_types": [
+    "observed_practice",
+    "prescribed_norm",
+    "attributed_perception",
+    "demographic_observation",
+    "interpretive_synthesis",
+    "transmission_hypothesis"
+  ],
+  "gate": {
+    "required": [
+      "dated_scope",
+      "source_locators",
+      "rights_review",
+      "genre_and_author_context",
+      "coverage_matrix",
+      "counterevidence_search",
+      "alternative_explanations",
+      "source_independence_review",
+      "missing_voices_review",
+      "status_decision"
+    ],
+    "supported_formation_requires": [
+      "recurring_practices_in_multiple_contexts",
+      "independent_evidence_chains",
+      "plausible_documented_transmission_mechanism",
+      "comparison_and_counterexamples",
+      "no_unresolved_material_contradiction_for_claimed_scope"
+    ],
+    "no_fixed_minimum_source_count": true,
+    "no_numerical_culture_score": true
+  },
+  "method_sources": [
+    "S-000106",
+    "S-000107",
+    "S-000108",
+    "S-000109",
+    "S-000110",
+    "S-000111",
+    "S-000112",
+    "S-000113",
+    "S-000114"
+  ]
+}

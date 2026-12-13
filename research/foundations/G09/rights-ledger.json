@@ -2865,6 +2865,242 @@
         "relicense_third_party_material"
       ],
       "notes": "Same work as S-000093, alternate manifestation; indexed local connectivity and rural/urban mobility discussion; not independent corroboration."
+    },
+    {
+      "source_id": "S-000106",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Sections El pueblo terruño and La microhistoria; lines 25–49, 55–62, 70–75; author's own methodological essay. No claim of full book reading."
+    },
+    {
+      "source_id": "S-000107",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_catalog",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Catalog description only; full book not read."
+    },
+    {
+      "source_id": "S-000108",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/anuario-ies/article/view/2648"
+      ],
+      "access_status": "metadata_read_pdf_unread",
+      "rights_holder": null,
+      "license": "CC BY-NC 4.0 (journal landing page)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Journal landing page read; PDF viewer link returned wrapper only. Journal states CC BY-NC 4.0; no text or file imported. Suspicious unrelated links on page; do not follow them."
+    },
+    {
+      "source_id": "S-000109",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passage critiques reduction of regional relations to economic relations; direct retrieval failed. No full text read."
+    },
+    {
+      "source_id": "S-000110",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_description",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Publisher summary; four migration waves and persistence thesis. Existing S-000009 catalog is same book, not independent evidence. Full book and preface not read."
+    },
+    {
+      "source_id": "S-000111",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passage",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed critical review challenges isolation of groups and generalization to broader history; no full review read; criticism motivates tests, not a verdict."
+    },
+    {
+      "source_id": "S-000112",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Author's article is an overview of 1992 monograph; direct retrieval failed. Method description from title and indexed abstract/notes; original article unread."
+    },
+    {
+      "source_id": "S-000113",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_book_description",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Publisher describes subregional variation and household approach; full book not read."
+    },
+    {
+      "source_id": "S-000114",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "abstract_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item access, rights and exact locator before quotations or wider extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "HTML abstract and contents read, lines 64–99. Full chapter explicitly not accessible. Same book as S-000113; not independent evidence."
     }
   ]
 }

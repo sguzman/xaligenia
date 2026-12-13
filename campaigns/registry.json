@@ -119,10 +119,18 @@
       "group": "Global foundations",
       "title": "Comparative method",
       "deliverable": "Critically evaluate Fischer's framework and Mexican regional historiography; avoid essentialism.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G08/README.md",
+        "research/foundations/G08/method.json",
+        "research/foundations/G08/pilot.json",
+        "research/templates/coverage.csv",
+        "research/templates/comparative-claim.json"
+      ],
+      "completion_scope": "Comparative method, access limits and readiness gate; original Fischer/Van Young full texts not read, no historical claim promotion."
     },
     {
       "id": "G09",
@@ -318,8 +326,15 @@
       "depends_on": [
         "G01",
         "G02",
-        "G09"
-      ]
+        "G09",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08"
+      ],
+      "execution_plan": "research/foundations/G08/pilot.json"
     },
     {
       "id": "R02",

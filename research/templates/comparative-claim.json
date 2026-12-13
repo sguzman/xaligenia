@@ -1,0 +1,33 @@
+{
+  "id": null,
+  "claim_type": null,
+  "statement": null,
+  "scope": {
+    "place_ids": [],
+    "date_range": null,
+    "actors": null,
+    "comparison_context": null
+  },
+  "dimension_ids": [],
+  "evidence": [
+    {
+      "source_id": null,
+      "locator": null,
+      "access_level": null,
+      "genre": null,
+      "author_or_speaker": null,
+      "audience": null,
+      "original_language": null,
+      "translation_status": null,
+      "independence_cluster": null,
+      "item_rights_id": null,
+      "role": null
+    }
+  ],
+  "alternative_hypotheses": [],
+  "counterevidence_search": null,
+  "missing_voices": null,
+  "limitations": [],
+  "status": "candidate",
+  "confidence_rationale": null
+}
