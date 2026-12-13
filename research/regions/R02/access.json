@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "substep": "R02.1",
+  "routes": [
+    {
+      "source_id": "S-000123",
+      "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+      "result": "selected_pdf_pages_read",
+      "locator": "Becerra chapter, printed pp.55–71; screenshots of printed pp.55,57–58,64–66 checked; relevant parsed passages pp.56–71",
+      "rights": "2020 UAA copyright page; no item license established; limited original facts only",
+      "next": "R02.2: extract bounded household claims and rounded published shares; no original count inference."
+    },
+    {
+      "source_id": "S-000028",
+      "url": "https://repositorio.cualtos.udg.mx/jspui/handle/123456789/1159",
+      "result": "repository_metadata_read_pdf_failed",
+      "locator": "2019 UDG edition, ISBN 978-84-18080-60-9; repository PDF link opened but retrieval failed",
+      "rights": "repository page states CC BY-NC-ND 4.0; no commercial reproduction",
+      "next": "Use author's accessible 2020 article S-000126; not a substitute for full monograph."
+    },
+    {
+      "source_id": "S-000126",
+      "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+      "result": "selected_pdf_pages_read",
+      "locator": "Printed pp.158–159, section III, points a–e, image checked",
+      "rights": "CC BY-NC-ND footer; version not established",
+      "next": "Record proposed Salamanca/Peña de Francia origin, frontier/land regime, diversity and author caveat as attributed hypotheses, not independently validated descent."
+    },
+    {
+      "source_id": "S-000075",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232026000100135&script=sci_arttext",
+      "result": "indexed_passages_direct_failed",
+      "locator": "Indexed description of six pastoral visitations between 1648 and 1800; same work as S-000121",
+      "rights": "No specific clearance",
+      "next": "Parish contrasts remain lead-only until readable article passages available; no quantitative claim."
+    },
+    {
+      "source_id": "S-000121",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/9421?show=full",
+      "result": "repository_direct_failed",
+      "locator": "UNAM repository indexed handle; direct retrieval failed",
+      "rights": "No specific clearance",
+      "next": "Do not repeat failed routes indefinitely."
+    },
+    {
+      "source_id": "S-000083",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10033334",
+      "result": "abstract_read_fulltext_denied",
+      "locator": "REFA 9 (2018), pp.11–39; Dialnet abstract lines 55–61; publisher link access denied",
+      "rights": "No specific clearance",
+      "next": "Use as method lead, no baptism figures."
+    },
+    {
+      "source_id": "S-000069",
+      "url": "https://bpej.udg.mx/node/267",
+      "result": "prior_access_reused_not_retested",
+      "locator": "R01.1 access log and four catalog collections S-000115–118",
+      "rights": "Metadata only; no item permission",
+      "next": "Original documents not located this tranche; avoid presenting prior catalog access as new test."
+    },
+    {
+      "source_id": "S-000127",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "result": "selected_pdf_page_read",
+      "locator": "Printed p.8, image checked (PDF index 1)",
+      "rights": "No item license established",
+      "next": "Use selected biographical evidence and trace source; A12 route."
+    },
+    {
+      "source_id": "S-000128",
+      "url": "https://www.cucsh.udg.mx/maestrias/maestria_en_historia_de_mexico/productividad_academica",
+      "result": "indexed_bibliography_only",
+      "locator": "Faculty publication list, chapter on 1783–84 Jalostotitlán padrones",
+      "rights": "No specific clearance",
+      "next": "Avoid counting same author's overlapping census analyses independently."
+    }
+  ],
+  "household_evidence_preview": {
+    "source_id": "S-000123",
+    "locator": "Printed pp.57–58,64–66",
+    "scope": "1783 non-Indigenous census section; selected classifications of household heads, not total parish",
+    "household_shares": [
+      {
+        "recorded_head_classification": "español",
+        "households": 554,
+        "simple_percent_rounded": 74
+      },
+      {
+        "recorded_head_classification": "mulato",
+        "households": 172,
+        "simple_percent_rounded": 72
+      }
+    ],
+    "limitations": [
+      "1783 section excludes Indigenous corporate settlements; 1784 records cover only part of missing Indigenous population, not complete parish totals.",
+      "Reported percentages rounded; do not reconstruct integer counts or combine into ancestry proportions.",
+      "Individual kinship links become less explicit further into census; author uses surnames to infer relationships.",
+      "Same scholar's studies may share underlying records; no independent corroboration implied."
+    ],
+    "primary_routes": [
+      {
+        "custodian": "Archivo General de la Nación",
+        "collection": "Colección de la Sociedad Mexicana de Genealogía y Heráldica, Padrones Sagrada Mitra Guadalajara",
+        "locator": "Becerra chapter p.71, bibliography; exact census shelfmark pending"
+      },
+      {
+        "custodian": "Archivo Parroquial de Jalostotitlán",
+        "collection": "Bautismos",
+        "locator": "vol.13, fols.108v and 128v, cited in Becerra p.65 notes 7–8; originals uninspected"
+      }
+    ]
+  },
+  "primary_manuscripts_inspected": 0,
+  "selected_substantive_pdf_works": 3,
+  "notes": "Access reconnaissance and evidence locators, not final claim extraction. No FamilySearch access, purchases, outreach or imported scans."
+}

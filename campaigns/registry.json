@@ -360,14 +360,25 @@
       "group": "Emergent regional folkways",
       "title": "Los Altos de Jalisco",
       "deliverable": "Ranchero settlements, religious and family institutions, local variation.",
-      "status": "queued",
+      "status": "in_progress",
       "depends_on": [
         "G01",
         "G02",
         "G09",
         "R01"
       ],
-      "execution_plan": "research/regions/R02/plan.json"
+      "execution_plan": "research/regions/R02/plan.json",
+      "substep_status": {
+        "R02.1": "complete_bounded_access_test",
+        "R02.2": "next",
+        "R02.3": "queued",
+        "R02.4": "queued"
+      },
+      "outputs": [
+        "research/regions/R02/plan.json",
+        "research/regions/R02/access.json",
+        "research/regions/R02/README.md"
+      ]
     },
     {
       "id": "R03",

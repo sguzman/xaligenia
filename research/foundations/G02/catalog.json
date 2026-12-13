@@ -2932,6 +2932,66 @@
       "rights_status": "R01_limited_facts_only",
       "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted.",
       "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000126",
+      "citation": "Andrés Fábregas Puig, El corrimiento de la frontera. Un momento en la configuración de las sociedades de rancheros en Los Altos y el Norte de Jalisco, Revista Euroamericana de Antropología 9 (2020), 155–164",
+      "url": "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153",
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": "CC BY-NC-ND (PDF footer; version not established)",
+      "notes": "Printed pp.158–159 inspected as images; author's frontier theory, proposed Castilian origin and explicit diversity; not independent proof of migration links. Author acknowledges revision of 1986 book.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R02.1 targeted retrieval; see access log",
+      "campaigns": [
+        "R02",
+        "X01",
+        "X03",
+        "X08"
+      ],
+      "rights_status": "R02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R02.2"
+    },
+    {
+      "id": "S-000127",
+      "citation": "Celina Guadalupe Becerra, Población africana en una sociedad ranchera, Estudios Jaliscienses 49 (2002), 7–19",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "access_status": "pdf_selected_page_image_checked",
+      "license": null,
+      "notes": "PDF page index 1, printed p.8 inspected; describes enslaved María and children at Mirandilla in 1655. No primary record or complete article inspected; no population share extracted.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R02.1 targeted retrieval; see access log",
+      "campaigns": [
+        "R02",
+        "A12",
+        "X01",
+        "X09"
+      ],
+      "rights_status": "R02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R02.2"
+    },
+    {
+      "id": "S-000128",
+      "citation": "UDG CUCSH academic bibliography, Celina Guadalupe Becerra Jiménez",
+      "url": "https://www.cucsh.udg.mx/maestrias/maestria_en_historia_de_mexico/productividad_academica",
+      "access_status": "indexed_bibliography_only",
+      "license": null,
+      "notes": "Locates 2020 chapter Población, calidad y estructura de los hogares en una sociedad ranchera. Los padrones de 1783-1784 de la parroquia de Jalostotitlán. Not read; do not count as independent dataset.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R02.1 targeted retrieval; see access log",
+      "campaigns": [
+        "R02",
+        "X01",
+        "X03",
+        "X08"
+      ],
+      "rights_status": "R02_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R02.2"
     }
   ]
 }

@@ -3369,6 +3369,77 @@
         "relicense_third_party_material"
       ],
       "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted."
+    },
+    {
+      "source_id": "S-000126",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": "CC BY-NC-ND (PDF footer; version not established)",
+      "provider_policy_evidence": [
+        "https://revistas.usal.es/cuatro/index.php/2387-1555/es/article/download/rea20209155164/22013/76153"
+      ],
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify rights before any reproduction; no copied material or primary data extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
+    },
+    {
+      "source_id": "S-000127",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_page_image_checked",
+      "license": null,
+      "provider_policy_evidence": [],
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify rights before any reproduction; no copied material or primary data extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
+    },
+    {
+      "source_id": "S-000128",
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "indexed_bibliography_only",
+      "license": null,
+      "provider_policy_evidence": [],
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify rights before any reproduction; no copied material or primary data extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
     }
   ]
 }
