@@ -3185,6 +3185,190 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ]
+    },
+    {
+      "source_id": "S-000119",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Section Una propuesta de estudio de los poderes intermedios y locales través de la casa de recogidas de Guadalajara; rectoras, promotor fiscal, juez protector; notes 32–41. Secondary synthesis, some archival references and dependence on Juárez 2022."
+    },
+    {
+      "source_id": "S-000120",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "abstract_bibliography_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract describes 1788 ordinances and AGI evidence; publisher direct access failed; indexed article passages only. Same author as S-000119; do not treat overlap as independent corroboration."
+    },
+    {
+      "source_id": "S-000121",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Same work as S-000075; alternate journal and SciELO URLs failed direct retrieval; indexed abstract and passages only. No numeric count adopted."
+    },
+    {
+      "source_id": "S-000122",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://revistas.unal.edu.co/index.php/historelo/article/view/42030"
+      ],
+      "access_status": "abstract_bibliography_read",
+      "rights_holder": null,
+      "license": "CC BY-NC-ND 4.0",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract attributes changes in everyday life after 1785 to drought and epidemics; Calleja's 1790 report cited, original unread. Full HTML link returned wrapper. CC BY-NC-ND 4.0."
+    },
+    {
+      "source_id": "S-000123",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_pdf_lead_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed introduction challenges stereotyped family structures; author confirmed via UDG faculty bibliography. PDF not analyzed; no counts adopted."
+    },
+    {
+      "source_id": "S-000124",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "catalog_indexed_captcha",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed review mentions women-headed households; repository captcha, original monographs not read; no percentages adopted."
+    },
+    {
+      "source_id": "S-000125",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original records and permissions before broader extraction or release.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted."
     }
   ]
 }

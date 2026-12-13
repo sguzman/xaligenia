@@ -2774,6 +2774,164 @@
       "allowed_uses": "Limited bibliographic facts and links only",
       "notes": "Initial displayed records; no search form submitted or bulk collection retrieved. Detail panels expose metadata, file formats and counts but no accessible scan link in retrieved text.",
       "claim_extraction_status": "catalog_metadata_only"
+    },
+    {
+      "id": "S-000119",
+      "citation": "María Ángeles Gálvez Ruiz, Representaciones históricas sobre los recogimientos tardo-coloniales. Una aproximación historiográfica",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "html_passages_read",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "X05",
+        "X09",
+        "X03"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Section Una propuesta de estudio de los poderes intermedios y locales través de la casa de recogidas de Guadalajara; rectoras, promotor fiscal, juez protector; notes 32–41. Secondary synthesis, some archival references and dependence on Juárez 2022.",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000120",
+      "citation": "María Ángeles Gálvez Ruiz, Vida cotidiana y disciplinamiento social en la Casa de Recogidas de Guadalajara (2024), institutional record",
+      "url": "https://produccioncientifica.ugr.es/documentos/671fdd82c0326b54e409c2a0?lang=es",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "abstract_bibliography_read",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "X09",
+        "X03",
+        "X05"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Abstract describes 1788 ordinances and AGI evidence; publisher direct access failed; indexed article passages only. Same author as S-000119; do not treat overlap as independent corroboration.",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000121",
+      "citation": "Omar López Padilla, Cofradías, espacios e imágenes de devoción. Religiosidad local en tres parroquias de Los Altos de Jalisco, 1648–1800",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/77937",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_direct_failed",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "R02",
+        "X02"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Same work as S-000075; alternate journal and SciELO URLs failed direct retrieval; indexed abstract and passages only. No numeric count adopted.",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000122",
+      "citation": "José Rojas Galván, Vivir en la región norte de la Intendencia de Guadalajara a finales del siglo XVIII (2014)",
+      "url": "https://revistas.unal.edu.co/index.php/historelo/article/view/42030",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "abstract_bibliography_read",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "R03",
+        "X06",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": "CC BY-NC-ND 4.0",
+      "permission_evidence": "https://revistas.unal.edu.co/index.php/historelo/article/view/42030",
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Abstract attributes changes in everyday life after 1785 to drought and epidemics; Calleja's 1790 report cited, original unread. Full HTML link returned wrapper. CC BY-NC-ND 4.0.",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000123",
+      "citation": "Celina Guadalupe Becerra Jiménez, Hogares y familias en la Nueva Galicia. Variaciones y reflexiones según los padrones del siglo XVIII",
+      "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf#page=55",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_pdf_lead_only",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "R02",
+        "X01",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Indexed introduction challenges stereotyped family structures; author confirmed via UDG faculty bibliography. PDF not analyzed; no counts adopted.",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000124",
+      "citation": "Review of Thomas Calvo, Guadalajara y su región en el siglo XVII and Poder, religión y sociedad en la Guadalajara del siglo XVII",
+      "url": "https://repositorio.colmex.mx/concern/articles/s1784m33n",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "catalog_indexed_captcha",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "X01",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Indexed review mentions women-headed households; repository captcha, original monographs not read; no percentages adopted.",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000125",
+      "citation": "Rodolfo Fernández, Esclavos de ascendencia negra en Guadalajara en los siglos XVI y XVII, journal record",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/3346",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "indexed_direct_failed",
+      "access_basis": "R01.3 targeted web research; access limits in notes",
+      "campaigns": [
+        "R01",
+        "A12",
+        "X09"
+      ],
+      "locator": null,
+      "rights_holder": null,
+      "license": null,
+      "permission_evidence": null,
+      "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
+      "rights_status": "R01_limited_facts_only",
+      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted.",
+      "claim_extraction_status": "lead_or_abstract"
     }
   ]
 }

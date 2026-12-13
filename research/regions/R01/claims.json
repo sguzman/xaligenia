@@ -35,6 +35,14 @@
       "language": "Spanish",
       "cluster": "Torres-fiscal-study",
       "note": "Abstract inspected; XML landing page did not expose article text in retrieval. No substantive practice claim beyond author summary."
+    },
+    "S-000119": {
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+      "level": "secondary_passage",
+      "genre": "historiographic and institutional history",
+      "language": "Spanish",
+      "cluster": "Galvez-Juarez-recogidas",
+      "note": "HTML section on Guadalajara read; source dependence on Juárez noted; no primary archival images."
     }
   },
   "claims": [
@@ -69,7 +77,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE06; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Attests a particular written action, not general literacy or political autonomy."
       ],
@@ -109,7 +117,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE03; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Allegation within a dispute; testament, ownership and outcome unverified; D04 only testamentary intention, not a household inheritance pattern."
       ],
@@ -147,7 +155,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE03; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Petition rhetoric; not evidence of sincere private sentiments or universal self-conception. D13 limited collective rhetorical positioning."
       ],
@@ -185,7 +193,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE01, CE02; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Secondary report of institutional spending, not all households; no population coverage."
       ],
@@ -224,7 +232,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE01; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Institutional festival hospitality only; no inference about emotional temperament or everyday hosting."
       ],
@@ -262,7 +270,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE01; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "The article does not establish whether the amount was the full price."
       ],
@@ -299,7 +307,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE02; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Single episode; visitor's purpose uncertain; no verified modern site identification."
       ],
@@ -336,7 +344,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3 contextual review; no claim-specific independent counterevidence located in bounded search.",
       "limitations": [
         "Authors treat practice as unusual; their reason for multiple signatures is a hypothesis."
       ],
@@ -374,7 +382,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3 contextual review; no claim-specific independent counterevidence located in bounded search.",
       "limitations": [
         "Reported as unusual; other years absent or different; not a stable rule."
       ],
@@ -412,7 +420,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE06; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Written administrative register only; evidence of lexical contact, not spoken-language prevalence or complete cultural genealogy."
       ],
@@ -449,7 +457,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE02; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Institutional diet in illness, not normal domestic meals or relative frequencies. Text parsed; this page not image checked."
       ],
@@ -487,7 +495,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE04, CE07; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Author interpretation from assignment records, not independently examined; assignment does not establish actual days worked."
       ],
@@ -526,7 +534,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE04; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Causal hypothesis attributed to historian; no production balance or household consumption independently reconstructed."
       ],
@@ -563,7 +571,7 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE07; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Abstract only; institutional context lead, not independent evidence of household practices."
       ],
@@ -600,12 +608,208 @@
         "H02",
         "H05"
       ],
-      "counterevidence_search": "R01.3 pending; limitations recorded; no independent verification implied",
+      "counterevidence_search": "R01.3: CE05; see counterevidence.json. No promotion beyond bounded scope.",
       "limitations": [
         "Negative finding bounded to study; does not prove no local outbreak occurred."
       ],
       "status": "documented",
       "confidence_rationale": "Confidence limited to what the inspected edition or scholar reports, not independent confirmation of underlying event or general cultural pattern."
+    },
+    {
+      "id": "C-000016",
+      "claim_type": "prescribed_norm",
+      "statement": "The 1788 Casa de Recogidas ordinances assigned its deputy director oversight of meals, including checking cooked food and distribution of rations.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1788",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "dimension_ids": [
+        "D02",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section La figura de la rectora o ministra, notes 32–35",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 comparison log; no independent enforcement verification",
+      "limitations": [
+        "Norm described through historian; enforcement and actual diet unverified."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded report in inspected secondary text; not verified original event or population-level inference."
+    },
+    {
+      "id": "C-000017",
+      "claim_type": "prescribed_norm",
+      "statement": "The ordinances permitted the director to assign confined women responsibilities for food preparation, supplies and supervision.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1788",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section La figura de la rectora o ministra, note 36 and preceding paragraph",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 comparison log; no independent enforcement verification",
+      "limitations": [
+        "Prescription does not show consent or frequency of assignments."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded report in inspected secondary text; not verified original event or population-level inference."
+    },
+    {
+      "id": "C-000018",
+      "claim_type": "observed_practice",
+      "statement": "The historian reports that women confined in the Casa de Recogidas prepared food for prisoners of Guadalajara's royal jail from 1759, continuing after a change in administration.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1759 onward",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "dimension_ids": [
+        "D02",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3: CE02; see counterevidence.json. No promotion beyond bounded scope.",
+      "limitations": [
+        "Secondary account dependent on Juárez; original records and monograph not examined."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded report in inspected secondary text; not verified original event or population-level inference."
+    },
+    {
+      "id": "C-000019",
+      "claim_type": "attributed_perception",
+      "statement": "In 1792 the director Cayetana de Silva reportedly requested a police roundup of women to replace ill workers in the institution.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1792",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section El juez protector y otros actores intermedios, note 41",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3: CE02; see counterevidence.json. No promotion beyond bounded scope.",
+      "limitations": [
+        "A reported request, not proof it was implemented; demonstrates a specific coercive objective, not private attitudes or group character."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded report in inspected secondary text; not verified original event or population-level inference."
+    },
+    {
+      "id": "C-000020",
+      "claim_type": "observed_practice",
+      "statement": "The historian identifies women directors managing accounts and correspondence with authorities, alongside internal supervisory duties.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "late colonial period",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section La figura de la rectora o ministra, paragraphs citing Juárez 2022 pp.101–107",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R01.3 comparison log; no independent enforcement verification",
+      "limitations": [
+        "Selected officeholders; not general literacy or women's autonomy."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded report in inspected secondary text; not verified original event or population-level inference."
     }
   ],
   "coverage": [
@@ -625,21 +829,25 @@
       "status": "bounded_observation",
       "claim_ids": [
         "C-000011",
-        "C-000013"
+        "C-000013",
+        "C-000016",
+        "C-000018"
       ],
       "core_claim_ids": [
         "C-000011",
-        "C-000013"
+        "C-000013",
+        "C-000016",
+        "C-000018"
       ],
       "limitations": "Only narrow source-specific evidence; no regional generalization."
     },
     {
       "dimension_id": "D03",
       "label": "Marriage and courtship",
-      "status": "not_searched",
+      "status": "lead_only",
       "claim_ids": [],
       "core_claim_ids": [],
-      "limitations": "No core claim established in this tranche."
+      "limitations": "Searched related marriage/family or outsider report literature; no exact attributable core claim extracted."
     },
     {
       "dimension_id": "D04",
@@ -686,14 +894,22 @@
         "C-000007",
         "C-000009",
         "C-000012",
-        "C-000013"
+        "C-000013",
+        "C-000017",
+        "C-000018",
+        "C-000019",
+        "C-000020"
       ],
       "core_claim_ids": [
         "C-000006",
         "C-000007",
         "C-000009",
         "C-000012",
-        "C-000013"
+        "C-000013",
+        "C-000017",
+        "C-000018",
+        "C-000019",
+        "C-000020"
       ],
       "limitations": "Only narrow source-specific evidence; no regional generalization."
     },
@@ -707,12 +923,20 @@
         "C-000008",
         "C-000009",
         "C-000013",
-        "C-000014"
+        "C-000014",
+        "C-000016",
+        "C-000017",
+        "C-000019",
+        "C-000020"
       ],
       "core_claim_ids": [
         "C-000008",
         "C-000009",
-        "C-000013"
+        "C-000013",
+        "C-000016",
+        "C-000017",
+        "C-000019",
+        "C-000020"
       ],
       "limitations": "Only narrow source-specific evidence; no regional generalization."
     },
@@ -722,10 +946,12 @@
       "status": "bounded_observation",
       "claim_ids": [
         "C-000001",
-        "C-000010"
+        "C-000010",
+        "C-000020"
       ],
       "core_claim_ids": [
-        "C-000010"
+        "C-000010",
+        "C-000020"
       ],
       "limitations": "Only narrow source-specific evidence; no regional generalization."
     },
@@ -780,10 +1006,10 @@
     {
       "dimension_id": "D14",
       "label": "Outsider perception",
-      "status": "not_searched",
+      "status": "lead_only",
       "claim_ids": [],
       "core_claim_ids": [],
-      "limitations": "No explicit self/outsider characterization extracted; visitor label not a stereotype."
+      "limitations": "Searched related marriage/family or outsider report literature; no exact attributable core claim extracted."
     },
     {
       "dimension_id": "D15",

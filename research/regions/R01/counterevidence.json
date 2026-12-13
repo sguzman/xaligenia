@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "substep": "R01.3",
+  "checks": [
+    {
+      "id": "CE01",
+      "claims": [
+        "C-000004",
+        "C-000005",
+        "C-000006"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H06"
+      ],
+      "source_ids": [
+        "S-000075",
+        "S-000121"
+      ],
+      "result": "Indexed Los Altos study differentiates devotions among three parishes; shared Catholic organization does not imply identical observance. Compare pastor visitation genre with account books.",
+      "strength": "comparative_lead_only",
+      "decision": "retain bounded original observations; regional uniqueness unproven"
+    },
+    {
+      "id": "CE02",
+      "claims": [
+        "C-000004",
+        "C-000007",
+        "C-000011",
+        "C-000018",
+        "C-000019"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04"
+      ],
+      "source_ids": [
+        "S-000119",
+        "S-000120"
+      ],
+      "result": "Urban confinement history shows religiously connected welfare and coercive work are not interchangeable. Different dates and institutions; not a matched rural/urban sample.",
+      "strength": "read_secondary_counterexample_to_broad_generalization",
+      "decision": "do not infer benevolent universal community institutions"
+    },
+    {
+      "id": "CE03",
+      "claims": [
+        "C-000002",
+        "C-000003"
+      ],
+      "hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "source_ids": [
+        "S-000123",
+        "S-000124"
+      ],
+      "result": "Household studies and Calvo review offer leads challenging universal patriarchal extended households. PDF not analyzed, repository captcha. No household finding promoted.",
+      "strength": "lead_only",
+      "decision": "inheritance allegation and petition rhetoric not family structure evidence"
+    },
+    {
+      "id": "CE04",
+      "claims": [
+        "C-000012",
+        "C-000013"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04"
+      ],
+      "source_ids": [
+        "S-000029",
+        "S-000074",
+        "S-000122"
+      ],
+      "result": "Previously read De León explicitly disputes decline of compulsory labor and production-shortage explanation. Van Young remains publisher description only; Rojas abstract describes later northern crisis. Neither is a matched independent adjudication.",
+      "strength": "unresolved_historiographic_disagreement",
+      "decision": "retain attributed claims only; causal mechanisms unresolved"
+    },
+    {
+      "id": "CE05",
+      "claims": [
+        "C-000015"
+      ],
+      "hypotheses": [
+        "H03",
+        "H05"
+      ],
+      "source_ids": [
+        "S-000070",
+        "S-000122"
+      ],
+      "result": "Late seventeenth-century epidemic non-confirmation and northern crisis after 1785 concern different times and locations. No contradiction or general claim of absence.",
+      "strength": "abstract_level_context",
+      "decision": "retain negative finding in its scope"
+    },
+    {
+      "id": "CE06",
+      "claims": [
+        "C-000001",
+        "C-000010"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05",
+        "H06"
+      ],
+      "source_ids": [
+        "S-000070",
+        "S-000077"
+      ],
+      "result": "Two local documentary contexts demonstrate Nahuatl writing and contact; scribal and institutional selection unresolved; no traced transmission from specific ancestral cohort.",
+      "strength": "bounded_comparison",
+      "decision": "no regional language prevalence or descent claim"
+    },
+    {
+      "id": "CE07",
+      "claims": [
+        "C-000012",
+        "C-000014"
+      ],
+      "hypotheses": [
+        "H04",
+        "H05"
+      ],
+      "source_ids": [
+        "S-000078",
+        "S-000125"
+      ],
+      "result": "African-descended slavery and freedom remain inadequately represented. Journal direct access failed; no sample or demographic conclusions.",
+      "strength": "failed_access_lead",
+      "decision": "explicit missing voices; route A12"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "label": "migration/kinship",
+      "assessment": "Not established: no matched origin/destination or intergenerational trace."
+    },
+    {
+      "id": "H02",
+      "label": "institutional convergence",
+      "assessment": "Plausible; common confraternities alongside divergent devotions and distinct urban confinement."
+    },
+    {
+      "id": "H03",
+      "label": "economic/ecological adaptation",
+      "assessment": "Plausible; wheat historiography and later drought context, no matched causal comparison."
+    },
+    {
+      "id": "H04",
+      "label": "class/gender/occupation",
+      "assessment": "Material alternative; confined women, directors, Indigenous officeholders and laborers occupy different roles."
+    },
+    {
+      "id": "H05",
+      "label": "archival/rhetorical artifact",
+      "assessment": "Material alternative; petition allegations, institutional accounting, visitation and ordinance genres select different observations."
+    },
+    {
+      "id": "H06",
+      "label": "innovation/hybridization",
+      "assessment": "Plausible; local devotion and lexical contact; mechanism and chronology not independently established."
+    }
+  ],
+  "missing_voices": [
+    "ordinary household members and children",
+    "enslaved and free African-descended people",
+    "women's own testimony rather than institutional descriptions",
+    "independent Indigenous records and rural household comparison"
+  ],
+  "searches": [
+    "Guadalajara colonial households, marriage, women, padrones",
+    "African-descended slavery in Guadalajara",
+    "Los Altos confraternities and local devotions",
+    "Casa de Recogidas everyday life and coercive labor",
+    "Calvo household demography and Becerra household variation"
+  ],
+  "access_limit": "One substantive new secondary HTML work read; two abstracts, indexed leads and failed access. No new primary record, no source text copied, no item clearance.",
+  "formation_decision": "F01 remains candidate; insufficient matched contexts and documented transmission."
+}

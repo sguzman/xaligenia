@@ -17,3 +17,7 @@ Original Audiencia scans, exact Sayula shelfmark, original Zalatitán/Sagrario r
 ## R01.2 — Claim ledger
 
 See [evidence notes](evidence-notes.md), [claims](claims.json) and [coverage matrix](coverage.csv). 15 records, all explicitly bounded by source access and context. Three substantive texts and one abstract inspected; article pages 19 and 28 image checked. No primary scans or item clearance. R01.3 next; R01 remains in progress.
+
+## R01.3 — Comparative checks
+
+See [counterevidence notes](counterevidence.md) and [structured log](counterevidence.json). Seven checks, six rival hypotheses, five additional urban institutional claims. Candidate F01 remains unvalidated. R01.4 audit next.

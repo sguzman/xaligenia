@@ -338,8 +338,8 @@
       "substep_status": {
         "R01.1": "complete_bounded_access_test",
         "R01.2": "complete_bounded_claim_extraction",
-        "R01.3": "next",
-        "R01.4": "queued"
+        "R01.3": "complete_bounded_counterevidence",
+        "R01.4": "next"
       },
       "outputs": [
         "research/regions/R01/README.md",
@@ -347,7 +347,9 @@
         "research/regions/R01/record-index.csv",
         "research/regions/R01/claims.json",
         "research/regions/R01/coverage.csv",
-        "research/regions/R01/evidence-notes.md"
+        "research/regions/R01/evidence-notes.md",
+        "research/regions/R01/counterevidence.json",
+        "research/regions/R01/counterevidence.md"
       ]
     },
     {
