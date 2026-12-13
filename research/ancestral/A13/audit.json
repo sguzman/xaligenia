@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A13",
+  "substep": "A13.4",
+  "scope": "Internal persisted-record audit; no external source newly inspected",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Pacific routes/Colima, Jalisco local reports, technological comparison and later migration separate."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "All access and evidence references resolve; no new external source inspection."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level factual notes only; no original item or reproduction clearance."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Official petition, edited will, judicial testimony, trade records, modern interview and experiments distinguished."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "60 cells: 18 bounded and 42 unsearched. Three comparison-only reuses excluded from core."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Six checks cover all 12 claims; migration and technical bridges assessed separately."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Pacific contact, European influence, precontact possibility, local adaptation and hybridization retained."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Five claim-bearing works in three clusters; Machuca archives, Falck/Calvo and repeated Arregui quotations overlap. Estanco study adds council-act evidence, not wholly independent."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Original Pineda/Arregui, linked voyages, Encío concession, dated local apparatus and makers' voices absent."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "O13 and C-000064 candidates; broader palm-transfer testimony strengthened, specific agave bridge unestablished; no promoted edges."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Regional palm production and modern still comparisons are observations, not one inherited practice."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Different early accounts; translated excerpts, overlapping source chains and missing local records constrain corroboration."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Pineda describes Philippine-type stills but no linked palm-to-agave adoption or earliest local installation established."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Six checks with European and precontact alternatives, hybrid equipment and residue findings; not controlled historical comparisons."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Originals, chronology and terminology unresolved; no linked individual trajectory or exclusive origin."
+    }
+  ],
+  "decision": {
+    "candidate_id": "O13",
+    "status": "candidate",
+    "related_claim": "C-000064",
+    "related_claim_status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 12,
+    "reused_claims": 5,
+    "comparison_only_reuses": 3,
+    "claim_bearing_works": 5,
+    "work_clusters": 3,
+    "new_sources": 12,
+    "coverage": {
+      "bounded_observation": 18,
+      "not_searched": 42
+    },
+    "comparative_checks": 6,
+    "migration_bridge_requirements": 4,
+    "technology_bridge_requirements": 5,
+    "matched_pairs": 0,
+    "original_historical_manuscripts_inspected": 0,
+    "numerical_notes_reviewed": 2,
+    "translated_historical_passages_in_A13_3": 2
+  },
+  "profiles": [
+    {
+      "scope_id": "A13-M",
+      "summary": "Reported provisioning, judicial testimony, mixed representation and trade; Morga 1609 and Pineda 1619 strengthen broad coastal palm-transfer testimony.",
+      "limits": "External context, no local population counts; interested petition and translations.",
+      "claim_ids": [
+        "C-000112",
+        "C-000114",
+        "C-000115",
+        "C-000117"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only": [],
+      "bounded_dimensions": [
+        "D07",
+        "D08",
+        "D09"
+      ]
+    },
+    {
+      "scope_id": "A13-J",
+      "summary": "García's reported presence, Encío's 1643 award, Páez's testament and household evidence.",
+      "limits": "Residence and sale rights not a migration route or apparatus ownership; original will missing; provisions not verified execution.",
+      "claim_ids": [
+        "C-000113",
+        "C-000118",
+        "C-000119",
+        "C-000120",
+        "C-000121"
+      ],
+      "reused_claim_ids": [
+        "C-000103"
+      ],
+      "comparison_only": [],
+      "bounded_dimensions": [
+        "D01",
+        "D03",
+        "D04",
+        "D06",
+        "D07",
+        "D08",
+        "D12",
+        "D13"
+      ]
+    },
+    {
+      "scope_id": "A13-T",
+      "summary": "Colima coconut production, modern comparisons, experiments, negative residues and hybrid equipment.",
+      "limits": "No earliest Jalisco still installation or named adaptation; sampled historical estates yielded no surviving apparatus, not proof of absence.",
+      "claim_ids": [
+        "C-000116"
+      ],
+      "reused_claim_ids": [
+        "C-000063",
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "comparison_only": [
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "bounded_dimensions": [
+        "D07",
+        "D15"
+      ]
+    },
+    {
+      "scope_id": "A13-L",
+      "summary": "2011 interviews about family migration, recreation and language activities.",
+      "limits": "Dated individual accounts; no colonial continuity or current population estimate.",
+      "claim_ids": [
+        "C-000122",
+        "C-000123"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only": [],
+      "bounded_dimensions": [
+        "D04",
+        "D07",
+        "D09",
+        "D10",
+        "D13"
+      ]
+    }
+  ],
+  "bridges": {
+    "migration": {
+      "status": "not_established_as_linked_individual_chain",
+      "matched_pairs": 0,
+      "requirements": [
+        {
+          "id": "M1",
+          "label": "Origin-side testimony",
+          "status": "partial",
+          "note": "Páez edited self-description and Morga regional account, distinct individuals/context."
+        },
+        {
+          "id": "M2",
+          "label": "Named person travel documentation",
+          "status": "not_met"
+        },
+        {
+          "id": "M3",
+          "label": "Linked arrival and residence",
+          "status": "not_met"
+        },
+        {
+          "id": "M4",
+          "label": "Independently documented local activity",
+          "status": "partial",
+          "note": "Reported García presence and Encío commercial award, distinct from Páez route."
+        }
+      ],
+      "edge_promoted": false
+    },
+    "technology": {
+      "status": "partial_broad_palm_transfer_report_specific_agave_bridge_not_established",
+      "requirements": [
+        {
+          "id": "T1",
+          "label": "Dated source-side palm technique",
+          "status": "partial",
+          "note": "Morga 1609 English edition, no earlier original."
+        },
+        {
+          "id": "T2",
+          "label": "Dated transfer testimony",
+          "status": "partial",
+          "note": "Pineda 1619 edited excerpt explicitly attributes use of Philippine-type stills by migrants."
+        },
+        {
+          "id": "T3",
+          "label": "Dated agave adaptation and earliest local installation",
+          "status": "not_met"
+        },
+        {
+          "id": "T4",
+          "label": "Specific technical continuity to Jalisco practice",
+          "status": "not_met"
+        },
+        {
+          "id": "T5",
+          "label": "Independent exclusion of competing explanations",
+          "status": "not_met"
+        }
+      ],
+      "edge_promoted": false
+    }
+  },
+  "structural_checks": {
+    "source_rights_bijection": true,
+    "claim_schema": true,
+    "reused_claims": true,
+    "coverage_matrix": true,
+    "comparators_excluded": true,
+    "counterevidence": true,
+    "bridges_not_promoted": true,
+    "access_references": true,
+    "numeric_notes": true,
+    "candidate_and_queue": true,
+    "prior_substeps": true
+  },
+  "project_unique_claim_count_verified": 123,
+  "interpretation_caveats": [
+    "14 case participants are not migration or literacy rate; interpreter signature distinct.",
+    "6000 and 1000 pesos testamentary provisions, not confirmed execution.",
+    "Navidad mentioned in Pineda trade geography; precise production site unestablished.",
+    "1643 sales monopoly not evidence of distillery or technique transfer.",
+    "S-000137 advanced to selected full-text HTML in A13.3; earlier access statement dated to A13.2. S-000140 and S-000175–177 remain leads.",
+    "Arregui 1619 versus 1621 chronology unresolved; no original manuscript or item clearance."
+  ],
+  "missing_voices": [
+    "Named linked voyage and arrival records",
+    "Original Pineda report, Arregui edition and Encío concession",
+    "Dated local agave apparatus and evidence of instruction or adoption",
+    "Direct makers' voices and distinct later migrant accounts"
+  ],
+  "followup_routes": [
+    {
+      "campaign": "X01",
+      "topic": "Named households and family practices"
+    },
+    {
+      "campaign": "X03",
+      "topic": "Trade and labor networks"
+    },
+    {
+      "campaign": "X04",
+      "topic": "Language and writing"
+    },
+    {
+      "campaign": "X08",
+      "topic": "Separate palm transfer and agave adoption from named migration"
+    },
+    {
+      "campaign": "X09",
+      "topic": "Makers and later migrant perspectives"
+    },
+    {
+      "campaign": "A14",
+      "topic": "Later Asian migration without colonial lineage projection"
+    }
+  ]
+}

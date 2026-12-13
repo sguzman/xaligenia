@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "campaign": "A01",
+  "candidate": "O01",
+  "scope": {
+    "focus": "Andalusian regional origins, migration cohorts and documented household patterns, with dated New Spain and Jalisco comparisons.",
+    "scopes": [
+      {
+        "id": "A01-O",
+        "label": "Origin-side household and local practices",
+        "note": "Separate western/eastern Andalusia, urban/rural, class and period where supported."
+      },
+      {
+        "id": "A01-M",
+        "label": "Migration cohorts and documented routes",
+        "note": "Separate Indies, New Spain and Jalisco destinations; record sample coverage."
+      },
+      {
+        "id": "A01-J",
+        "label": "Destination-side New Spain/Jalisco evidence",
+        "note": "Distinguish named origins from later residence and attribution."
+      }
+    ],
+    "note": "No homogeneous regional profile or ancestry inference from surname, accent or resemblance. Reuse prior findings without duplication."
+  },
+  "steps": [
+    {
+      "id": "A01.1",
+      "task": "Bounded source access for early modern Andalusian households, marriage, occupations and religious records, emigrant cohorts and letters, destination-side studies; test original or edited records under G09.",
+      "sources": [
+        "S-000006",
+        "S-000018",
+        "S-000020",
+        "S-000023",
+        "S-000031",
+        "S-000033",
+        "S-000034",
+        "S-000036",
+        "S-000037",
+        "S-000038",
+        "S-000041"
+      ],
+      "acceptance": "Precise locators, scope, access/rights; no claim from metadata."
+    },
+    {
+      "id": "A01.2",
+      "task": "Extract dated household, kinship, work, speech and migration evidence with units and denominators.",
+      "acceptance": "New IDs from C-000124, separate scopes, prior claims reused without duplication."
+    },
+    {
+      "id": "A01.3",
+      "task": "Test matched migration and practice bridges, shared Boyd-Bowman and administrative source chains, institutional, economic and adaptation alternatives.",
+      "acceptance": "Explicit dependencies and counterevidence; no unsupported ancestry or transmission edge."
+    },
+    {
+      "id": "A01.4",
+      "task": "Audit bounded dossier and route unresolved questions.",
+      "acceptance": "Separate process and formation gates; no publication authorization."
+    }
+  ],
+  "stop_rule": "Bounded searches; no purchases, outreach, FamilySearch, restricted datasets or indefinite retries.",
+  "rights": "G09 and PARES item-specific conditions apply; original factual notes and links only."
+}

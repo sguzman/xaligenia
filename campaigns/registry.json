@@ -159,7 +159,8 @@
         "G01",
         "G02",
         "G09"
-      ]
+      ],
+      "execution_plan": "research/ancestral/A01/plan.json"
     },
     {
       "id": "A02",
@@ -358,7 +359,7 @@
       "group": "Ancestral population dossiers",
       "title": "Asian and Pacific connections",
       "deliverable": "Investigate Manila galleon-era and later migration with evidence of local cultural transmission.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -368,7 +369,8 @@
       "substep_status": {
         "A13.1": "complete_bounded_access_test",
         "A13.2": "complete_bounded_claim_extraction",
-        "A13.3": "complete_bounded_counterevidence"
+        "A13.3": "complete_bounded_counterevidence",
+        "A13.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A13/plan.json",
@@ -377,8 +379,11 @@
         "research/ancestral/A13/coverage.csv",
         "research/ancestral/A13/evidence-notes.md",
         "research/ancestral/A13/counterevidence.json",
-        "research/ancestral/A13/counterevidence.md"
-      ]
+        "research/ancestral/A13/counterevidence.md",
+        "research/ancestral/A13/DOSSIER.md",
+        "research/ancestral/A13/audit.json"
+      ],
+      "completion_scope": "Bounded dossier complete; O13 and C-000064 candidate; specific migration and technique bridges unestablished."
     },
     {
       "id": "A14",
