@@ -21,3 +21,7 @@
 Rubio Velasco's 1750–52 Ciudad Rodrigo sample is a promising origin-side comparator for Becerra's 1783 Jalostotitlán work. Definitions, age strata, missing Indigenous census communities, timing relative to initial migration and socioeconomic groups must be aligned before comparison. No pooling of reported shares or inference of migration from household similarity. Lorenzo Sanz's destinations cover broader New Spain, not Salamanca-to-Jalisco specifically. Gómez Serrano's Guadalajara/Aguascalientes sample concerns late colonial peninsular residents, not founding settlers. The Catalina Hernández catalog lead is an intended journey, not arrival or residence. C-000034 remains a hypothesis.
 
 Next A03.2, C-000069 onward; no item clearance, purchases, outreach or FamilySearch.
+
+## A03.2 — Evidence extraction
+
+See [claims](claims.json), [coverage](coverage.csv) and [notes](evidence-notes.md). Thirteen new bounded reports, three reused claims. Migration bridge remains unverified. A03.3 next.

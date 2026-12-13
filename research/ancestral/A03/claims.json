@@ -1,0 +1,1194 @@
+{
+  "schema_version": 1,
+  "campaign": "A03",
+  "substep": "A03.2",
+  "as_of": "2026-12-13",
+  "sources": {
+    "S-000141": {
+      "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+      "author": "María Pamela Rubio Velasco",
+      "genre": "historical demography based on fiscal declarations",
+      "cluster": "Rubio-Ciudad-Rodrigo",
+      "note": "Alternate HTML, pp.93,96,98–99; lines 744–750,769–780,792–807. ISBN 978-84-1170-105-1. Copyright notice; no page images or originals newly inspected."
+    },
+    "S-000041": {
+      "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+      "author": "Jesús Gómez Serrano",
+      "genre": "historical demography and elite history",
+      "cluster": "Gomez-Serrano-peninsulares",
+      "note": "Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read."
+    },
+    "S-000145": {
+      "url": "https://www.academia.edu/81255057/Distribuci%C3%B3n_de_la_propiedad_de_la_tierra_propiedades_comunales_y_usos_del_suelo_en_la_provincia_de_Salamanca_a_mediados_del_siglo_XVIII",
+      "author": "José Luis de las Heras Santos",
+      "genre": "agrarian history from Catastro and ordinances",
+      "cluster": "Heras-Salamanca-land",
+      "note": "Alternate HTML lines 4–16,20–24,41–53; pp.345–351. 2012, Campo y campesinos en la España Moderna, Culturas políticas en el mundo hispano, vol. II. No original records or page images. Grouped municipal, communal and royal categories not equivalent to legal communal ownership."
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000069",
+      "claim_type": "demographic_observation",
+      "statement": "Study table reports 3,205 vecinos and 12,022 inhabitants; author uses five Cambridge household categories.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "19 settlements, Tierra de Ciudad Rodrigo",
+        "date_range": "1750–1752",
+        "actors": "enumerated residents and fiscal households",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000141",
+          "locator": "p.93, table 1 and methodology; HTML 744–746",
+          "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+          "access_level": "secondary_passage",
+          "genre": "historical demography based on fiscal declarations",
+          "author_or_speaker": "María Pamela Rubio Velasco",
+          "original_language": "Spanish",
+          "independence_cluster": "Rubio-Ciudad-Rodrigo",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Vecinos are a historical enumeration unit, not an independently verified household count; sample not all Salamanca."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000070",
+      "claim_type": "demographic_observation",
+      "statement": "Nuclear households predominate across reported age bands, reaching 91.76% at ages 35–44 and falling to 56.20% above 64.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "Tierra de Ciudad Rodrigo",
+        "date_range": "1750–1752",
+        "actors": "household heads with recorded ages",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000141",
+          "locator": "p.96, table 2; HTML 769–780",
+          "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+          "access_level": "secondary_passage",
+          "genre": "historical demography based on fiscal declarations",
+          "author_or_speaker": "María Pamela Rubio Velasco",
+          "original_language": "Spanish",
+          "independence_cluster": "Rubio-Ciudad-Rodrigo",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Cross-sectional, not longitudinal; unknown age counts concentrated among women; denominators by age not adopted; not comparable directly with unstratified Jalostotitlán shares."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000071",
+      "claim_type": "demographic_observation",
+      "statement": "The author identifies 16 widowers caring for children, including 10 older than 50.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "Fuenteguinaldo",
+        "date_range": "mid-18th century",
+        "actors": "widowed men with children",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D03",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000141",
+          "locator": "p.98; HTML 792–795, n.23",
+          "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+          "access_level": "secondary_passage",
+          "genre": "historical demography based on fiscal declarations",
+          "author_or_speaker": "María Pamela Rubio Velasco",
+          "original_language": "Spanish",
+          "independence_cluster": "Rubio-Ciudad-Rodrigo",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Selected subgroup of widowed fathers, not all men or all widowers. Original fiscal declarations uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000072",
+      "claim_type": "observed_practice",
+      "statement": "Later Catastro verification records a farmer marrying the widow of Francisco Hernández Antón.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "Sobradillo",
+        "date_range": "between 1750–52 and 1761",
+        "actors": "Francisco Manzanas and a widow",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D03",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000141",
+          "locator": "p.98; HTML 794–797, n.24",
+          "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+          "access_level": "secondary_passage",
+          "genre": "historical demography based on fiscal declarations",
+          "author_or_speaker": "María Pamela Rubio Velasco",
+          "original_language": "Spanish",
+          "independence_cluster": "Rubio-Ciudad-Rodrigo",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Individual remarriage; does not establish motives or typicality. AGS DGR 1RE 1607-1 cited but uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000073",
+      "claim_type": "observed_practice",
+      "statement": "A fiscal declaration describes a 20-year-old widow with a minor child.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "Hinojosa de Duero",
+        "date_range": "mid-18th century",
+        "actors": "María Oliva and child",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D01",
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000141",
+          "locator": "p.98–99; HTML 798–801,806; n.28",
+          "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
+          "access_level": "secondary_passage",
+          "genre": "historical demography based on fiscal declarations",
+          "author_or_speaker": "María Pamela Rubio Velasco",
+          "original_language": "Spanish",
+          "independence_cluster": "Rubio-Ciudad-Rodrigo",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Selected case; AHPSA CME lib.325/1246 fols.1534r–1540v cited but uninspected; no inference about interior or economic conditions."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000074",
+      "claim_type": "interpretation",
+      "statement": "The historian describes predominantly cereal and livestock production, with agricultural specialization stronger in La Armuña, Las Villas and Tierra de Peñaranda.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "historic Salamanca province",
+        "date_range": "mid-18th century",
+        "actors": "agricultural and livestock communities",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000145",
+          "locator": "pp.345–346; HTML 9–15",
+          "url": "https://www.academia.edu/81255057/Distribuci%C3%B3n_de_la_propiedad_de_la_tierra_propiedades_comunales_y_usos_del_suelo_en_la_provincia_de_Salamanca_a_mediados_del_siglo_XVIII",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history from Catastro and ordinances",
+          "author_or_speaker": "José Luis de las Heras Santos",
+          "original_language": "Spanish",
+          "independence_cluster": "Heras-Salamanca-land",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Historical provincial boundary differs from today's; author describes variation, not universal ranchero practice."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000075",
+      "claim_type": "demographic_observation",
+      "statement": "The reported grouped land share ranges from zero in La Orbada to 75.76% in Ledesma.",
+      "scope": {
+        "scope_id": "A03-O",
+        "role": "origin",
+        "place": "14 sampled Salamanca settlements",
+        "date_range": "mid-18th century",
+        "actors": "municipal, communal and royal land categories",
+        "comparison_context": "origin-side comparator only"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000145",
+          "locator": "pp.349–351, table 2; HTML 41–53",
+          "url": "https://www.academia.edu/81255057/Distribuci%C3%B3n_de_la_propiedad_de_la_tierra_propiedades_comunales_y_usos_del_suelo_en_la_provincia_de_Salamanca_a_mediados_del_siglo_XVIII",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history from Catastro and ordinances",
+          "author_or_speaker": "José Luis de las Heras Santos",
+          "original_language": "Spanish",
+          "independence_cluster": "Heras-Salamanca-land",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Grouped propios, comunales and baldíos; not strictly one legal ownership class. Sample/aggregation not a complete province inventory."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000076",
+      "claim_type": "demographic_observation",
+      "statement": "The historian reports 588 peninsular residents, or 0.17% of the jurisdiction's population.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Intendencia de Guadalajara",
+        "date_range": "1792",
+        "actors": "enumerated European-born residents",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "p.29, conclusion; HTML 147–148",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Population of peninsular residents, not people of Spanish ancestry; author emphasizes elite influence, not measured causal power."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000077",
+      "claim_type": "demographic_observation",
+      "statement": "The table records 31 from Santander and nine from Burgos among 63 Europeans.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Aguascalientes subdelegation",
+        "date_range": "1792",
+        "actors": "63 Europeans in Calleja's register",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "p.21, table 3; HTML 113–114",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Late-colonial resident cohort, not early settlers; modern geography differs; general census figure is 64, distinct source."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000078",
+      "claim_type": "demographic_observation",
+      "statement": "Table 4 groups 93 people under the two Castillas including Santander, with 36 from Santander.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Guadalajara city",
+        "date_range": "1791",
+        "actors": "European residents in Calleja's register",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "p.22, table 4; HTML 117–120",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Table total 179 differs from prose total 178; no preferred denominator asserted pending page/original check. Historical categories are the author's, not modern regional borders."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000079",
+      "claim_type": "demographic_observation",
+      "statement": "The article records 25 merchants and 13 shop assistants in a 63-person cohort.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Aguascalientes",
+        "date_range": "1792",
+        "actors": "enumerated European residents",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "pp.23–24; HTML 124–128",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Occupation categories reported; not representative of inhabitants or sixteenth-century migrants."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000080",
+      "claim_type": "observed_practice",
+      "statement": "The study describes merchants employing kin and compatriots; four assistants of the Gutiérrez brothers came from Santander.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Aguascalientes",
+        "date_range": "late 18th century",
+        "actors": "Santander-origin merchants and employees",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "p.24; HTML 127–128",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Specific patronage example, not proof of Salamanca migration or ranchero practice. Kinship of each assistant not established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000081",
+      "claim_type": "observed_practice",
+      "statement": "The study identifies residential concentration near the main square and co-residence of some assistants with merchants.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "Villa de Aguascalientes",
+        "date_range": "1792",
+        "actors": "European merchants and assistants",
+        "comparison_context": "late colonial destination-side context; not founding cohort"
+      },
+      "dimension_ids": [
+        "D01",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000041",
+          "locator": "p.28; HTML 142–144",
+          "url": "https://www.academia.edu/89713259/Los_peninsulares_en_la_intendencia_de_Guadalajara_a_fines_del_siglo_XVIII_Origen_provincial_y_composici%C3%B3n_de_una_%C3%A9lite_dirigente",
+          "access_level": "secondary_passage",
+          "genre": "historical demography and elite history",
+          "author_or_speaker": "Jesús Gómez Serrano",
+          "original_language": "Spanish",
+          "independence_cluster": "Gomez-Serrano-peninsulares",
+          "item_rights_id": null,
+          "role": "supports bounded scholarly report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "limitations": [
+        "Urban elite/co-resident workers, not rural household comparison; no exact addresses reproduced."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    }
+  ],
+  "reused_claims": [
+    {
+      "id": "C-000022",
+      "scope_id": "A03-D",
+      "role": "Jalostotitlán comparator",
+      "reason": "Prior R02 simple-household shares; no age matching"
+    },
+    {
+      "id": "C-000024",
+      "scope_id": "A03-D",
+      "role": "Jalostotitlán comparator",
+      "reason": "Prior three-generation co-residence, distinct measure"
+    },
+    {
+      "id": "C-000034",
+      "scope_id": "A03-M",
+      "role": "candidate bridge hypothesis",
+      "reason": "Existing specific Salamanca hypothesis; no duplication"
+    }
+  ],
+  "coverage": [
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000073"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000071",
+        "C-000072"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000069",
+        "C-000070",
+        "C-000071",
+        "C-000072",
+        "C-000073"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000074",
+        "C-000075"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000075"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-O",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000081"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000080"
+      ],
+      "reused_claim_ids": [
+        "C-000022",
+        "C-000024"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000077",
+        "C-000078",
+        "C-000079",
+        "C-000080",
+        "C-000081"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000076"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-D",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "lead_only",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000034"
+      ],
+      "lead_source_ids": [
+        "S-000023",
+        "S-000144"
+      ],
+      "limitations": "Previously recorded comparator or migration lead, not new verification."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "lead_only",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [
+        "S-000143"
+      ],
+      "limitations": "Previously recorded comparator or migration lead, not new verification."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No targeted evidence extracted."
+    },
+    {
+      "scope_id": "A03-M",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "lead_only",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000034"
+      ],
+      "lead_source_ids": [
+        "S-000018",
+        "S-000020",
+        "S-000033",
+        "S-000034",
+        "S-000036",
+        "S-000142",
+        "S-000143",
+        "S-000126"
+      ],
+      "limitations": "Previously recorded comparator or migration lead, not new verification."
+    }
+  ],
+  "numerical_observations": [
+    {
+      "id": "N-A03-01",
+      "claim_id": "C-000070",
+      "value": 91.76,
+      "unit": "percent nuclear households",
+      "scope": "heads aged 35–44",
+      "denominator": null
+    },
+    {
+      "id": "N-A03-02",
+      "claim_id": "C-000070",
+      "value": 56.2,
+      "unit": "percent nuclear households",
+      "scope": "heads older than 64",
+      "denominator": null
+    },
+    {
+      "id": "N-A03-03",
+      "claim_id": "C-000071",
+      "numerator": 10,
+      "denominator": 16,
+      "computed_percent": 62.5,
+      "unit": "widowers with children older than 50"
+    },
+    {
+      "id": "N-A03-04",
+      "claim_id": "C-000077",
+      "numerator": 31,
+      "denominator": 63,
+      "computed_percent": 49.2063492063492,
+      "unit": "Santander origin, Aguascalientes"
+    },
+    {
+      "id": "N-A03-05",
+      "claim_id": "C-000079",
+      "numerator": 38,
+      "denominator": 63,
+      "computed_percent": 60.317460317460316,
+      "unit": "merchants plus assistants, Aguascalientes"
+    },
+    {
+      "id": "N-A03-06",
+      "claim_id": "C-000078",
+      "numerator": 93,
+      "denominator": null,
+      "unit": "author's Castillas grouping, Guadalajara",
+      "note": "Table total 179, prose 178; no computed percentage"
+    }
+  ],
+  "migration_context": {
+    "scope_id": "A03-M",
+    "status": "lead_only_no_bridge",
+    "references": [
+      {
+        "path": "research/foundations/G03/data.json",
+        "source_ids": [
+          "S-000033",
+          "S-000034",
+          "S-000036"
+        ],
+        "note": "Reuse prior migration estimates; distinct arrival cohorts vs birth-decade age-declaration sample. No new external check; no pooling."
+      },
+      {
+        "source_id": "S-000142",
+        "locator": "p.25, prior A03.1 access log",
+        "note": "Reported 31% New Spain destinations in author's corpus, denominator unverified; not newly rechecked, no new claim."
+      },
+      {
+        "source_id": "S-000143",
+        "note": "Catalog lead for intended travel, no underlying record or match."
+      }
+    ],
+    "validated_bridge": false
+  },
+  "source_independence": "Three distinct works; two origin-side studies use overlapping Catastro system, not independent confirmation of same practice. Destination author uses distinct late-colonial registers. No bridge record inspected.",
+  "access": {
+    "newly_inspected": "HTML selected passages only; no PDF or original images newly inspected",
+    "failed": [
+      "S-000041 SciELO direct; alternative HTML readable"
+    ],
+    "not_retested": [
+      "S-000142",
+      "S-000143",
+      "S-000033",
+      "S-000036",
+      "S-000126"
+    ]
+  },
+  "rights": "No third-party expression or files imported; selected factual notes only."
+}

@@ -974,7 +974,7 @@
       "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232020000100003&script=sci_arttext_plus&tlng=es",
       "source_type": "secondary",
       "access_date": "2026-12-12",
-      "access_status": "html_intro_read",
+      "access_status": "html_passages_read",
       "access_basis": "G04 web research; specific limits recorded in notes",
       "campaigns": [
         "G04",
@@ -990,7 +990,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual observations and links; no third-party files or geometry",
       "rights_status": "G04_limited_facts_only",
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1: Jesús Gómez Serrano, abstract and introduction HTML lines 50–101 read; later find calls failed; no new provincial counts extracted.",
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1: Jesús Gómez Serrano, abstract and introduction HTML lines 50–101 read; later find calls failed; no new provincial counts extracted. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -3238,7 +3238,7 @@
       "citation": "María Pamela Rubio Velasco, El ciclo vital de los hogares de la Tierra de Ciudad Rodrigo según el Catastro de Ensenada, in Inflexiones vitales. Trayectorias familiares y cursos de vida en España (siglos XVII-XX), pp.91 ff.",
       "url": "https://www.academia.edu/104733215/Inflexiones_vitales_Trayectorias_familiares_y_cursos_de_vida_en_Espa%C3%B1a_siglos_XVII_XX_",
       "access_status": "html_passages_read",
-      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending.",
+      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending. A03.2: Alternate HTML, pp.93,96,98–99; lines 744–750,769–780,792–807. ISBN 978-84-1170-105-1. Copyright notice; no page images or originals newly inspected.",
       "campaigns": [
         "A03",
         "R02",
@@ -3251,7 +3251,7 @@
       "license": null,
       "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
       "rights_status": "A03_limited_facts_only",
-      "claim_extraction_status": "pending_A03.2"
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000142",
@@ -3317,10 +3317,10 @@
     },
     {
       "id": "S-000145",
-      "citation": "Distribución de la propiedad del suelo en la provincia de Salamanca a mediados del siglo XVIII, bibliographic lead",
+      "citation": "José Luis de las Heras Santos, Distribución de la propiedad de la tierra, propiedades comunales y usos del suelo en la provincia de Salamanca a mediados del siglo XVIII, in Campo y campesinos en la España Moderna (2012), vol. II",
       "url": "https://www.heras-santos.net/Publicaciones/Distribucion%20propiedad%20suelo%20provincia%20salamanca.pdf#page=3",
-      "access_status": "indexed_pdf_lead_only",
-      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead.",
+      "access_status": "html_passages_read",
+      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead. A03.2: Alternate HTML lines 4–16,20–24,41–53; pp.345–351. 2012, Campo y campesinos en la España Moderna, Culturas políticas en el mundo hispano, vol. II. No original records or page images. Grouped municipal, communal and royal categories not equivalent to legal communal ownership.",
       "campaigns": [
         "A03",
         "X03"
@@ -3331,7 +3331,7 @@
       "license": null,
       "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
       "rights_status": "A03_limited_facts_only",
-      "claim_extraction_status": "lead_only"
+      "claim_extraction_status": "selected_observations"
     }
   ]
 }

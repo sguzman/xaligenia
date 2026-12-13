@@ -1177,7 +1177,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "html_intro_read",
+      "access_status": "html_passages_read",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -1194,7 +1194,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1 selected introductory passages; no item clearance."
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1 selected introductory passages; no item clearance. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read."
     },
     {
       "source_id": "S-000042",
@@ -3762,7 +3762,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending."
+      "notes": "Alternate HTML text, lines 738–746, 759–811; pp.91–99, tables 1–2 and notes 21–28. Nineteen settlements selected, Catastro 1750–1752. Nuclear households predominate in age bands; missing ages especially among women. No original records, page images or publisher edition verified. Bibliographic publication year pending. A03.2: Alternate HTML, pp.93,96,98–99; lines 744–750,769–780,792–807. ISBN 978-84-1170-105-1. Copyright notice; no page images or originals newly inspected."
     },
     {
       "source_id": "S-000142",
@@ -3846,7 +3846,7 @@
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "indexed_pdf_lead_only",
+      "access_status": "html_passages_read",
       "license": null,
       "clearance": "none_item_specific",
       "allowed_now": [
@@ -3862,7 +3862,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead."
+      "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead. A03.2: Alternate HTML lines 4–16,20–24,41–53; pp.345–351. 2012, Campo y campesinos en la España Moderna, Culturas políticas en el mundo hispano, vol. II. No original records or page images. Grouped municipal, communal and royal categories not equivalent to legal communal ownership."
     }
   ]
 }
