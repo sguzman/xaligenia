@@ -27,3 +27,7 @@ See [claim ledger](claims.json), [household observations](household-observations
 ## R02.3 — Comparative investigation
 
 See [comparison log](counterevidence.json) and [notes](counterevidence.md). Six added bounded reports, seven checks, no validated Castilian transmission chain. R02.4 next.
+
+## R02.4 — Pilot complete
+
+See [audited dossier](DOSSIER.md) and [audit](audit.json). Bounded process gate passed; formation gate not met; F02 remains candidate. R03 next per [plan](../R03/plan.json). No original manuscripts or item clearance.

@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "campaign": "R02",
+  "substep": "R02.4",
+  "scope": "Audit of persisted R02 records; no new external research or original-source reinspection",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Distinct colonial and modern scopes recorded; no synchronized or region-wide chronology asserted."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Printed page locators and secondary access recorded; primary originals remain uninspected."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level rights review only; no item clearance, reproduction or manuscript release."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Authors, genres and source clusters recorded; original census categories and interview mediation remain limitations."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "All dimensions classified; nine bounded, one lead-only and five unsearched. Coverage is not cultural distinctiveness."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Seven checks, including failed access, contextual differences and explicit cross-regional comparisons."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Six mechanisms evaluated; no causal ranking."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Six work clusters, five authors; two Becerra studies differ in records but share authorship. Multiple observations from one census are not independent corroboration."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Indigenous census omissions, enslaved voices, women and children, reciprocal migrant testimony, and origin/destination records documented as gaps."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "F02 remains candidate, no supported regional formation or graph edges promoted."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Multiple household examples, shared Catholic participation and later cultural borrowing; colonial domestic evidence concentrated in one parish study."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Six work clusters provide complementary evidence, not replicated matched evidence of a distinctive regional practice."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Castilian origin hypothesis lacks matched origin/destination evidence. Modern cross-border borrowing is bounded observation, not proof of multigenerational continuity."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Seven checks and two R01 comparisons; matched parish/household data and independent origin tests missing."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "No single coherent regional formation established; missing Indigenous census sections and diverse household statuses prevent sweeping conclusions."
+    }
+  ],
+  "decision": {
+    "candidate_id": "F02",
+    "status": "candidate",
+    "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 22,
+    "documented_reports": 19,
+    "candidate_claims": 3,
+    "work_clusters": 6,
+    "authors": 5,
+    "numerical_observations": 7,
+    "coverage": {
+      "bounded_observation": 9,
+      "not_searched": 5,
+      "lead_only": 1
+    },
+    "comparison_checks": 7,
+    "primary_manuscripts_inspected": 0
+  },
+  "numerical_internal_check": true,
+  "interpretation_caveats": [
+    {
+      "claims": [
+        "C-000021",
+        "C-000022",
+        "C-000023",
+        "C-000024"
+      ],
+      "note": "The reported shares have different denominators and the census has geographical omissions. No numerator inferred from rounded shares, no comparison of ancestry or full parish estimates."
+    },
+    {
+      "claims": [
+        "C-000028",
+        "C-000031"
+      ],
+      "note": "Recorded calidad differs across documents; no reason, personal identity or ancestry inference."
+    },
+    {
+      "claims": [
+        "C-000034",
+        "C-000035",
+        "C-000036"
+      ],
+      "note": "Author hypotheses retained as candidates, even where the author's recognition of diversity is itself documented; no specific origin claim validated."
+    },
+    {
+      "claims": [
+        "C-000038"
+      ],
+      "note": "Settlement/estate names are not household interior evidence, and toponymic continuity is not population continuity."
+    },
+    {
+      "claims": [
+        "C-000039",
+        "C-000040",
+        "C-000041",
+        "C-000042"
+      ],
+      "note": "Modern ethnographic context only; D10 and D14 bounded coverage is modern, not colonial. D14 contains a local speaker's attributed view of incoming workers, not verified outsider perceptions of alteños, and not a reciprocal group edge."
+    }
+  ],
+  "missing_voices": [
+    "Indigenous corporate communities omitted from 1783 census",
+    "enslaved people speaking in their own words",
+    "ordinary women and children across colonial localities",
+    "migrant workers' own accounts and reciprocal perceptions",
+    "matched Spanish origin households and Mexican destination records"
+  ],
+  "unresolved": [
+    "Original census, sacramental and land-grant records",
+    "Matched rural/urban and parish-level data",
+    "Parish devotion article and full Fábregas monograph unavailable",
+    "Independent specific Castilian origin links",
+    "Childhood, language, food, emotion, death and self-perception evidence gaps"
+  ],
+  "lessons": [
+    "Maintain separate time-specific coverage in future dossiers.",
+    "Treat census omissions, categories and rounding as first-class data.",
+    "Avoid equating economic or legal status with ancestry, and household size with family values.",
+    "Record directed perceptions with speaker/target context, never as group character.",
+    "Compare specific localities rather than aggregating heterogeneous western regions."
+  ]
+}

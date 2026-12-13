@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "campaign": "R03",
+  "candidate": "F03",
+  "scope": {
+    "focus": "Valles, southern Jalisco and coastal west as distinct comparison scopes, not one folkway",
+    "locality_scopes": [
+      {
+        "id": "R03-V",
+        "label": "Valles",
+        "initial_localities": [
+          "Tequila",
+          "Amatitán",
+          "Ameca (discovery lead)"
+        ],
+        "focus": "landholding, agave/agriculture, household work and community organization"
+      },
+      {
+        "id": "R03-S",
+        "label": "Southern Jalisco",
+        "initial_localities": [
+          "Sayula",
+          "Autlán (geographic routing provisional)"
+        ],
+        "focus": "Indigenous corporate property, markets and local religious life"
+      },
+      {
+        "id": "R03-C",
+        "label": "Coastal west",
+        "initial_localities": [
+          "Villa Purificación",
+          "coastal Nayarit (comparative context)"
+        ],
+        "focus": "settlement networks, coastal work, mobility and Indigenous diversity"
+      }
+    ],
+    "periods": "Local dated units; colonial core and selected later land reform, with precolonial context and modern observations distinguished",
+    "note": "Historical jurisdiction and coastal/inland differences must be sourced; Ameca, Autlán and Villa Purificación are search anchors, not already verified folkway units. Do not use current municipal boundaries as historic units."
+  },
+  "steps": [
+    {
+      "id": "R03.1",
+      "task": "Test actual access to independent local studies and edited primary sources across the three scopes; prioritize domestic, community, agricultural and coastal evidence; record exact locators and rights.",
+      "sources": [
+        "S-000077",
+        "S-000089",
+        "S-000090",
+        "S-000072",
+        "S-000024",
+        "S-000059",
+        "S-000053",
+        "S-000054",
+        "S-000069"
+      ],
+      "acceptance": "Access log per scope with at least an explicit search attempt, actual readable sources and failures; no new finding from catalog metadata."
+    },
+    {
+      "id": "R03.2",
+      "task": "Extract bounded practice and demographic observations, separately by locality and time, including Indigenous and other marginalized voices.",
+      "sources": [
+        "S-000077",
+        "S-000074",
+        "S-000089",
+        "S-000071",
+        "S-000076"
+      ],
+      "acceptance": "New claims beginning C-000043, existing R01 Sayula claims referenced rather than duplicated, per-scope coverage matrix and explicit gaps."
+    },
+    {
+      "id": "R03.3",
+      "task": "Compare localities and R01/R02 on shared institutions, different land/production regimes, migration and cultural change; test competing hypotheses.",
+      "sources": [
+        "S-000029",
+        "S-000085",
+        "S-000090",
+        "S-000129"
+      ],
+      "acceptance": "Document evidence dependence, counterexamples and geographic uncertainty. No statewide or coastwide generalizations from single case."
+    },
+    {
+      "id": "R03.4",
+      "task": "Audit the bounded dossier and Jalisco pilot readiness for next roadmap phase; decide whether F03 should remain umbrella or be revised with evidence.",
+      "sources": [],
+      "acceptance": "Separate process and formation gates; document missing comparisons and route to existing A/R/X campaigns, without new campaign IDs or manuscript work."
+    }
+  ],
+  "stop_rule": "If direct access fails, use readable alternatives and document limits. Do not require indefinite retries or unauthorized acquisition. Do not claim exhaustive coverage or promote candidate merely because process passes.",
+  "rights": "G09 applies. No FamilySearch, purchases, outreach, copying or publication without clearance."
+}
