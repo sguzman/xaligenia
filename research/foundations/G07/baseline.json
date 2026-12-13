@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "scope": "Bounded Jalisco-centered transition baseline; national comparative leads only",
+  "transitions": [
+    {
+      "id": "HT01",
+      "period": "1810–1821",
+      "region": "Guadalajara / New Spain",
+      "mechanism": "independence and emancipation",
+      "source_id": "S-000084",
+      "observation": "The 6 Dec 1810 decree did not guarantee actual emancipation throughout New Spain; later decrees were necessary.",
+      "question": "Trace legal status, family formation and manumission across successive regimes.",
+      "campaigns": [
+        "A12",
+        "R01"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT02",
+      "period": "first half of 19th century",
+      "region": "Jalisco Indigenous communities",
+      "mechanism": "communal land privatization",
+      "source_id": "S-000085",
+      "observation": "Historiographic article dates substantial privatization to the first half of century; not uniform across towns.",
+      "question": "Compare deeds, communal claims and actual land control; test timing against 1856 law and local resistance.",
+      "campaigns": [
+        "A08",
+        "R03"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT03",
+      "period": "1823",
+      "region": "Jalisco",
+      "mechanism": "state formation",
+      "source_id": "S-000039",
+      "observation": "State declaration on June 16, previously recorded in G04; not a proxy for local identity.",
+      "question": "Trace municipal government and civic identity using actual local records.",
+      "campaigns": [
+        "R01",
+        "R03"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT04",
+      "period": "from 1888",
+      "region": "Guadalajara region",
+      "mechanism": "railway and commercialization",
+      "source_id": "S-000087",
+      "observation": "Indexed business biography dates rail integration from 1888.",
+      "question": "Test labor mobility, markets and household consumption; no causal estimate.",
+      "campaigns": [
+        "R01",
+        "X03"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT05",
+      "period": "1874–1920",
+      "region": "Jalisco",
+      "mechanism": "religious education and women's work",
+      "source_id": "S-000088",
+      "observation": "Study investigates women who founded and taught in Catholic schools and their everyday work.",
+      "question": "Compare secular and religious teachers, class and gender, church and school archives.",
+      "campaigns": [
+        "R01",
+        "R02",
+        "X09"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT06",
+      "period": "1915–1980",
+      "region": "Tequila",
+      "mechanism": "revolutionary agrarian reform",
+      "source_id": "S-000089",
+      "observation": "Author describes prolonged land allocation conflicts, documentary hurdles and competing local interests.",
+      "question": "Compare legal award dates, effective occupation and household outcomes; contrast nearby Amatitán.",
+      "campaigns": [
+        "R03",
+        "X03"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT07",
+      "period": "Cristero era, late 1920s",
+      "region": "Jalisco",
+      "mechanism": "religious conflict",
+      "source_id": "S-000102",
+      "observation": "Indexed article lead on women in federal criminal cases; no primary case or outcomes read.",
+      "question": "Test impact on schooling, worship, household displacement and gendered public participation; compare conflict and non-conflict communities.",
+      "campaigns": [
+        "R02",
+        "X02",
+        "X05"
+      ],
+      "status": "lead_only",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT08",
+      "period": "1940–1980",
+      "region": "Guadalajara",
+      "mechanism": "urbanization",
+      "source_id": "S-000091",
+      "observation": "Indexed study describes expansion since 1940, alongside rural migration, industry and housing pressures.",
+      "question": "Use census and neighborhood histories; separate natural growth, migration and boundary change.",
+      "campaigns": [
+        "R01",
+        "X01"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT09",
+      "period": "1942–1964",
+      "region": "Mexico–United States",
+      "mechanism": "Bracero program",
+      "source_id": "S-000094",
+      "observation": "Archive portal documents program dates and existence of oral histories and artifacts.",
+      "question": "Find Jalisco-specific interviews, distinguish contracts from unique people, document rights and selection.",
+      "campaigns": [
+        "A14",
+        "R02"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT10",
+      "period": "20th century",
+      "region": "Los Altos",
+      "mechanism": "temporary and circular migration",
+      "source_id": "S-000099",
+      "observation": "Employer study describes changing patterns of labor migration; selected viewpoint.",
+      "question": "Cross-check household histories and worker testimony; avoid universal migration trajectory.",
+      "campaigns": [
+        "R02",
+        "A14"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT11",
+      "period": "1995–2016",
+      "region": "Los Altos",
+      "mechanism": "regional mobility",
+      "source_id": "S-000093",
+      "observation": "Arias reports local and neighboring-state mobility without a corresponding intensification of permanent outmigration in studied context.",
+      "question": "Investigate household residence, remittances and women's work; do not extrapolate after 2016.",
+      "campaigns": [
+        "R02",
+        "A14"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    },
+    {
+      "id": "HT12",
+      "period": "mid-20th century onward",
+      "region": "Guadalajara periphery",
+      "mechanism": "neighborhood formation",
+      "source_id": "S-000100",
+      "observation": "Indexed ethnographic context describes rural immigration and residential segregation.",
+      "question": "Compare settlement origin networks with class, tenure and gender; avoid generalization beyond studied neighborhoods.",
+      "campaigns": [
+        "R01",
+        "X06"
+      ],
+      "status": "provisional_secondary_observation",
+      "causal_effect_established": false
+    }
+  ],
+  "archive_leads": [
+    {
+      "source_id": "S-000089",
+      "custodian": "Archivo de Asuntos Agrarios de Jalisco, Comisión Local Agraria (as cited by author)",
+      "references": [
+        "Expediente 34",
+        "Expediente 937 (primera ampliación, 1937)",
+        "Expediente 4026 (segunda ampliación, 1980)",
+        "Plano heliográfico, Tequila y Amatitán, 1930"
+      ],
+      "access": "bibliography only; current custody and permission unverified"
+    },
+    {
+      "source_id": "S-000088",
+      "custodian": "Archivo Histórico del Arzobispado de Guadalajara",
+      "references": [
+        "Archive named in bibliography; item signatures pending"
+      ],
+      "access": "bibliography only"
+    },
+    {
+      "source_id": "S-000084",
+      "custodian": "Archivo de la Audiencia de Guadalajara; Archivo Histórico de Jalisco; Biblioteca Nacional de México",
+      "references": [
+        "Ramo Civil",
+        "Libros de notarios",
+        "Fondo Lafragua"
+      ],
+      "access": "bibliography only; exact items pending"
+    },
+    {
+      "source_id": "S-000094",
+      "custodian": "Bracero History Archive",
+      "references": [
+        "Oral histories and artifacts, search by locality/origin"
+      ],
+      "access": "portal read; no individual record or reuse terms checked"
+    }
+  ],
+  "comparative_routes": [
+    {
+      "region": "Yucatán",
+      "campaign": "R11",
+      "source_ids": [
+        "S-000096",
+        "S-000103"
+      ],
+      "question": "Compare ejido formation in henequen economy to Tequila; no quantitative comparison yet."
+    },
+    {
+      "region": "Yaqui valley, Sonora",
+      "campaign": "R08",
+      "source_ids": [
+        "S-000103"
+      ],
+      "question": "Compare land redistribution and Indigenous political relations; verify original decisions and local voices."
+    },
+    {
+      "region": "Michoacán",
+      "campaign": "R05",
+      "source_ids": [
+        "S-000103"
+      ],
+      "question": "Compare irrigated agricultural redistribution to western Jalisco; locate local studies."
+    },
+    {
+      "region": "Chiapas to Los Altos",
+      "campaign": "R12",
+      "source_ids": [
+        "S-000098"
+      ],
+      "question": "Internal migration and ethnic identity in receiving communities, not just transnational migration."
+    }
+  ],
+  "unresolved": [
+    "Reform-era legal chronology and implementation after 1856",
+    "Regional impact of independence and revolutionary conflict beyond selected cases",
+    "Primary Cristero household and community evidence",
+    "Census boundary harmonization and urbanization metrics",
+    "Worker and family oral histories, consent and reuse rights",
+    "Non-Jalisco transition sequences and counterexamples"
+  ]
+}

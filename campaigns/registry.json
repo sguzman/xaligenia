@@ -103,10 +103,16 @@
       "group": "Global foundations",
       "title": "Historical transitions",
       "deliverable": "Track independence, reform, revolution, urbanization and transnational migration by region.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G07/README.md",
+        "research/foundations/G07/baseline.json",
+        "research/foundations/G07/transitions.csv"
+      ],
+      "completion_scope": "Bounded Jalisco-centered transition baseline; primary verification, Cristero household evidence and broader national comparisons remain pending."
     },
     {
       "id": "G08",
