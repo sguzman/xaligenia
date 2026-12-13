@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "campaign": "A01",
+  "substep": "A01.3",
+  "as_of": "2026-12-13",
+  "checks": [
+    {
+      "id": "CE-A01-01",
+      "claim_ids": [
+        "C-000124",
+        "C-000125",
+        "C-000126",
+        "C-000127"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000023"
+      ],
+      "source_ids": [
+        "S-000182",
+        "S-000123",
+        "S-000193"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "result": "Reopened S-000182 pp.136–139, annex table 2. Eastern sample 76.4% nuclear; Granada subset 68%; elsewhere the authors cite comparable shares in Extremadura, Castile, England and Poland with different possible causes. Previously extracted Jalostotitlán simple households are 74% of Spanish-classified heads and 72% of mulato-classified heads; prior source not rechecked here. Fiscal versus parish units, age, status, settlement and co-resident definitions not matched. S-000193 includes reverse-direction Cádiz households and excludes domestic workers/enslaved people in extended-family analysis.",
+      "decision": "Similarity is not diagnostic of Andalusian origin; no pooled rate, causal rural/urban estimate or ancestry inference."
+    },
+    {
+      "id": "CE-A01-02",
+      "claim_ids": [
+        "C-000128",
+        "C-000129",
+        "C-000130"
+      ],
+      "prior_claim_ids": [
+        "C-000076",
+        "C-000078"
+      ],
+      "source_ids": [
+        "S-000006",
+        "S-000037",
+        "S-000038",
+        "S-000033",
+        "S-000034",
+        "S-000183",
+        "S-000184",
+        "S-000041"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H05"
+      ],
+      "result": "Existing source access records establish S-000006/037 same work, S-000038 separate paper using shared index; S-000033/034 derivative. García-Abásolo's 2006 chapter and 2019 synthesis overlapping official corpus. Destination records differ from later residence and tax/parish enumeration; no independent denominator for Guadalajara arrivals. No fresh inspection of these older works during this check.",
+      "decision": "Do not sum overlapping cohorts, treat 33 explicitly named Guadalajara destinations as all settlers, or compare founding cohorts with 1791 residents as a continuous series."
+    },
+    {
+      "id": "CE-A01-03",
+      "claim_ids": [
+        "C-000131",
+        "C-000130"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000183",
+        "S-000187",
+        "S-000190",
+        "S-000191"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "PARES search index again identifies Ana de Esquivel's 1602 licence, but direct opening failed; no manuscript or arrival verification. A new published Sanlúcar case gives named marriage, 1724 letter from Guadalajara, reported 1725 family journey. Guadalajara archive catalog record 9 identifies Manuel Villete Rivera in a local estate proceeding 1716–1725. Name, locality and date match candidate; no original folio, no linked arrival of wife/children, no household practice observed both sides.",
+      "decision": "Stronger named-family migration lead, not a verified matched chain of arrivals and practice transmission. No edge promoted; no new claim from catalog."
+    },
+    {
+      "id": "CE-A01-04",
+      "claim_ids": [
+        "C-000132",
+        "C-000133",
+        "C-000134",
+        "C-000135"
+      ],
+      "prior_claim_ids": [
+        "C-000086"
+      ],
+      "source_ids": [
+        "S-000185",
+        "S-000186",
+        "S-000190",
+        "S-000192",
+        "S-000148"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Previously extracted 16th-century letters include reunion requests and an accusation of marital abandonment. Macías p.65 reproduces Villete's invocation of duty and consequences for children. Bravo p.263 interprets a written address form from the same AGI legajo 5475 letter; not a second independent testimony. Marriage dispensation formula evidence from A03 remains prior context. Licensing selection and institutional vocabulary constrain what can be inferred about private motives or region-specific speech.",
+      "decision": "Retain conflict and agency alongside reunion; no uniform family ethic or speech-transmission claim. Date discrepancy for Illescas retained."
+    },
+    {
+      "id": "CE-A01-05",
+      "claim_ids": [
+        "C-000136",
+        "C-000137"
+      ],
+      "prior_claim_ids": [
+        "C-000076",
+        "C-000078",
+        "C-000084",
+        "C-000085"
+      ],
+      "source_ids": [
+        "S-000041",
+        "S-000148",
+        "S-000190",
+        "S-000191"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "result": "Prior 1791 register count and revenue-office association describe a selected European resident cohort; 178/179 discrepancy retained. Villete's 1724 reported municipal role and independent catalog lead differ from later revenue offices. Shared legal/institutional access and patronage are viable explanations; prior La Encarnación marriage evidence not Andalusian-specific. No direct reinspection of Calleja register or dispensation records.",
+      "decision": "No origin-specific occupational disposition or inference from elite marriage practices. Do not pool 1724 and 1791 observations."
+    },
+    {
+      "id": "CE-A01-06",
+      "claim_ids": [
+        "C-000124",
+        "C-000127",
+        "C-000132"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000023"
+      ],
+      "source_ids": [
+        "S-000182",
+        "S-000193",
+        "S-000185",
+        "S-000123"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Zarza reports a Veracruz-born merchant living in Cádiz with his Cádiz-born wife and mother-in-law; other examples include kin spanning both sides of Atlantic. Household structure and networks can be shaped in both directions, by assets, marriage, migration and household life cycle. Different dates and sampling frame, not matched Jalisco comparison. No direct makers' or migrant women's post-arrival household testimony inspected.",
+      "decision": "Reject a one-way uniform cultural inheritance model as unestablished; retain transatlantic reciprocity and local adaptation as alternatives."
+    }
+  ],
+  "access": [
+    {
+      "source_id": "S-000190",
+      "url": "https://www.americanistas.es/wp-content/uploads/2024/06/03-010.pdf",
+      "outcome": "pdf_selected_pages_image_checked",
+      "locator": "PDF indices 0,2, printed pp.63,65; AGI Contratación leg.5475",
+      "note": "Author reports 1697 marriage at Sanlúcar of Manuel Villete y Rivera and Francisca García de la Calzada, his Guadalajara municipal office and March 1724 reunion letter, her 1725 Guadalajara-bound journey with three children and a servant. Edited excerpt invokes religious/marital duty and consequences for children. Original license, marriage and arrival records not inspected; one selected elite family. Publication year not confirmed."
+    },
+    {
+      "source_id": "S-000191",
+      "url": "https://virtual.bpej.udg.mx/coleccion/114?page=173",
+      "outcome": "catalog_record_read",
+      "locator": "HTML 455–502, record 9, fondo 114 caja 225 exp.5, 56 folios, progresivo 2417",
+      "note": "Catalog names Manuel Villete Rivera as alcalde ordinario in Guadalajara. Strong candidate name/time/place corroboration of S-000190; catalog only, no original folio or family household evidence. Different office label may reflect different dates or roles; no assumed identity beyond candidate match."
+    },
+    {
+      "source_id": "S-000192",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/26/50/013bravo.pdf",
+      "outcome": "pdf_selected_page_image_checked",
+      "locator": "PDF index 14, printed p.263 note 24; AGI Contratación 5475",
+      "note": "Analyzes a form of address in Villete's 1724 Guadalajara letter (surname variant Ribera). Same underlying letter as S-000190, not independent correspondence; reported written address does not establish regional dialect transmission."
+    },
+    {
+      "source_id": "S-000193",
+      "url": "https://www.academia.edu/9582345/Familias_americanas_en_C%C3%A1diz_Estructuras_dom%C3%A9sticas_y_redes_sociales_de_reciprocidad_1773_1840_",
+      "outcome": "html_passages_read",
+      "locator": "HTML 59–81, pp.10–12; esp. p.12",
+      "note": "Reports Veracruz merchant Juan José Puche with Cádiz-born wife and mother-in-law in Cádiz; other Mexico-born relatives in extended households, selected examples. Domestic workers and enslaved people excluded from analysis of extended families; no comparable denominator with eastern Andalusia or Jalostotitlán. Reverse-direction transatlantic context, not Jalisco practice transfer."
+    },
+    {
+      "source_id": "S-000182",
+      "url": "https://www.academia.edu/44057037/Bajo_el_mismo_techo_Los_hogares_en_Andaluc%C3%ADa_a_finales_del_Antiguo_R%C3%A9gimen",
+      "outcome": "html_passages_read",
+      "locator": "HTML 42–67,195; pp.136–139,159",
+      "note": "Sample and comparison caveats rechecked; other regions' percentages derivative of cited literature."
+    },
+    {
+      "source_id": "S-000187",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/139374",
+      "outcome": "indexed_direct_failed",
+      "locator": "Indexed description; direct opening failed",
+      "note": "No folio or arrival inspected."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin practice",
+        "status": "partial",
+        "note": "Eastern Andalusian household sample, not matched Sanlúcar household."
+      },
+      {
+        "id": "B2",
+        "label": "Named migration evidence",
+        "status": "partial",
+        "note": "Published Villete family route and Ana declared destination, no original voyage files."
+      },
+      {
+        "id": "B3",
+        "label": "Linked destination residence and intervening records",
+        "status": "partial",
+        "note": "Villete catalog candidate name/date/place match; family arrival not verified."
+      },
+      {
+        "id": "B4",
+        "label": "Same practice observed in linked contexts",
+        "status": "not_met"
+      },
+      {
+        "id": "B5",
+        "label": "Independent comparisons addressing alternatives",
+        "status": "not_met"
+      }
+    ],
+    "edge_promoted": false
+  },
+  "missing_voices": [
+    "Original passenger and arrival records, especially Francisca and children",
+    "Original Sanlúcar household and marriage records and linked Guadalajara household records",
+    "Women's and servants' own accounts of travel and settlement",
+    "Comparable household definitions and matched age/status/place strata"
+  ],
+  "source_dependence": [
+    "Boyd-Bowman shared index and derivative tables",
+    "Garcia-Abasolo overlapping corpus",
+    "Villete letter shared by Macías and Bravo; BPEJ catalog distinct record but metadata only",
+    "Prior Becerra and Calleja observations not freshly rechecked"
+  ],
+  "new_sources": [
+    "S-000190",
+    "S-000191",
+    "S-000192",
+    "S-000193"
+  ],
+  "new_claim_ids": [],
+  "read_counts": {
+    "new_sources": 4,
+    "new_pdf_page_images_checked": 3,
+    "edited_letter_passages_read": 2,
+    "new_original_historical_manuscripts_inspected": 0,
+    "archive_catalog_records_read": 1
+  },
+  "decision": "O01 remains candidate; promising Sanlúcar–Guadalajara family case, no verified linked practice transmission or migration edge. No new claim IDs."
+}

@@ -87,7 +87,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-01; CE-A01-06; see counterevidence.json",
       "limitations": [
         "Secular fiscal registers, disproportionately eastern; missing western records, women’s occupations often omitted. Percent rounded; no raw count inferred. Combined literature corpus of more than 55,000 is not this denominator."
       ],
@@ -134,7 +134,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-01; see counterevidence.json",
       "limitations": [
         "Subset of C-000124, not independent replication. Parish denominators vary; no generalization to whole city or region."
       ],
@@ -181,7 +181,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-01; see counterevidence.json",
       "limitations": [
         "Tiny Cijuela sample; contrast descriptive only; no claim about causal rural/urban effect. Rounded shares."
       ],
@@ -228,7 +228,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-01; CE-A01-06; see counterevidence.json",
       "limitations": [
         "Adds Cazorla (1751) and excludes Lanteira; not same denominator as C-000124. Table lists 83.52% widows among female heads while prose on p.142 says 83.17%; neither widow percentage adopted."
       ],
@@ -275,7 +275,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-02; see counterevidence.json",
       "limitations": [
         "Identified official-record cohort, not all migrants or unique completed journeys; occupations known for under 30%, ages for about 20%; not a Jalisco count. Overlaps S-000183 corpus."
       ],
@@ -322,7 +322,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-02; see counterevidence.json",
       "limitations": [
         "Sex counts specific to Seville and broad destinations; not whole Andalusia or New Spain. Author interpretation of marital and child categories, not a linked household sample."
       ],
@@ -371,7 +371,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-02; CE-A01-03; see counterevidence.json",
       "limitations": [
         "Broad and specific destinations not interchangeable; 33 is not all eventual Guadalajara settlers, not a population share. No original licence checked. Estate records are separate and not linked."
       ],
@@ -418,7 +418,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-03; see counterevidence.json",
       "limitations": [
         "S-000187 indexed archive lead only, not used as claim evidence; actual departure, arrival, residence unverified. Reported journey is author’s wording, not independently confirmed."
       ],
@@ -467,7 +467,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-04; CE-A01-06; see counterevidence.json",
       "limitations": [
         "Edited letter, not original; address shows destination of correspondence, not birthplace. Reported funds not verified transfer; no completed voyage established. Assertions about prosperity are persuasion, not objective conditions."
       ],
@@ -515,7 +515,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-04; see counterevidence.json",
       "limitations": [
         "Reported request, not evidence of granted permission or arrival. Genre shaped by legal obligations; recipient’s address not ancestry."
       ],
@@ -563,7 +563,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-04; see counterevidence.json",
       "limitations": [
         "S-000186 and S-000183 footnote give September 24; S-000183 prose gives December 24. Both use Otte; no independent corroboration or final outcome."
       ],
@@ -612,7 +612,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-04; see counterevidence.json",
       "limitations": [
         "Attributed accusation, not proof of bigamy or actual certificate. Inquisition-selected correspondence differs from Otte licensing archive; neither representative."
       ],
@@ -659,7 +659,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-05; see counterevidence.json",
       "limitations": [
         "Prose total 178 versus table 179; no recalculated share. European residents only; not founding migrants or all people of Andalusian descent. Original register not inspected."
       ],
@@ -707,7 +707,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A01.3",
+      "counterevidence_search": "CE-A01-05; see counterevidence.json",
       "limitations": [
         "Author’s occupational observation; no exact count beyond more than six, office denominators or matched household links; no ethnic occupational generalization."
       ],

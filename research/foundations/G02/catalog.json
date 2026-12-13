@@ -4178,6 +4178,82 @@
       "allowed_uses": "Original limited factual notes and links only",
       "notes": "Granada household structures, inheritance and neighborhood ties; abstract only, no numerical or substantive claim extracted; full PDF lead available.",
       "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000190",
+      "citation": "Isabelo Macías Domínguez, Cartas de emigrantes sanluqueños en Indias (siglo XVIII), pp.63–65 inspected; volume Sanlúcar de Barrameda y el Nuevo Mundo",
+      "url": "https://www.americanistas.es/wp-content/uploads/2024/06/03-010.pdf",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "A01.3 selected direct retrieval",
+      "campaigns": [
+        "A01",
+        "X08"
+      ],
+      "locator": "PDF indices 0,2, printed pp.63,65; AGI Contratación leg.5475",
+      "license": null,
+      "rights_status": "A01_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Author reports 1697 marriage at Sanlúcar of Manuel Villete y Rivera and Francisca García de la Calzada, his Guadalajara municipal office and March 1724 reunion letter, her 1725 Guadalajara-bound journey with three children and a servant. Edited excerpt invokes religious/marital duty and consequences for children. Original license, marriage and arrival records not inspected; one selected elite family. Publication year not confirmed.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000191",
+      "citation": "Biblioteca Pública del Estado de Jalisco, Real Audiencia, Bienes Difuntos, Nicolás Ortiz estate case, 1716–1725",
+      "url": "https://virtual.bpej.udg.mx/coleccion/114?page=173",
+      "source_type": "finding_aid",
+      "access_date": "2026-12-13",
+      "access_status": "catalog_record_read",
+      "access_basis": "A01.3 selected direct retrieval",
+      "campaigns": [
+        "A01",
+        "X08"
+      ],
+      "locator": "HTML 455–502, record 9, fondo 114 caja 225 exp.5, 56 folios, progresivo 2417",
+      "license": null,
+      "rights_status": "A01_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Catalog names Manuel Villete Rivera as alcalde ordinario in Guadalajara. Strong candidate name/time/place corroboration of S-000190; catalog only, no original folio or family household evidence. Different office label may reflect different dates or roles; no assumed identity beyond candidate match.",
+      "claim_extraction_status": "lead_only"
+    },
+    {
+      "id": "S-000192",
+      "citation": "Eva Bravo, Tratamientos y cortesía en la correspondencia familiar indiana del siglo XVIII, Archivo de Filología Aragonesa LIX–LX, p.263 inspected",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/26/50/013bravo.pdf",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_page_image_checked",
+      "access_basis": "A01.3 selected direct retrieval",
+      "campaigns": [
+        "A01",
+        "X08"
+      ],
+      "locator": "PDF index 14, printed p.263 note 24; AGI Contratación 5475",
+      "license": null,
+      "rights_status": "A01_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Analyzes a form of address in Villete's 1724 Guadalajara letter (surname variant Ribera). Same underlying letter as S-000190, not independent correspondence; reported written address does not establish regional dialect transmission.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000193",
+      "citation": "Gloria de los Ángeles Zarza Rondón, Familias americanas en Cádiz: estructuras domésticas y redes sociales de reciprocidad (1773–1840), Naveg@mérica 13 (2014)",
+      "url": "https://www.academia.edu/9582345/Familias_americanas_en_C%C3%A1diz_Estructuras_dom%C3%A9sticas_y_redes_sociales_de_reciprocidad_1773_1840_",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A01.3 selected direct retrieval",
+      "campaigns": [
+        "A01",
+        "X08"
+      ],
+      "locator": "HTML 59–81, pp.10–12; esp. p.12",
+      "license": null,
+      "rights_status": "A01_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Reports Veracruz merchant Juan José Puche with Cádiz-born wife and mother-in-law in Cádiz; other Mexico-born relatives in extended households, selected examples. Domestic workers and enslaved people excluded from analysis of extended families; no comparable denominator with eastern Andalusia or Jalostotitlán. Reverse-direction transatlantic context, not Jalisco practice transfer.",
+      "claim_extraction_status": "comparative_context"
     }
   ]
 }
