@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A08",
+  "substep": "A08.4",
+  "scope": "Internal audit of persisted records; no external sources newly inspected",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "All 13 claims retain period, date, place and actor. Historical and living observations kept separate."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Recorded locators and access failures resolve to catalog IDs. No external source reinspection in A08.4."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "161 source IDs have corresponding source-level rights entries. No item permission or book reproduction clearance."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Distinguishes edited diplomatic letter, mediated colonial labels, modern community statements, advocacy, scholarly interpretation and legal instrument. Map attribution and author identity remain incomplete."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "75 cells, 18 bounded and 57 not searched in extraction. D15 observations are context for change, not demonstrated transmission; D13 attribution does not imply direct unmediated testimony."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Six checks link all 13 claims, five continuity tests unestablished; failed access not evidence of absence."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "H01–H06 retained, including economic, legal, political, archival and local innovation mechanisms."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Eight claim-bearing works in seven clusters. Shared INALI census, derivative Medina/Baus accounts, Bastos overlap and joint consultation provenance limit independence."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Direct historical voices, independently authored Naayeri testimony, household/gender/class variation and intervening records identified as gaps."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "O08 remains candidate, separate community scopes preserved; no edge promoted, no publication approval."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Local territorial and institutional strategies documented, but no common practice attributed to all five communities."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Multiple authors and genres but shared documentary chains and no matched cross-era community series."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "No linked origin, intervening and destination sequence establishes a specific transmission."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Six bounded tests, including contrary label assignments and renewed commemorations; no matched class or household strata."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Date and classification discrepancies, gaps in original documents and continuity remain material."
+    }
+  ],
+  "decision": {
+    "candidate_id": "O08",
+    "status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 13,
+    "claim_bearing_works": 8,
+    "work_clusters": 7,
+    "new_sources": 12,
+    "coverage": {
+      "bounded_observation": 18,
+      "not_searched": 57
+    },
+    "comparison_checks": 6,
+    "continuity_tests": 5,
+    "continuity_established": 0,
+    "original_historical_manuscripts_inspected": 0,
+    "edited_historical_document_passages_inspected": 1,
+    "community_statement_sources": 2,
+    "published_legal_instruments_inspected": 1
+  },
+  "profiles": [
+    {
+      "scope_id": "I01",
+      "label": "Caxcan/Cazcan",
+      "claim_ids": [
+        "C-000087"
+      ],
+      "bounded_dimensions": [
+        "D13",
+        "D15"
+      ],
+      "continuity": "not_established",
+      "historical": "Late-sixteenth-century map narrative as reported by a modern essay. Its authorship and date require verification against the original; caption/prose discrepancy retained.",
+      "living": "No direct living testimony in this dossier; absence of evidence is not a finding of disappearance.",
+      "gaps": [
+        "Original Teocaltiche map and questionnaire",
+        "Independent Caxcan historical evidence",
+        "Baus article"
+      ],
+      "context": [
+        "S-000072",
+        "S-000129"
+      ]
+    },
+    {
+      "scope_id": "I02",
+      "label": "Tecuexe",
+      "claim_ids": [
+        "C-000088",
+        "C-000089"
+      ],
+      "bounded_dimensions": [
+        "D09",
+        "D14"
+      ],
+      "continuity": "not_established",
+      "historical": "Medina records geographic and population labels that do not align neatly, with disputed and mixed town classifications. The 1713 land dispute provides separately situated attributed origin labels, not immutable boundaries.",
+      "living": "No direct contemporary Tecuexe testimony inspected.",
+      "gaps": [
+        "Baus monograph",
+        "Direct historical self-description",
+        "Native-language evidence and matched local records"
+      ],
+      "context": [
+        "S-000072",
+        "S-000129"
+      ]
+    },
+    {
+      "scope_id": "I03",
+      "label": "Coca",
+      "claim_ids": [
+        "C-000090",
+        "C-000091",
+        "C-000092",
+        "C-000093"
+      ],
+      "bounded_dimensions": [
+        "D04",
+        "D07",
+        "D08",
+        "D09",
+        "D13",
+        "D15"
+      ],
+      "continuity": "not_established",
+      "historical": "Poncitlán–Cuitzeo language reports and regional fishing/trade observations are local, dated reports, not exclusive ethnic classifications.",
+      "living": "Mezcala interviews and edited 2007 community statement support living identity and territorial memory; revived commemorations show historical change.",
+      "gaps": [
+        "Original community newspaper and title",
+        "Intervening local records",
+        "Direct access to S-000156/157"
+      ],
+      "context": [
+        "S-000158",
+        "S-000072"
+      ]
+    },
+    {
+      "scope_id": "I05",
+      "label": "Wixárika",
+      "claim_ids": [
+        "C-000094",
+        "C-000095",
+        "C-000096"
+      ],
+      "bounded_dimensions": [
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "continuity": "not_established",
+      "historical": "Nineteenth-century mission rebuilding, interpretation and commerce are documented through scholarship.",
+      "living": "2025 INALI report (2020 census), 2022 assembly, 2026 council declaration and 2023 legal framework distinguish language, political voice and institutional action.",
+      "gaps": [
+        "Colonial source editions and intervening records",
+        "Independent comparison of communities",
+        "No verified implementation or current litigation status"
+      ],
+      "context": [
+        "S-000159",
+        "S-000160"
+      ]
+    },
+    {
+      "scope_id": "I06",
+      "label": "Naayeri",
+      "claim_ids": [
+        "C-000097",
+        "C-000098",
+        "C-000099"
+      ],
+      "bounded_dimensions": [
+        "D06",
+        "D08",
+        "D09",
+        "D13"
+      ],
+      "continuity": "not_established",
+      "historical": "1649 Nayari letter as edited by Medina; diplomatic self-presentation, not proof of royal appointment or total assimilation.",
+      "living": "2025 INALI report (2020 census) and reported 2013–14 regional coalition; joint legal framework and advocacy reports are not independently authored Naayeri testimony.",
+      "gaps": [
+        "Original Nayari manuscript",
+        "Independent contemporary Naayeri-authored account",
+        "Intervening local records",
+        "Conflicting female census subtotal"
+      ],
+      "context": [
+        "S-000160",
+        "S-000161"
+      ]
+    }
+  ],
+  "structural_checks": {
+    "unique_project_claims": true,
+    "source_rights_bijection": true,
+    "claim_schema": true,
+    "community_scopes": true,
+    "coverage_matrix": true,
+    "counterevidence": true,
+    "no_continuity_promotion": true,
+    "access_route_references": true,
+    "prior_substeps": true,
+    "pilot_priority": true
+  },
+  "interpretation_caveats": [
+    "No new claims or source IDs created in audit.",
+    "C-000087 map is mediated retrospective evidence; D15 is contextual only.",
+    "C-000097 original manuscript not inspected; edited diplomatic self-presentation only.",
+    "C-000095 and C-000098 counts are language speakers, not ethnic population estimates. Conflicting Naayeri female subtotal excluded.",
+    "No absence, extinction, archaeology-to-identity or inherited-character inference."
+  ],
+  "missing_voices": [
+    "Direct Tecuexe historical self-description and independently dated Caxcan record",
+    "Original Teocaltiche map, Nayari manuscript and AIPJ land file",
+    "Independent Naayeri-authored text (CEMDA report not direct)",
+    "Matched intervening community-level records; gender, class and household variation"
+  ],
+  "followup_routes": [
+    {
+      "campaign": "X03",
+      "topic": "Local economies and land institutions"
+    },
+    {
+      "campaign": "X04",
+      "topic": "Dated speech and language evidence without identity equivalence"
+    },
+    {
+      "campaign": "X05",
+      "topic": "Corporate authority, conflict, and diplomatic genre"
+    },
+    {
+      "campaign": "X08",
+      "topic": "Only promote dated independently substantiated transmission links"
+    },
+    {
+      "campaign": "X09",
+      "topic": "Missing voices and uneven household/gender/class evidence"
+    }
+  ]
+}

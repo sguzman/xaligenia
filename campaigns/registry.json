@@ -259,7 +259,7 @@
       "group": "Ancestral population dossiers",
       "title": "Western indigenous populations",
       "deliverable": "Identify Caxcan, Tecuexe, Coca, Wixárika and other distinct communities without treating them as interchangeable.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -270,7 +270,8 @@
       "substep_status": {
         "A08.1": "complete_bounded_access_test",
         "A08.2": "complete_bounded_claim_extraction",
-        "A08.3": "complete_bounded_counterevidence"
+        "A08.3": "complete_bounded_counterevidence",
+        "A08.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A08/plan.json",
@@ -279,8 +280,11 @@
         "research/ancestral/A08/coverage.csv",
         "research/ancestral/A08/evidence-notes.md",
         "research/ancestral/A08/counterevidence.json",
-        "research/ancestral/A08/counterevidence.md"
-      ]
+        "research/ancestral/A08/counterevidence.md",
+        "research/ancestral/A08/DOSSIER.md",
+        "research/ancestral/A08/audit.json"
+      ],
+      "completion_scope": "Bounded dossier complete; O08 candidate; five community profiles distinct, continuity not established, no promoted edges."
     },
     {
       "id": "A09",
@@ -328,7 +332,8 @@
         "G01",
         "G02",
         "G09"
-      ]
+      ],
+      "execution_plan": "research/ancestral/A12/plan.json"
     },
     {
       "id": "A13",

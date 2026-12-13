@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "campaign": "A12",
+  "candidate": "O12",
+  "scope": {
+    "focus": "African and Afro-descended populations in colonial New Galicia and Jalisco, with bounded broader context; distinguish forced migration, free/enslaved legal status, origin, household roles, manumission, and descendants; do not equate archival labels with ancestry or identity.",
+    "note": "No extrapolation from voyage counts, owners' records or local case studies to whole populations."
+  },
+  "steps": [
+    {
+      "id": "A12.1",
+      "task": "Bounded source access: Guadalajara notarial scholarship, Becerra ranchera evidence, legal histories, archive finding aids, voyage database documentation and free/enslaved voices. Resolve S-000078 and S-000125 as manifestations of one work, and chronology discrepancy; review dataset terms, no restricted downloads.",
+      "sources": [
+        "S-000015",
+        "S-000027",
+        "S-000069",
+        "S-000078",
+        "S-000081",
+        "S-000084",
+        "S-000101",
+        "S-000125",
+        "S-000127"
+      ],
+      "acceptance": "Log precise routes, access levels, works/manifestations, original-vs-edited status, scope and rights; no claim from metadata."
+    },
+    {
+      "id": "A12.2",
+      "task": "Extract dated local claims on households, occupations, coercion, legal status, freedom, family relations and attributed voices, distinguish individual records from aggregates.",
+      "acceptance": "Stable claims from C-000100, precise locators, explicit denominators and missingness where relevant; avoid race-label or status equivalence; per-scope coverage."
+    },
+    {
+      "id": "A12.3",
+      "task": "Test competing explanations for local practices and status transitions; distinguish legal abolition from implementation, seek independent and first-person evidence, contextualize source survival and regional differences.",
+      "acceptance": "Explicit alternatives, negative findings, source dependence and no unvalidated origin or transmission edge."
+    },
+    {
+      "id": "A12.4",
+      "task": "Audit bounded dossier, candidate status, gaps and routes within existing campaigns.",
+      "acceptance": "Process and formation gates separate; no unsupported ancestry or publication authorization."
+    }
+  ],
+  "stop_rule": "Bounded access attempts; no purchases, outreach, FamilySearch or restricted dataset acquisition absent authorization; record failure instead of indefinite retries.",
+  "rights": "G09 applies; source-level notes and links only unless separately cleared. SlaveVoyages P07 component-specific terms; no reuse of uncleared imputed fields or materials."
+}
