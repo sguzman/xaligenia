@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "scope": "preliminary source-level triage; not item clearance",
   "policies": [
     {
@@ -3967,6 +3967,204 @@
         "relicense_third_party_material"
       ],
       "notes": "Publisher summary lines 65–79, interview video not viewed. Confirms comparative focus on Ávila and Los Altos, not specifically Salamanca; common landscapes as research question. Same collaborators, not independent genealogy."
+    },
+    {
+      "source_id": "S-000150",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Article describes circa 1585 map with Indigenous drawings and Spanish glosses; valuable route to early attributed Indigenous narrative. Map image and underlying questionnaire not independently inspected; dates of narrated earlier events require corroboration."
+    },
+    {
+      "source_id": "S-000151",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Selected historical analysis, including ambiguous Teocaltiche labels and regional commerce; author cites Baus, Tello, Acuña and other sources; not independent of Baus where derivative. Petitions/transcriptions not yet checked individually. University record https://escholarship.org/uc/item/0c8870kw returned minimal page; HTML mirror readable."
+    },
+    {
+      "source_id": "S-000152",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Reports 2012 El Ingobernable community self-identification and territorial defense, and uncertainty around original title. Treat attributed interviews and historical legal recognition as dated reports, not current status. No original newspaper or title inspected."
+    },
+    {
+      "source_id": "S-000153",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Records jointly negotiated priorities and named assemblies; institutional account of participation rather than independent community-authored testimony. Do not use origin traditions as literal chronology or equate the four communities."
+    },
+    {
+      "source_id": "S-000154",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Introduces diverse political strategies of Cora and Huichol communities in nineteenth-century conflicts. SciELO direct failed; mirror introduction read; substantive case passages to be inspected in A08.2."
+    },
+    {
+      "source_id": "S-000155",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Distinguishes historical reconstruction from contemporary fieldwork; 2013 Council and regional alliances are dated reported evidence, not present project status. SciELO direct failed; mirror text read. Omit unnecessary sensitive ritual detail."
+    },
+    {
+      "source_id": "S-000156",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Direct retrieval failed; authors and issue confirmed in index; no claim extraction. Seek alternate publisher copy."
+    },
+    {
+      "source_id": "S-000157",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Verify original item and community permissions before any reproduction; avoid sensitive knowledge.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Direct retrieval failed; useful institutional recognition lead, not verified current legal status. No extraction."
     }
   ]
 }

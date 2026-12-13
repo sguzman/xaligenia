@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A08",
+  "substep": "A08.1",
+  "scope": "Bounded source retrieval, no claim IDs allocated",
+  "routes": [
+    {
+      "source_id": "S-000150",
+      "community": [
+        "I01"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.revistadelauniversidad.mx/articles/cb53f546-12c4-464e-b202-12402c6900ac/pintura-que-hicieron-los-yndios-el-mapa-caxcan-de-teocaltiche-y-la-guerra-del-mixton",
+      "locator": "HTML lines 5–17; notes 1–4",
+      "genre": "Modern interpretive essay on Indigenous-authored colonial map",
+      "note": "Article describes circa 1585 map with Indigenous drawings and Spanish glosses; valuable route to early attributed Indigenous narrative. Map image and underlying questionnaire not independently inspected; dates of narrated earlier events require corroboration."
+    },
+    {
+      "source_id": "S-000151",
+      "community": [
+        "I01",
+        "I02",
+        "I03"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/88746927/Nahuatl_Language_Petitions_from_Northwestern_New_Spain_1580_1694",
+      "locator": "HTML lines 83–87,503–508,524–539; printed pp.99–106; notes 296–323",
+      "genre": "Scholarly dissertation with edited primary-source material",
+      "note": "Selected historical analysis, including ambiguous Teocaltiche labels and regional commerce; author cites Baus, Tello, Acuña and other sources; not independent of Baus where derivative. Petitions/transcriptions not yet checked individually. University record https://escholarship.org/uc/item/0c8870kw returned minimal page; HTML mirror readable."
+    },
+    {
+      "source_id": "S-000152",
+      "community": [
+        "I03"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+      "locator": "HTML lines 30–49,63–64,77–79",
+      "genre": "Journalistic/academic report incorporating interviews and community publication",
+      "note": "Reports 2012 El Ingobernable community self-identification and territorial defense, and uncertainty around original title. Treat attributed interviews and historical legal recognition as dated reports, not current status. No original newspaper or title inspected."
+    },
+    {
+      "source_id": "S-000153",
+      "community": [
+        "I05",
+        "I06"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.wixarika.org/es/plan-de-justicia-de-los-pueblos-wixarika-naayeri-odam-y-meshikan",
+      "locator": "HTML lines 52–69,75–76; 2022 assemblies",
+      "genre": "Institutional plan reporting joint traditional-authority and government consultations",
+      "note": "Records jointly negotiated priorities and named assemblies; institutional account of participation rather than independent community-authored testimony. Do not use origin traditions as literal chronology or equate the four communities."
+    },
+    {
+      "source_id": "S-000154",
+      "community": [
+        "I05",
+        "I06"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/41268410/De_buenos_mexicanos_cristianos_soldados_y_valientes_pueblos_coras_y_huicholes_en_la_configuraci%C3%B3n_de_una_regi%C3%B3n_1840_1880",
+      "locator": "HTML lines 1–4; printed pp.1091–1092; introduction",
+      "genre": "Historical scholarship",
+      "note": "Introduces diverse political strategies of Cora and Huichol communities in nineteenth-century conflicts. SciELO direct failed; mirror introduction read; substantive case passages to be inspected in A08.2."
+    },
+    {
+      "source_id": "S-000155",
+      "community": [
+        "I06",
+        "I05"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/78602753/Costumbre_y_cosmopol%C3%ADtica_n%C3%A1ayeri_El_dilema_del_hermetismo_y_la_lucha_por_el_territorio_en_contra_de_los_megaproyectos",
+      "locator": "HTML lines 186–200,246–264; printed pp.160–162,168–170",
+      "genre": "Ethnohistorical synthesis and ethnography",
+      "note": "Distinguishes historical reconstruction from contemporary fieldwork; 2013 Council and regional alliances are dated reported evidence, not present project status. SciELO direct failed; mirror text read. Omit unnecessary sensitive ritual detail."
+    },
+    {
+      "source_id": "S-000156",
+      "community": [
+        "I03"
+      ],
+      "outcome": "indexed_direct_failed",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S1607-050X2010000300011&script=sci_arttext",
+      "locator": "Search index and issue metadata only",
+      "genre": "Community-perspective article lead",
+      "note": "Direct retrieval failed; authors and issue confirmed in index; no claim extraction. Seek alternate publisher copy."
+    },
+    {
+      "source_id": "S-000157",
+      "community": [
+        "I03"
+      ],
+      "outcome": "indexed_direct_failed",
+      "url": "https://catalogo.inpi.gob.mx/coca/",
+      "locator": "Indexed page only",
+      "genre": "Institutional catalogue lead",
+      "note": "Direct retrieval failed; useful institutional recognition lead, not verified current legal status. No extraction."
+    },
+    {
+      "source_id": "S-000058",
+      "community": [
+        "I01"
+      ],
+      "outcome": "direct_retrieval_failed",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/20534",
+      "locator": "Article landing page and /download/20534/21979 both failed; indexed first-page lead only; no PDF page read.",
+      "genre": "institutional_or_scholarly_reference",
+      "note": "Prior catalogue/rights status preserved; no new extracted claims."
+    },
+    {
+      "source_id": "S-000059",
+      "community": [
+        "I02",
+        "I03"
+      ],
+      "outcome": "catalog_only",
+      "url": "https://collections.si.edu/search/record/siris_sil_568197",
+      "locator": "Smithsonian HTML lines 42–60: 1982, 107 pages; Guanajuato and Google Books listings also located; no monograph full text.",
+      "genre": "secondary_catalog",
+      "note": "Prior catalogue/rights status preserved; no new extracted claims."
+    },
+    {
+      "source_id": "S-000060",
+      "community": [
+        "I05"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.inali.gob.mx/detalle/lengua-wixarika-huichol",
+      "locator": "INALI 3 April 2025, HTML lines 19–48: contemporary variants, geography and census; not colonial evidence.",
+      "genre": "institutional_or_scholarly_reference",
+      "note": "Prior catalogue/rights status preserved; no new extracted claims."
+    },
+    {
+      "source_id": "S-000061",
+      "community": [
+        "I06"
+      ],
+      "outcome": "html_passages_read",
+      "url": "https://www.inali.gob.mx/detalle/lengua-naayeri-cora",
+      "locator": "INALI 30 January 2025, HTML lines 19–45: distinguishes catalogue classification and council-agreed variants; not colonial evidence.",
+      "genre": "institutional_or_scholarly_reference",
+      "note": "Prior catalogue/rights status preserved; no new extracted claims."
+    },
+    {
+      "source_id": "S-000129",
+      "community": [
+        "I01",
+        "I02"
+      ],
+      "outcome": "alternate_direct_failed_prior_read_retained",
+      "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/download/405/383/",
+      "locator": "SciELO alternate failed; prior checked PDF pages 43–44,50 remain valid access record; no new PDF read.",
+      "genre": "secondary_or_finding_aid",
+      "note": "Prior catalogue/rights status preserved; no new extracted claims."
+    }
+  ],
+  "search_log": [
+    {
+      "community": "I01",
+      "queries": [
+        "Baus Czitrom región de los cazcanes siglo XVI texto",
+        "Caxcan Tecuexe historia siglo XVI guerra Mixton estudio etnohistoria"
+      ],
+      "gap": "Baus inaccessible; map study and dissertation readable; original map and questionnaire not inspected."
+    },
+    {
+      "community": "I02",
+      "queries": [
+        "Tecuexes cocas siglo XVI Jalisco pueblos indígenas historia",
+        "Nahuatl language petitions letters northwestern New Spain"
+      ],
+      "gap": "Monograph catalog only; dissertation contains source-label ambiguities. No independent Tecuexe-authored testimony securely identified."
+    },
+    {
+      "community": "I03",
+      "queries": [
+        "Mezcala comunidad coca voz comunera Rocío Moreno historia territorio",
+        "Mezcala la isla indómita Rocío Moreno Desacatos"
+      ],
+      "gap": "Attributed community voice mediated by report; direct article and INPI page failed; no original title or newspaper inspected."
+    },
+    {
+      "community": "I05",
+      "queries": [
+        "Wixárika Naayeri comunidad historia consejo regional wixárika naayeri INALI",
+        "De buenos mexicanos cristianos soldados y valientes pueblos coras huicholes 1840 1880"
+      ],
+      "gap": "Modern INALI and joint plan readable, historical introduction readable; independent community-authored material and primary colonial editions still needed."
+    },
+    {
+      "community": "I06",
+      "queries": [
+        "Naayeri pueblo historia conquista 1722 etnohistoria coras Nayarit",
+        "Costumbre y cosmopolítica Náayeri dilema hermetismo territorio megaproyectos"
+      ],
+      "gap": "Council-mediated INALI, joint plan and selected ethnography accessible; original eighteenth-century records and independent community-authored publications not inspected."
+    }
+  ],
+  "prior_context_not_retested": [
+    "S-000002",
+    "S-000003",
+    "S-000057",
+    "S-000070",
+    "S-000071",
+    "S-000072",
+    "S-000076",
+    "S-000077",
+    "S-000133"
+  ],
+  "read_counts": {
+    "new_sources": 8,
+    "new_selected_html_sources": 6,
+    "new_index_only": 2,
+    "reused_routes": 5,
+    "communities_with_readable_material": 5,
+    "original_historical_items_inspected": 0,
+    "primary_edited_document_passages_checked": 0
+  },
+  "next": "A08.2 extract bounded claims from accessible passages with precise locators; check specific edited petitions and community-authored sources if available; do not infer ancestry, disappearance or ethnicity from archaeology."
+}
