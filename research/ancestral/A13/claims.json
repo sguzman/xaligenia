@@ -1,0 +1,1537 @@
+{
+  "schema_version": 1,
+  "campaign": "A13",
+  "substep": "A13.2",
+  "as_of": "2026-12-13",
+  "scope_definitions": {
+    "A13-M": "Pacific routes and external Colima trade context",
+    "A13-J": "Jalisco local historical evidence and attributed mobility",
+    "A13-T": "Technology and external comparators; no historical transmission assumption",
+    "A13-L": "Later migration and contemporary perspectives"
+  },
+  "sources": {
+    "S-000171": {
+      "url": "https://www.academia.edu/106043676/Microhistoria_global_de_una_escritura_peregrina_el_alfabeto_filipino_baybayin_en_Colima_de_la_Nueva_Espa%C3%B1a_1600_1604_",
+      "author": "Paulina Machuca",
+      "genre": "historical scholarship and interpreted historical signatures",
+      "cluster": "Machuca-Colima"
+    },
+    "S-000170": {
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+      "author": "Claudia Paulina Machuca Chávez",
+      "genre": "historical scholarship from colonial municipal records",
+      "cluster": "Machuca-Colima"
+    },
+    "S-000173": {
+      "url": "https://www.academia.edu/2015205/De_porcelanas_chinas_y_otros_menesteres_Cultura_material_de_origen_asi%C3%A1tico_en_Colima_siglos_XVI_XVII",
+      "author": "Paulina Machuca",
+      "genre": "historical material culture scholarship from inventories",
+      "cluster": "Machuca-Colima"
+    },
+    "S-000172": {
+      "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+      "author": "Melba Falck Reyes and Héctor Palacios",
+      "genre": "historical monograph and edited testament",
+      "cluster": "Falck-Palacios"
+    },
+    "S-000174": {
+      "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+      "author": "El Informador (published interviews)",
+      "genre": "dated newspaper interviews with migrant and community representative",
+      "cluster": "Informador-2011"
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000112",
+      "claim_type": "observed_practice",
+      "statement": "Machuca reports fourteen Filipino coconut-liquor workers in a judicial case, including signatures in Latin and baybayin scripts; Juan de Chávez interpreted and signed for Pedro García.",
+      "scope": {
+        "scope_id": "A13-M",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Colima",
+        "date_range": "14 May 1604",
+        "actors": "Workers and court scribe",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000171",
+          "url": "https://www.academia.edu/106043676/Microhistoria_global_de_una_escritura_peregrina_el_alfabeto_filipino_baybayin_en_Colima_de_la_Nueva_Espa%C3%B1a_1600_1604_",
+          "locator": "pp.109–112, HTML 112–122; AHMC B caja 49 exp.7 pos.8 ff.21–32v",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship and interpreted historical signatures",
+          "author_or_speaker": "Paulina Machuca",
+          "original_language": "Spanish; reported baybayin signatures",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Selected judicial participants, not literacy prevalence; interpreter's signature is not García's own writing. Manuscript and images not inspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000113",
+      "claim_type": "attributed_perception",
+      "statement": "Machuca reports Pedro García's defense that he had been in Guadalajara when a coconut-liquor prohibition was announced in Colima.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Colima and Guadalajara",
+        "date_range": "1604",
+        "actors": "Pedro García, interpreted by Juan de Chávez, as reported",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000171",
+          "url": "https://www.academia.edu/106043676/Microhistoria_global_de_una_escritura_peregrina_el_alfabeto_filipino_baybayin_en_Colima_de_la_Nueva_Espa%C3%B1a_1600_1604_",
+          "locator": "p.112, HTML 122–124; same judicial case",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship and interpreted historical signatures",
+          "author_or_speaker": "Paulina Machuca",
+          "original_language": "Spanish; reported baybayin signatures",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Attributed litigant account, not independent travel verification. Purpose, duration, and any production in Guadalajara unknown."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000114",
+      "claim_type": "observed_practice",
+      "statement": "Machuca describes the election of Gaspar Hernández to an officially ratified office representing people classified as chinos, mulatos and indios laboríos.",
+      "scope": {
+        "scope_id": "A13-M",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Colima",
+        "date_range": "1 January 1642",
+        "actors": "Electors and alcalde mayor",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000170",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+          "locator": "section El alcalde de 1642, HTML 91–99",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship from colonial municipal records",
+          "author_or_speaker": "Claudia Paulina Machuca Chávez",
+          "original_language": "Spanish",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "One documented mixed-representation election; authority boundaries and ancestry of two candidates uncertain. No original election document inspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000115",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Machuca describes Colima residents supplying Manila galleon crews before arrival at Acapulco, including forwarding official correspondence inland.",
+      "scope": {
+        "scope_id": "A13-M",
+        "period_ids": [
+          "T01",
+          "T02"
+        ],
+        "place": "Salagua and Acapulco",
+        "date_range": "from ca.1570, colonial route",
+        "actors": "Colima residents, crews and officials",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000170",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+          "locator": "opening section, HTML 14–18",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship from colonial municipal records",
+          "author_or_speaker": "Claudia Paulina Machuca Chávez",
+          "original_language": "Spanish",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Regional route description, not individual passenger list, migration count or proof of Jalisco settlement."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000116",
+      "claim_type": "observed_practice",
+      "statement": "Machuca reports workers classified as indios naborías engaged in palm-sap collection and coconut liquor production on estates with multiple recorded population categories.",
+      "scope": {
+        "scope_id": "A13-T",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Colima, palm estates",
+        "date_range": "mid-seventeenth century",
+        "actors": "Palm estate workers",
+        "comparison_context": "external technology comparator, no local transfer finding"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000170",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+          "locator": "HTML 98–104, notes 37–41",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship from colonial municipal records",
+          "author_or_speaker": "Claudia Paulina Machuca Chávez",
+          "original_language": "Spanish",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "External Colima context, not evidence of Jalisco still design; shared work may suggest contact but does not identify a specific transfer event."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000117",
+      "claim_type": "observed_practice",
+      "statement": "Machuca reports a merchant arrangement exchanging imported Asian goods in Colima for money and acquiring local products, including coconut liquor, for sale in Mexico City.",
+      "scope": {
+        "scope_id": "A13-M",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Colima–Mexico City",
+        "date_range": "1614",
+        "actors": "Álvaro Martínez de Sande and Martín Arias Tello",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000173",
+          "url": "https://www.academia.edu/2015205/De_porcelanas_chinas_y_otros_menesteres_Cultura_material_de_origen_asi%C3%A1tico_en_Colima_siglos_XVI_XVII",
+          "locator": "pp.101–102, HTML 135–138, note 81",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical material culture scholarship from inventories",
+          "author_or_speaker": "Paulina Machuca",
+          "original_language": "Spanish",
+          "independence_cluster": "Machuca-Colima",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Reported trade transaction, not verified individual sea route or transfer of technology; archive record uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000118",
+      "claim_type": "attributed_perception",
+      "statement": "The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara; Osaka identified as birthplace",
+        "date_range": "1675",
+        "actors": "Juan de Páez (edited testament)",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "annex 5 pp.132–133, HTML 558–560; p.66 HTML 273–274",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Juan de Páez, as edited by Falck and Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Published modernized transcription from a surviving copy; original book missing according to authors. No verified intermediate route or current descendants."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000119",
+      "claim_type": "prescribed_norm",
+      "statement": "The edited will provides for family burial, a 6,000-peso religious endowment and succession of patronage within the family, with male preference; a further 1,000 pesos is designated for altar expenses.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara cathedral",
+        "date_range": "1675",
+        "actors": "Juan de Páez, executors and family",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D06",
+        "D12"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "annex 5 pp.132–133, HTML 558–560",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Juan de Páez, as edited by Falck and Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Testamentary wishes, not proof of implementation; one affluent household. Nominal pesos, no conversion or population inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000120",
+      "claim_type": "observed_practice",
+      "statement": "Falck and Palacios, citing Calvo, report Luis de Encío held a monopoly over sales of coconut and mezcal liquor in 1643.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1643",
+        "actors": "Luis de Encío",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "pp.50–51, HTML 204–206, note 16 (Calvo pp.284–285)",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Melba Falck Reyes and Héctor Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Derivative citation, original concession uninspected. Sale rights do not establish production or equipment adoption."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000121",
+      "claim_type": "observed_practice",
+      "statement": "The authors describe Páez's purchase of enslaved people in 1647 and report enslaved residents in his widow's household in the 1679 parish enumeration.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1647 and 1679",
+        "actors": "Páez-Encío household and enslaved residents",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "pp.82–83, HTML 367–371, notes 51–53",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Melba Falck Reyes and Héctor Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "One wealthy household; underlying notarial records and parish enumeration uninspected. No identity or population estimate based on labels; integration did not eliminate coercion."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000122",
+      "claim_type": "attributed_perception",
+      "statement": "A Chinese-born restaurateur interviewed in 2011 describes moving to Guadalajara through an uncle's restaurant and developing an interest in local banda dancing.",
+      "scope": {
+        "scope_id": "A13-L",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Guadalajara",
+        "date_range": "arrival 1999; interview 2011",
+        "actors": "Jian Chang Zhou (published interview)",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07",
+        "D10",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000174",
+          "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+          "locator": "29 December 2011, HTML 91–95,102",
+          "access_level": "secondary_passage",
+          "document_basis": "interview",
+          "genre": "dated newspaper interviews with migrant and community representative",
+          "author_or_speaker": "El Informador (published interviews)",
+          "original_language": "Spanish",
+          "independence_cluster": "Informador-2011",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "One retrospective interview, not a representative migrant account or current business status; no colonial link."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    },
+    {
+      "id": "C-000123",
+      "claim_type": "attributed_perception",
+      "statement": "A community representative reports cultural courses and Chinese-language classes in Guadalajara and describes differences in language use among age groups.",
+      "scope": {
+        "scope_id": "A13-L",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Guadalajara",
+        "date_range": "2011",
+        "actors": "José Luis Ham (published interview)",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D09",
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000174",
+          "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+          "locator": "HTML 118–125, interview with community representative",
+          "access_level": "secondary_passage",
+          "document_basis": "interview",
+          "genre": "dated newspaper interviews with migrant and community representative",
+          "author_or_speaker": "El Informador (published interviews)",
+          "original_language": "Spanish",
+          "independence_cluster": "Informador-2011",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A13.3",
+      "limitations": [
+        "Attributed dated interview, not a representative survey or confirmation of current activities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+    }
+  ],
+  "reused_claims": [
+    {
+      "id": "C-000063",
+      "scope_id": "A13-T",
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "source_ids": [
+        "S-000136"
+      ],
+      "statement": "The authors compare comparable still designs in El Tuito, Zapotitlán de Vadillo, La Manzanilla de la Paz and southern Japan, using family-production field visits and other sources.",
+      "status": "documented",
+      "coverage_role": "bounded_context",
+      "note": "Prior R03 evidence; no new PDF inspection; distinguish modern comparison, candidate hypothesis, experiment and negative residue result."
+    },
+    {
+      "id": "C-000064",
+      "scope_id": "A13-T",
+      "dimension_ids": [
+        "D15"
+      ],
+      "source_ids": [
+        "S-000136"
+      ],
+      "statement": "The authors propose post-conquest technology transfer via potentially multiple routes and explicitly distinguish technical knowledge from the ancestry of its carriers.",
+      "status": "candidate",
+      "coverage_role": "comparison_only",
+      "note": "Prior R03 evidence; no new PDF inspection; distinguish modern comparison, candidate hypothesis, experiment and negative residue result."
+    },
+    {
+      "id": "C-000065",
+      "scope_id": "A13-T",
+      "dimension_ids": [
+        "D15"
+      ],
+      "source_ids": [
+        "S-000138"
+      ],
+      "statement": "Experiments produced ethanol-containing liquid in replicas of Capacha vessels.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior R03 evidence; no new PDF inspection; distinguish modern comparison, candidate hypothesis, experiment and negative residue result."
+    },
+    {
+      "id": "C-000066",
+      "scope_id": "A13-T",
+      "dimension_ids": [
+        "D15"
+      ],
+      "source_ids": [
+        "S-000139"
+      ],
+      "statement": "Residue study did not detect diagnostic agave compounds in the ancient vessels despite detection in modern replicas.",
+      "status": "documented",
+      "coverage_role": "comparison_only",
+      "note": "Prior R03 evidence; no new PDF inspection; distinguish modern comparison, candidate hypothesis, experiment and negative residue result."
+    },
+    {
+      "id": "C-000103",
+      "scope_id": "A13-J",
+      "dimension_ids": [
+        "D03",
+        "D08",
+        "D13"
+      ],
+      "source_ids": [
+        "S-000165"
+      ],
+      "statement": "In the reproduced case extract Isabel de los Ángeles alleged that Francisco Martín had promised marriage and payment of 250 pesos for her freedom; she later withdrew her marriage claim subject to litigation costs, and his impediment was lifted.",
+      "status": "documented",
+      "coverage_role": "bounded_context",
+      "note": "Reopened edited extract HTML 74–78. Reported parental label is not birthplace. Original file not inspected."
+    }
+  ],
+  "coverage": [
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000112",
+        "C-000115",
+        "C-000117"
+      ],
+      "core_claim_ids": [
+        "C-000112",
+        "C-000115",
+        "C-000117"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000114"
+      ],
+      "core_claim_ids": [
+        "C-000114"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000112"
+      ],
+      "core_claim_ids": [
+        "C-000112"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-M",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000121"
+      ],
+      "core_claim_ids": [
+        "C-000121"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000103"
+      ],
+      "core_claim_ids": [],
+      "reused_claim_ids": [
+        "C-000103"
+      ],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000119"
+      ],
+      "core_claim_ids": [
+        "C-000119"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000119"
+      ],
+      "core_claim_ids": [
+        "C-000119"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000113",
+        "C-000120",
+        "C-000121"
+      ],
+      "core_claim_ids": [
+        "C-000113",
+        "C-000120",
+        "C-000121"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000103"
+      ],
+      "core_claim_ids": [],
+      "reused_claim_ids": [
+        "C-000103"
+      ],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000119"
+      ],
+      "core_claim_ids": [
+        "C-000119"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000113",
+        "C-000118",
+        "C-000103"
+      ],
+      "core_claim_ids": [
+        "C-000113",
+        "C-000118"
+      ],
+      "reused_claim_ids": [
+        "C-000103"
+      ],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-J",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000116",
+        "C-000063"
+      ],
+      "core_claim_ids": [
+        "C-000116"
+      ],
+      "reused_claim_ids": [
+        "C-000063"
+      ],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-T",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000063"
+      ],
+      "core_claim_ids": [],
+      "reused_claim_ids": [
+        "C-000063"
+      ],
+      "comparison_only_claim_ids": [
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000122"
+      ],
+      "core_claim_ids": [
+        "C-000122"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000122"
+      ],
+      "core_claim_ids": [
+        "C-000122"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000123"
+      ],
+      "core_claim_ids": [
+        "C-000123"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000122",
+        "C-000123"
+      ],
+      "core_claim_ids": [
+        "C-000122",
+        "C-000123"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000122"
+      ],
+      "core_claim_ids": [
+        "C-000122"
+      ],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Dated bounded observations; external technology comparators not evidence of local historical transmission."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    },
+    {
+      "scope_id": "A13-L",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "comparison_only_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this cell; not evidence of absence."
+    }
+  ],
+  "numerical_observations": [
+    {
+      "claim_id": "C-000112",
+      "unit": "participants in selected 1604 judicial case",
+      "count": 14,
+      "limitation": "Not population or literacy rate; some signatures by interpreter."
+    },
+    {
+      "claim_id": "C-000119",
+      "unit": "nominal testamentary pesos",
+      "religious_endowment": 6000,
+      "altar_expenses": 1000,
+      "limitation": "Wishes not verified execution or purchasing power."
+    }
+  ],
+  "source_independence_note": "Five claim-bearing works in three work clusters; Machuca shares Colima archives and researcher across three works; Falck-Palacios monopoly report derivative of Calvo; two modern observations same newspaper article. Prior experiments and residue studies remain comparative context only.",
+  "original_historical_manuscripts_inspected": 0,
+  "edited_historical_document_passages_reopened": 2,
+  "new_pdf_page_images_checked": 0,
+  "rights": "Original factual notes and links only, no copied text, images or third-party material; no item clearance.",
+  "access_limits": [
+    "S-000175–177 and S-000137/140 remain abstract/index-level; no new claims from metadata.",
+    "No original testament, signature images, judicial file, galleon passenger manifest or 1643 monopoly instrument inspected.",
+    "No earliest Jalisco still-use date or documented Filipino-to-Jalisco technique transmission; C-000064 stays candidate.",
+    "McGovern discussion reopened HTML 91–102: ambiguous Oviedo 1535 and Arregui terminology, no original chronicler edition inspected. Reserve tests for A13.3."
+  ]
+}

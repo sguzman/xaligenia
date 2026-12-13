@@ -1,0 +1,3 @@
+# A13.2 — Bounded evidence extraction
+
+12 new claims and five reused references; three reused records comparison-only. 18/60 bounded cells. Colima workplace contact and reported Pedro García travel do not demonstrate operation of a still in Guadalajara. Luis de Encío's reported 1643 sales monopoly is derivative of Calvo, not a production record. Páez's 1675 testament is modernized transcription from a surviving copy, original missing; religious provisions not verified execution. One affluent household participated in slavery. Modern interviews separate from colonial observations. No new PDF analysis, original manuscript, or rights clearance. A13.3 test migration and technique bridges separately.

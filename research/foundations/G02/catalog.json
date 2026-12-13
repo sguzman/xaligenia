@@ -3813,8 +3813,8 @@
       "license": "CC BY-NC 4.0 (journal policy, no commercial clearance)",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "Colima provisioning route, 1636 Bartolomé Vázquez judicial episode and 1642 mixed-population office election; no original files inspected, authority scope uncertain. Colima is external comparator, not Jalisco settlement.",
-      "claim_extraction_status": "not_started"
+      "notes": "Colima provisioning route, 1636 Bartolomé Vázquez judicial episode and 1642 mixed-population office election; no original files inspected, authority scope uncertain. Colima is external comparator, not Jalisco settlement. A13.2: selected exact HTML passages reopened; see claims.json for locators. No original historical item inspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000171",
@@ -3832,8 +3832,8 @@
       "license": "Item rights unverified",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "Three signatories studied; selected text describes named workers, signatures, court records and source-side Chirino quotation. No signature image or original manuscript inspected; source-side quotation not independently verified; same researcher as S-000170/173.",
-      "claim_extraction_status": "not_started"
+      "notes": "Three signatories studied; selected text describes named workers, signatures, court records and source-side Chirino quotation. No signature image or original manuscript inspected; source-side quotation not independently verified; same researcher as S-000170/173. A13.2: selected exact HTML passages reopened; see claims.json for locators. No original historical item inspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000172",
@@ -3851,8 +3851,8 @@
       "license": "Edition-specific permissions for images stated; no reuse clearance",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "1675 edited will identifies Osaka origin and Guadalajara residence/occupation; includes spouse and burial/endowment provisions. Authors explicitly report original testament not found. Orthography modernized. Route and tutor speculative, not verified. Elite household also participated in slavery; do not generalize one person or infer present ancestry. No underlying archival record or figure inspected.",
-      "claim_extraction_status": "not_started"
+      "notes": "1675 edited will identifies Osaka origin and Guadalajara residence/occupation; includes spouse and burial/endowment provisions. Authors explicitly report original testament not found. Orthography modernized. Route and tutor speculative, not verified. Elite household also participated in slavery; do not generalize one person or infer present ancestry. No underlying archival record or figure inspected. A13.2: selected exact HTML passages reopened; see claims.json for locators. No original historical item inspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000173",
@@ -3870,8 +3870,8 @@
       "license": "Item rights unverified",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "Selected 1616 inventory and 1624 shipping example; author notes limits in reconstructing owners and object routes. SciELO direct failed. Objects do not establish migrant identity; Machuca research cluster shared.",
-      "claim_extraction_status": "not_started"
+      "notes": "Selected 1616 inventory and 1624 shipping example; author notes limits in reconstructing owners and object routes. SciELO direct failed. Objects do not establish migrant identity; Machuca research cluster shared. A13.2: selected exact HTML passages reopened; see claims.json for locators. No original historical item inspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000174",
@@ -3889,8 +3889,8 @@
       "license": "Copyright newspaper; limited factual notes only",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "Interview describes arrival via family restaurant network in 1999, dancing to local music; community representative reports language and cultural activities. Individual and dated account, not population estimate, current status or colonial continuity. No address, personal contact or speculative claims about immigration status adopted.",
-      "claim_extraction_status": "not_started"
+      "notes": "Interview describes arrival via family restaurant network in 1999, dancing to local music; community representative reports language and cultural activities. Individual and dated account, not population estimate, current status or colonial continuity. No address, personal contact or speculative claims about immigration status adopted. A13.2: selected exact HTML passages reopened; see claims.json for locators. No original historical item inspected.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000175",
