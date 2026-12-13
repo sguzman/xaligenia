@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "campaign": "R02",
+  "candidate": "F02",
+  "scope": {
+    "focus": "Los Altos: locally bounded ranchero settlements, Indigenous communities, parish and family institutions",
+    "core_localities": [
+      "Lagos de Moreno (historical Lagos)",
+      "Jalostotitlán",
+      "Teocaltiche"
+    ],
+    "periods": [
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07"
+    ],
+    "note": "Use narrower dated scopes per claim; colonial devotional comparisons first, later ranchero and migration changes separately. Modern planning areas not historic boundaries."
+  },
+  "steps": [
+    {
+      "id": "R02.1",
+      "task": "Retrieve readable original studies and editions for ranchero settlement and family demography; test access to parish comparison study, Fábregas and Becerra; identify actual locators and limits.",
+      "sources": [
+        "S-000028",
+        "S-000075",
+        "S-000121",
+        "S-000123",
+        "S-000083",
+        "S-000069"
+      ],
+      "acceptance": "Access log with exact locators and rights; no counts from unread sources. Prioritize domestic records over new lead counts."
+    },
+    {
+      "id": "R02.2",
+      "task": "Extract dated observations on households, landholding, religious variation, work and community relations; compare equivalent settings and include non-ranchero voices.",
+      "sources": [
+        "S-000075",
+        "S-000123",
+        "S-000088",
+        "S-000097"
+      ],
+      "acceptance": "Stable claims beginning C-000021, evidence contexts, coverage matrix; classify norms, reports and attributed testimony separately."
+    },
+    {
+      "id": "R02.3",
+      "task": "Test regional distinctiveness and continuity, including migration and internal social variation.",
+      "sources": [
+        "S-000093",
+        "S-000098",
+        "S-000099",
+        "S-000094"
+      ],
+      "acceptance": "Explicit comparison with R01, alternative explanations, independent chains, counterevidence and gaps; no backward projection of modern ethnography."
+    },
+    {
+      "id": "R02.4",
+      "task": "Audit bounded dossier and decide candidate status.",
+      "sources": [],
+      "acceptance": "Process and formation gates separately evaluated; retain unsupported claims as candidate or contested; route gaps to existing campaigns."
+    }
+  ],
+  "stop_rule": "If sources fail access or rights, record actual attempts and use accessible alternatives without repeated retries, purchase or outreach. Do not mark substantive formation established merely because dossier complete.",
+  "rights": "G09 applies; no FamilySearch use absent clearance."
+}

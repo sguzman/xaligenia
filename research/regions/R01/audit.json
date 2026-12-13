@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "campaign": "R01",
+  "substep": "R01.4",
+  "scope": "Audit of persisted pilot records only, no new external source reading",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Scope declared, heterogeneous dates and contextual Sayula separated; seventeenth-century emphasis."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Edition/section locators present, originals not independently checked."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level ledger present; no item clearance; original limited factual notes only. Not a publication gate."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Genre and source chain recorded; audience, scribal authorship and translation details incomplete. Explicit limitations preserved."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "All 15 dimensions classified, not all investigated or supported."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Seven bounded checks, including failed access and non-comparable cases; not exhaustive disconfirmation."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Six rival explanations assessed without causal ranking."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Five consulted work clusters; repeated claims within a source not independent."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Missing voices explicit; substantial household, child and African-descended evidence still absent."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "F01 remains candidate; no validated folkway, no transmission or perception graph edge promoted."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Institutional devotional and administrative practices in several contexts; no matched household series."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Multiple work clusters address different questions; no sufficient independent attestation of a distinctive shared practice."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Lexical contact and institutional participation do not establish intergenerational or ancestral transmission."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Comparative checks completed at pilot scale; Los Altos and household comparisons remain limited or inaccessible."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Wheat labor historiography remains unresolved; regional uniformity unsupported."
+    }
+  ],
+  "decision": {
+    "candidate_id": "F01",
+    "status": "candidate",
+    "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 20,
+    "documented_reports": 19,
+    "candidate_claims": 1,
+    "work_clusters": 5,
+    "coverage": {
+      "lead_only": 5,
+      "bounded_observation": 9,
+      "not_searched": 1
+    },
+    "archive_record_leads": 11,
+    "primary_scans_inspected": 0,
+    "edited_primary_texts_inspected": 1,
+    "comparison_checks": 7
+  },
+  "interpretation_adjustments": [
+    {
+      "claims": [
+        "C-000002",
+        "C-000003",
+        "C-000019"
+      ],
+      "note": "Existing attributed_perception type covers allegations, rhetorical positioning and reported request here; none qualifies as an intergroup perception edge. Preserve original IDs and distinguish subtypes in future ledgers."
+    },
+    {
+      "claims": [
+        "C-000004",
+        "C-000015"
+      ],
+      "note": "D12 coverage is narrow: institutional support and a study's negative mortality finding, not evidence of funeral customs."
+    },
+    {
+      "claims": [
+        "C-000010",
+        "C-000012"
+      ],
+      "note": "D15 records contact and reported persistence of labor institutions, not a demonstrated cultural transmission chain."
+    },
+    {
+      "claims": [
+        "C-000016",
+        "C-000017"
+      ],
+      "note": "Normative prescriptions are not observed compliance."
+    },
+    {
+      "claims": [
+        "C-000014"
+      ],
+      "note": "Abstract-only candidate; not counted as core observed practice."
+    }
+  ],
+  "missing_voices": [
+    "ordinary household members and children",
+    "enslaved and free African-descended people",
+    "women's own testimony rather than institutional descriptions",
+    "independent Indigenous records and rural household comparison"
+  ],
+  "unresolved": [
+    "Original scans and item rights",
+    "Matched rural/urban household series and late colonial coverage",
+    "Independent confirmation of economic interpretations",
+    "Documented transmission mechanisms and intergroup perceptions",
+    "Childhood and education: unsearched in pilot"
+  ],
+  "lessons": [
+    "Separate actor allegation, rhetorical self-positioning, request and group perception in future claim schema.",
+    "Use a narrow locality-time matrix before broad thematic coverage.",
+    "Do not count one article's multiple claims as independent corroboration.",
+    "Start R02 with actual family/ranchero sources and parish contrasts, not catalog accumulation.",
+    "Keep comparison leads and inaccessible originals outside claim counts."
+  ]
+}

@@ -21,3 +21,7 @@ See [evidence notes](evidence-notes.md), [claims](claims.json) and [coverage mat
 ## R01.3 — Comparative checks
 
 See [counterevidence notes](counterevidence.md) and [structured log](counterevidence.json). Seven checks, six rival hypotheses, five additional urban institutional claims. Candidate F01 remains unvalidated. R01.4 audit next.
+
+## R01.4 — Pilot complete
+
+See [audited dossier](DOSSIER.md) and [audit](audit.json). Process gate passed within bounded scope; formation gate not met; F01 remains candidate. R02 next, per [plan](../R02/plan.json). No primary scans or publication clearance.

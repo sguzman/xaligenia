@@ -322,7 +322,7 @@
       "group": "Emergent regional folkways",
       "title": "Nueva Galicia and Guadalajara/Atemajac",
       "deliverable": "Pilot dossier: urban and rural contrast, parishes, household sources and municipal networks.",
-      "status": "in_progress",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -339,7 +339,7 @@
         "R01.1": "complete_bounded_access_test",
         "R01.2": "complete_bounded_claim_extraction",
         "R01.3": "complete_bounded_counterevidence",
-        "R01.4": "next"
+        "R01.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/regions/R01/README.md",
@@ -349,8 +349,11 @@
         "research/regions/R01/coverage.csv",
         "research/regions/R01/evidence-notes.md",
         "research/regions/R01/counterevidence.json",
-        "research/regions/R01/counterevidence.md"
-      ]
+        "research/regions/R01/counterevidence.md",
+        "research/regions/R01/DOSSIER.md",
+        "research/regions/R01/audit.json"
+      ],
+      "completion_scope": "Bounded pilot process complete; F01 formation gate not met; no validated folkway or publication clearance."
     },
     {
       "id": "R02",
@@ -361,8 +364,10 @@
       "depends_on": [
         "G01",
         "G02",
-        "G09"
-      ]
+        "G09",
+        "R01"
+      ],
+      "execution_plan": "research/regions/R02/plan.json"
     },
     {
       "id": "R03",
