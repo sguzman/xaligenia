@@ -3642,7 +3642,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected. A13.1: abstract_rechecked_prior_pdf_retained; no new reproduction clearance."
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected. A13.1: abstract_rechecked_prior_pdf_retained; no new reproduction clearance. A13.3 html_passages_read; no reproduction clearance."
     },
     {
       "source_id": "S-000137",
@@ -3650,7 +3650,7 @@
       "reviewed_on": "2026-12-13",
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
-      "access_status": "indexed_abstract_only",
+      "access_status": "html_passages_read",
       "license": null,
       "clearance": "none_item_specific",
       "allowed_now": [
@@ -3666,7 +3666,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138. A13.1: abstract_read; no new reproduction clearance."
+      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138. A13.1: abstract_read; no new reproduction clearance. A13.3 html_passages_read; no reproduction clearance."
     },
     {
       "source_id": "S-000138",
@@ -4666,7 +4666,107 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending."
+      "notes": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending. A13.3 indexed_direct_failed; no reproduction clearance."
+    },
+    {
+      "source_id": "S-000178",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition-specific rights and historical original before reproduction; no source expression copied.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "2013 article independently reconstructs Guadalajara estanco chronology from council acts, also cites Calvo and Falck. Encío's 1643 award, 1500 pesos allocated to royal buildings, total auction cost unknown. 1650 Colima order and dispute show regional commercial links, no apparatus transfer. Tello 1653 and AGI México 2324 N.6 (1769) passages reproduced; original documents and table images uninspected. One author shares Machuca research cluster."
+    },
+    {
+      "source_id": "S-000179",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition-specific rights and historical original before reproduction; no source expression copied.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Pineda describes Filipino seamen settling in New Spain, recruitment at Acapulco and palm liquor using Philippine-type stills; names coast of Navidad, Apusabalcos and Colima in trade. Specific production location within Navidad not given; contemporary petition advocating restrictive action to protect Crown revenues and Spanish wine trade; allegations and crew counts not independently verified. Edited English excerpt, no Spanish original or full report inspected."
+    },
+    {
+      "source_id": "S-000180",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition-specific rights and historical original before reproduction; no source expression copied.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Morga describes distillation of palm sap including tuba and use in social occasions. Source-side practice attested in a published early colonial account, not proof of pre-Spanish chronology or precise still geometry, no named migrant connection; English translation read, Spanish original uninspected."
+    },
+    {
+      "source_id": "S-000181",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify edition-specific rights and historical original before reproduction; no source expression copied.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Author attributes introduction of stills to Spaniards and quotes Arregui ca.1621; distinguishes fermentation and distillation and describes licensing. Excerpt of 1995 work, assertion not proof of exclusive European introduction, shares Arregui source chain. No original document inspected."
     }
   ]
 }

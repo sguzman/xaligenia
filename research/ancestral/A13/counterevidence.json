@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "substep": "A13.3",
+  "checks": [
+    {
+      "id": "CE-A13-01",
+      "claim_ids": [
+        "C-000112",
+        "C-000113",
+        "C-000115"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000170",
+        "S-000171",
+        "S-000179",
+        "S-000180",
+        "S-000177"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05"
+      ],
+      "result": "Morga's 1609 translated chapter attests palm-sap distillation in the Philippines. Pineda's 1619 translated report excerpt explicitly describes migrant Filipino seamen engaged in coastal New Spain palm-liquor production with stills like those in the Philippines; trade includes coast of Navidad, Apusabalcos and Colima. Report also alleges recruitment at Acapulco and requests restrictions, creating an interested rhetorical context. Machuca's previously read 1604 case reports Colima workers and García's Guadalajara presence; no linked crew list or named original-to-destination pair. Oropeza direct access still failed.",
+      "decision": "Stronger dated documentary support for broad Pacific transfer of palm distillation and regional migration, not a demonstrated individual route or specific Jalisco agave technology chain. Do not extrapolate crew count or claim exact Navidad production site."
+    },
+    {
+      "id": "CE-A13-02",
+      "claim_ids": [
+        "C-000117",
+        "C-000120"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000172",
+        "S-000173",
+        "S-000178"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H05"
+      ],
+      "result": "2013 estanco study drawing on published cabildo acts separately corroborates the 1643 Encío award, reporting funds allocated to royal buildings but unknown auction price. Its 1650 Colima dispute describes opposition to Guadalajara monopoly and interregional supply. Shares Machuca and some Calvo/Falck historiography but council-act basis adds a distinct record genre; original acts not inspected.",
+      "decision": "Strengthen bounded commercial observation, not apparatus use, ownership of distillery or ethnic source attribution. Keep original concession and transaction verification outstanding."
+    },
+    {
+      "id": "CE-A13-03",
+      "claim_ids": [
+        "C-000116",
+        "C-000112"
+      ],
+      "prior_claim_ids": [
+        "C-000063",
+        "C-000064"
+      ],
+      "source_ids": [
+        "S-000137",
+        "S-000136",
+        "S-000178",
+        "S-000179",
+        "S-000180"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "result": "2008 coconut study selected full-text passages now accessible: it proposes adaptation of Philippine palm technology to agave, local Indigenous practices and diffusion via trade corridors (including proposed Colima–Autlán–Ameca route). Authors visited 24 of 54 listed 1631 coconut estates but found no surviving distillation remains; later 38 agave sites (18 active, 20 abandoned) not an early colonial sequence. Pineda provides palm production testimony; Tello 1653 and 1769 mezcal description reproduced in estanco study, but no named handover of technique. Modern hybrid stills reported at San Sebastián del Oeste.",
+      "decision": "Pacific-to-palm transfer supported as historical report; specific palm-to-agave and earliest Jalisco adoption remain hypotheses. Modern fieldwork and missing equipment cannot date first adoption."
+    },
+    {
+      "id": "CE-A13-04",
+      "claim_ids": [
+        "C-000120",
+        "C-000116"
+      ],
+      "prior_claim_ids": [
+        "C-000063",
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "source_ids": [
+        "S-000136",
+        "S-000137",
+        "S-000138",
+        "S-000139",
+        "S-000140",
+        "S-000181",
+        "S-000178"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "result": "Lozano argues Spanish introduction of stills; Valenzuela et al interpret Arregui's alquitara as European apparatus, while Zizumbo/Colunga translate the passage generically as distillation and cite 1619 versus 1621 composition in other works. All depend on Arregui, whose original edition not retrieved. Earlier Capacha experiment establishes feasibility, not historical operation; negative agave residues limited by preservation/sample. Tlaxcala archaeomagnetic abstract remains a lead, heating date not distillation. S-000138/139/140 prior evidence not freshly inspected.",
+      "decision": "European, local hybridization and precontact alternatives not excluded; no exclusive first-invention claim. No source-independent replication from repeated Arregui quotations."
+    },
+    {
+      "id": "CE-A13-05",
+      "claim_ids": [
+        "C-000114",
+        "C-000118",
+        "C-000119",
+        "C-000121"
+      ],
+      "prior_claim_ids": [
+        "C-000103"
+      ],
+      "source_ids": [
+        "S-000170",
+        "S-000172",
+        "S-000165",
+        "S-000178"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Prior edited testament supports stated Osaka origin and local residence but not intermediate route. Mixed office representation, religious patronage and enslavement in one elite household, and Isabel's reported parental label reflect different legal and social contexts. New estanco corroboration concerns commercial award, not family origin. No matched birth/travel/arrival series or original wills newly inspected.",
+      "decision": "Individual agency and heterogeneous integration; no general Asian ethnic profile, ancestral identity assignment from labels, or continuous lineage."
+    },
+    {
+      "id": "CE-A13-06",
+      "claim_ids": [
+        "C-000122",
+        "C-000123"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000174",
+        "S-000175",
+        "S-000172"
+      ],
+      "hypotheses": [
+        "H01",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "2011 interview about later family migration and language courses is distinct from seventeenth-century merchant household evidence. Japanese community collection remains abstract-level; no new interview or later migration record inspected. Contemporary adaptations can arise through local networks independently of galleon-era settlement.",
+      "decision": "Preserve contemporary voices as dated accounts; no continuous colonial-to-modern lineage, demographic generalization or assumed common origin."
+    }
+  ],
+  "access": [
+    {
+      "source_id": "S-000178",
+      "url": "https://www.academia.edu/125673910/El_Estanco_Del_Vino_De_Cocos_y_Mezcal_en_La_Nueva_Galicia_Siglos_XVII_XVIII",
+      "outcome": "html_passages_read",
+      "locator": "pp.71–78,80; HTML 9–17,35–60,64–67; cuadro 1 and 2 in parsed text, Actas de cabildos pp.26–37, AHMC Fondo Sevilla del Río caja 2 exp.18",
+      "note": "2013 article independently reconstructs Guadalajara estanco chronology from council acts, also cites Calvo and Falck. Encío's 1643 award, 1500 pesos allocated to royal buildings, total auction cost unknown. 1650 Colima order and dispute show regional commercial links, no apparatus transfer. Tello 1653 and AGI México 2324 N.6 (1769) passages reproduced; original documents and table images uninspected. One author shares Machuca research cluster."
+    },
+    {
+      "source_id": "S-000179",
+      "url": "https://www.gutenberg.org/files/41959/41959-h/41959-h.htm",
+      "outcome": "html_passages_read",
+      "locator": "HTML 376–385, footnote 14; cited vol.18 pp.183–185",
+      "note": "Pineda describes Filipino seamen settling in New Spain, recruitment at Acapulco and palm liquor using Philippine-type stills; names coast of Navidad, Apusabalcos and Colima in trade. Specific production location within Navidad not given; contemporary petition advocating restrictive action to protect Crown revenues and Spanish wine trade; allegations and crew counts not independently verified. Edited English excerpt, no Spanish original or full report inspected."
+    },
+    {
+      "source_id": "S-000180",
+      "url": "https://www.gutenberg.org/cache/epub/7001/pg7001-images.html",
+      "outcome": "html_passages_read",
+      "locator": "Chapter VIII, HTML 1729–1732, notes 235–236",
+      "note": "Morga describes distillation of palm sap including tuba and use in social occasions. Source-side practice attested in a published early colonial account, not proof of pre-Spanish chronology or precise still geometry, no named migrant connection; English translation read, Spanish original uninspected."
+    },
+    {
+      "source_id": "S-000181",
+      "url": "https://www.revistacienciasunam.com/es/busqueda/titulo/48-revistas/revista-ciencias-87/274-bebidas-destiladas-en-el-mexico-colonial.html",
+      "outcome": "html_passages_read",
+      "locator": "HTML 17–38",
+      "note": "Author attributes introduction of stills to Spaniards and quotes Arregui ca.1621; distinguishes fermentation and distillation and describes licensing. Excerpt of 1995 work, assertion not proof of exclusive European introduction, shares Arregui source chain. No original document inspected."
+    },
+    {
+      "source_id": "S-000137",
+      "url": "https://www.academia.edu/4586381/Early_coconut_distillation_and_the_origins_of_mezcal_and_tequila_spirits_in_west_central_Mexico",
+      "outcome": "html_passages_read",
+      "locator": "HTML 10–16,44–62,76–97; pp.494,500–502,505–507",
+      "note": "Full-text HTML transcription selected passages, no PDF analyzed. Reports visits to 24/54 listed 1631 estates with no distillation remains found, 38 agave distillery sites including 20 abandoned and 18 active, rival European technology hypothesis, proposed diffusion via river and trade routes. No original archive or apparatus image inspected; counts not estimates of all historical establishments. 1619 Arregui dating differs from 1621 composition cited by other authors."
+    },
+    {
+      "source_id": "S-000136",
+      "url": "https://www.academia.edu/49603527/Influencia_asi%C3%A1tica_en_la_producci%C3%B3n_de_mezcal_en_la_costa_de_Jalisco_El_caso_de_la_raicilla",
+      "outcome": "html_passages_read",
+      "locator": "HTML 215–223,231–244; pp.95–99",
+      "note": "Authors read alquitara terminology as European-type and report hybrid modern equipment at San Sebastián del Oeste, contrast with El Tuito. Terminology alone not proof of geometry; no earliest local date established. Prior PDF inspection retained."
+    },
+    {
+      "source_id": "S-000177",
+      "url": "https://revistarelaciones.colmich.edu.mx/index.php/relaciones/article/view/REHS147_09",
+      "outcome": "indexed_direct_failed",
+      "locator": "Publisher, old Colmich path and SciELO direct failed",
+      "note": "Déborah Oropeza article indexed; no local statistics adopted from snippets."
+    }
+  ],
+  "prior_sources_not_retested": [
+    "S-000138",
+    "S-000139",
+    "S-000140",
+    "S-000165",
+    "S-000170",
+    "S-000171",
+    "S-000172",
+    "S-000173",
+    "S-000174",
+    "S-000175",
+    "S-000176"
+  ],
+  "bridges": {
+    "migration": {
+      "status": "not_established_as_linked_individual_chain",
+      "matched_pairs": 0,
+      "requirements": [
+        {
+          "id": "M1",
+          "label": "Origin-side testimony",
+          "status": "partial",
+          "note": "Páez edited self-description and Morga regional account, distinct individuals/context."
+        },
+        {
+          "id": "M2",
+          "label": "Named person travel documentation",
+          "status": "not_met"
+        },
+        {
+          "id": "M3",
+          "label": "Linked arrival and residence",
+          "status": "not_met"
+        },
+        {
+          "id": "M4",
+          "label": "Independently documented local activity",
+          "status": "partial",
+          "note": "Reported García presence and Encío commercial award, distinct from Páez route."
+        }
+      ],
+      "edge_promoted": false
+    },
+    "technology": {
+      "status": "partial_broad_palm_transfer_report_specific_agave_bridge_not_established",
+      "requirements": [
+        {
+          "id": "T1",
+          "label": "Dated source-side palm technique",
+          "status": "partial",
+          "note": "Morga 1609 English edition, no earlier original."
+        },
+        {
+          "id": "T2",
+          "label": "Dated transfer testimony",
+          "status": "partial",
+          "note": "Pineda 1619 edited excerpt explicitly attributes use of Philippine-type stills by migrants."
+        },
+        {
+          "id": "T3",
+          "label": "Dated agave adaptation and earliest local installation",
+          "status": "not_met"
+        },
+        {
+          "id": "T4",
+          "label": "Specific technical continuity to Jalisco practice",
+          "status": "not_met"
+        },
+        {
+          "id": "T5",
+          "label": "Independent exclusion of competing explanations",
+          "status": "not_met"
+        }
+      ],
+      "edge_promoted": false
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "Regional palm transfer report supports plausibility; no named linked route or agave adaptation record."
+    },
+    {
+      "id": "H02",
+      "assessment": "Monopoly, taxation, competing jurisdictions and licensing shape production and exchange."
+    },
+    {
+      "id": "H03",
+      "assessment": "Local materials, crop ecology, mining demand and different economic settings viable."
+    },
+    {
+      "id": "H04",
+      "assessment": "Coercion, legal status, trade elites and worker roles differ, no matched strata."
+    },
+    {
+      "id": "H05",
+      "assessment": "Shared chronicler, edited translations, interested official petition and modern fieldwork constrain chronology and inference."
+    },
+    {
+      "id": "H06",
+      "assessment": "Local Indigenous adaptation and hybrid modern equipment remain viable mechanisms; no exclusive pathway established."
+    }
+  ],
+  "missing_voices": [
+    "Named linked voyage and arrival records",
+    "Original Pineda report, Arregui edition and Encío concession",
+    "Dated local agave apparatus and evidence of instruction or adoption",
+    "Direct makers' voices and distinct later migrant accounts"
+  ],
+  "read_counts": {
+    "new_sources": 4,
+    "existing_full_text_upgraded": 1,
+    "new_pdf_page_images_checked": 0,
+    "translated_historical_passages_read": 2,
+    "original_historical_manuscripts_inspected": 0
+  },
+  "new_claim_ids": [],
+  "new_sources": [
+    "S-000178",
+    "S-000179",
+    "S-000180",
+    "S-000181"
+  ],
+  "decision": "O13 and C-000064 remain candidate. Stronger documentary support for Pacific palm distillation in coastal western New Spain, not an established Philippine-to-Jalisco agave transmission chain, no promoted edges. No ancestry equivalence."
+}

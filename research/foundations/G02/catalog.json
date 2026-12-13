@@ -3146,7 +3146,7 @@
       "access_status": "pdf_selected_pages_image_checked",
       "license": "CC BY-NC (journal landing page)",
       "scope": "R03-C/R03-S",
-      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected. A13.1: Modern comparison, multiple possible pathways, authors explicitly distinguish technique from ancestry; reuse C-000063/064, no new PDF inspection. Locator: HTML 51–57; prior printed pp.91,95,113 image checks retained",
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected. A13.1: Modern comparison, multiple possible pathways, authors explicitly distinguish technique from ancestry; reuse C-000063/064, no new PDF inspection. Locator: HTML 51–57; prior printed pp.91,95,113 image checks retained A13.3 Authors read alquitara terminology as European-type and report hybrid modern equipment at San Sebastián del Oeste, contrast with El Tuito. Terminology alone not proof of geometry; no earliest local date established. Prior PDF inspection retained. Locator: HTML 215–223,231–244; pp.95–99 https://www.academia.edu/49603527/Influencia_asi%C3%A1tica_en_la_producci%C3%B3n_de_mezcal_en_la_costa_de_Jalisco_El_caso_de_la_raicilla",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
       "access_basis": "R03.1 targeted searches and selected direct retrieval",
@@ -3164,8 +3164,8 @@
       "id": "S-000137",
       "citation": "Daniel Zizumbo-Villarreal and Patricia Colunga-GarcíaMarín, Early coconut distillation and the origins of mezcal and tequila spirits in west-central Mexico, Genetic Resources and Crop Evolution 55 (2008), 493–510. DOI 10.1007/s10722-007-9255-0",
       "url": "https://agris.fao.org/search/en/providers/122535/records/65df9cd60f3e94b9e5da8523",
-      "access_status": "indexed_abstract_only",
-      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138. A13.1: Authors' Philippine adaptation hypothesis; full article not opened. No claim from abstract alone. Locator: HTML 22, AGRIS abstract",
+      "access_status": "html_passages_read",
+      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138. A13.1: Authors' Philippine adaptation hypothesis; full article not opened. No claim from abstract alone. Locator: HTML 22, AGRIS abstract A13.3 Full-text HTML transcription selected passages, no PDF analyzed. Reports visits to 24/54 listed 1631 estates with no distillation remains found, 38 agave distillery sites including 20 abandoned and 18 active, rival European technology hypothesis, proposed diffusion via river and trade routes. No original archive or apparatus image inspected; counts not estimates of all historical establishments. 1619 Arregui dating differs from 1621 composition cited by other authors. Locator: HTML 10–16,44–62,76–97; pp.494,500–502,505–507 https://www.academia.edu/4586381/Early_coconut_distillation_and_the_origins_of_mezcal_and_tequila_spirits_in_west_central_Mexico",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
@@ -3178,7 +3178,7 @@
       "license": null,
       "allowed_uses": "Original limited factual notes and links only",
       "rights_status": "R03_limited_facts_only",
-      "claim_extraction_status": "lead_or_abstract"
+      "claim_extraction_status": "comparative_context"
     },
     {
       "id": "S-000138",
@@ -3946,8 +3946,84 @@
       "license": "Item rights unverified",
       "rights_status": "A13_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
-      "notes": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending.",
+      "notes": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending. A13.3 Déborah Oropeza article indexed; no local statistics adopted from snippets. Locator: Publisher, old Colmich path and SciELO direct failed https://revistarelaciones.colmich.edu.mx/index.php/relaciones/article/view/REHS147_09",
       "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000178",
+      "citation": "Paulina Machuca, Diana Carrano, José de Jesús Hernández López, El estanco del vino de cocos y mezcal en la Nueva Galicia, siglos XVII–XVIII, Letras Históricas 8 (2013), 71–99",
+      "url": "https://www.academia.edu/125673910/El_Estanco_Del_Vino_De_Cocos_y_Mezcal_en_La_Nueva_Galicia_Siglos_XVII_XVIII",
+      "source_type": "Historical scholarship drawing on cabildo records and edited historical excerpts",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.3 selected direct HTML retrieval",
+      "campaigns": [
+        "A13",
+        "X08"
+      ],
+      "locator": "pp.71–78,80; HTML 9–17,35–60,64–67; cuadro 1 and 2 in parsed text, Actas de cabildos pp.26–37, AHMC Fondo Sevilla del Río caja 2 exp.18",
+      "license": null,
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "2013 article independently reconstructs Guadalajara estanco chronology from council acts, also cites Calvo and Falck. Encío's 1643 award, 1500 pesos allocated to royal buildings, total auction cost unknown. 1650 Colima order and dispute show regional commercial links, no apparatus transfer. Tello 1653 and AGI México 2324 N.6 (1769) passages reproduced; original documents and table images uninspected. One author shares Machuca research cluster.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000179",
+      "citation": "Sebastián de Pineda, Ships and Shipbuildings (1619), translated excerpt in Philippine Progress Prior to 1898, footnote 14, citing Blair and Robertson, The Philippine Islands, vol.18 pp.183–185",
+      "url": "https://www.gutenberg.org/files/41959/41959-h/41959-h.htm",
+      "source_type": "Edited translated historical report excerpt",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.3 selected direct HTML retrieval",
+      "campaigns": [
+        "A13",
+        "X08"
+      ],
+      "locator": "HTML 376–385, footnote 14; cited vol.18 pp.183–185",
+      "license": null,
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Pineda describes Filipino seamen settling in New Spain, recruitment at Acapulco and palm liquor using Philippine-type stills; names coast of Navidad, Apusabalcos and Colima in trade. Specific production location within Navidad not given; contemporary petition advocating restrictive action to protect Crown revenues and Spanish wine trade; allegations and crew counts not independently verified. Edited English excerpt, no Spanish original or full report inspected.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000180",
+      "citation": "Antonio de Morga, Sucesos de las Islas Filipinas (1609), English translation in History of the Philippine Islands, Project Gutenberg ebook 7001, chapter VIII",
+      "url": "https://www.gutenberg.org/cache/epub/7001/pg7001-images.html",
+      "source_type": "Edited translated historical source-side account",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.3 selected direct HTML retrieval",
+      "campaigns": [
+        "A13",
+        "X08"
+      ],
+      "locator": "Chapter VIII, HTML 1729–1732, notes 235–236",
+      "license": null,
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Morga describes distillation of palm sap including tuba and use in social occasions. Source-side practice attested in a published early colonial account, not proof of pre-Spanish chronology or precise still geometry, no named migrant connection; English translation read, Spanish original uninspected.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000181",
+      "citation": "Teresa Lozano Armendares, Bebidas destiladas en el México colonial, Ciencias 87 (2007), 62–63, excerpts from El chinguirito vindicado (1995), pp.24–29",
+      "url": "https://www.revistacienciasunam.com/es/busqueda/titulo/48-revistas/revista-ciencias-87/274-bebidas-destiladas-en-el-mexico-colonial.html",
+      "source_type": "Secondary historical interpretation, European introduction hypothesis",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.3 selected direct HTML retrieval",
+      "campaigns": [
+        "A13",
+        "X08"
+      ],
+      "locator": "HTML 17–38",
+      "license": null,
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "notes": "Author attributes introduction of stills to Spaniards and quotes Arregui ca.1621; distinguishes fermentation and distillation and describes licensing. Excerpt of 1995 work, assertion not proof of exclusive European introduction, shares Arregui source chain. No original document inspected.",
+      "claim_extraction_status": "comparative_context"
     }
   ]
 }
