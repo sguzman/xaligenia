@@ -3332,6 +3332,87 @@
       "allowed_uses": "Original limited factual notes and links only; no copying, redistribution or commercial reuse cleared",
       "rights_status": "A03_limited_facts_only",
       "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000146",
+      "citation": "Nicolás Olivos Santoyo and Hadlyyn Cuadriello Olivos, Etnografía: el descubrimiento de muchos méxicos profundos. Entrevista a Andrés Fábregas Puig, Andamios 9(19), 2012",
+      "url": "https://www.academia.edu/38895346/La_etnografia_El_descubrimiento_de_muchos_m%C3%A9xicos_profundos_Entrevista_a_Andr%C3%A9s_F%C3%A1bregas_Puig",
+      "access_status": "html_passages_read",
+      "notes": "Alternate HTML lines 140–144, printed p.185 vicinity; SciELO direct retrieval failed. Retrospective account of oral origin tradition, Salamanca hypothesis and land/kinship interpretation. Same researcher as S-000126; original genealogies and marriage book uninspected.",
+      "license": null,
+      "campaigns": [
+        "A03",
+        "R02",
+        "X01",
+        "X07",
+        "X08"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.3 selected HTML retrieval",
+      "rights_status": "A03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and citations only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000147",
+      "citation": "Pedro Tomé Martín and Andrés Fábregas Puig, Entre mundos, 20 años después (2019)",
+      "url": "https://www.academia.edu/114664320/Entre_mundos_20_a%C3%B1os_despu%C3%A9s",
+      "access_status": "html_passages_read",
+      "notes": "Alternate HTML lines 38–45, printed pp.26–27 vicinity. Authors emphasize ecological and political-economic mechanisms rather than treating historical contacts as sole explanation; publication details beyond title, authors and year pending. Same research program as S-000126 and S-000130; not independent genealogy.",
+      "license": null,
+      "campaigns": [
+        "A03",
+        "R02",
+        "X03",
+        "X08"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.3 selected HTML retrieval",
+      "rights_status": "A03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and citations only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000148",
+      "citation": "Carmen Paulina Torres Franco, Matrimonio entre parientes. Causas y causales de dispensa en la parroquia de La Encarnación, 1778-1822, Letras Históricas 13 (2015), 59–85. DOI 10.31836/lh.13.3143",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/3143/4042?inline=1",
+      "access_status": "html_passages_read",
+      "notes": "Publisher HTML lines 32–42,95–103,117–151; journal landing page https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/3143 lines 26–56 confirms issue and CC BY-NC 4.0 general policy. Original AHAG/APNSE records not inspected. Internal inconsistencies: 274 kinship dispensations vs listed 39 affinity and 243 consanguinity (possibly overlap; not resolved); 300 all-impediment requests/4074 marriages cannot be equated with exact consanguineous rate. No unverified subtotals adopted.",
+      "license": "CC BY-NC 4.0 (journal policy; item exceptions not checked)",
+      "campaigns": [
+        "A03",
+        "R02",
+        "X01",
+        "X05",
+        "X09"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.3 selected HTML retrieval",
+      "rights_status": "A03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and citations only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000149",
+      "citation": "Pedro Tomé, Andrés Fábregas Puig and Rafael Omar Mojica González, Entre regiones: conversación con Pedro Tomé y Andrés Fábregas, Encartes 4(8), 2021. DOI 10.29340/en.v4n8.261",
+      "url": "https://portal.amelica.org/ameli/jatsRepo/370/3702672013/",
+      "access_status": "html_summary_read",
+      "notes": "Publisher summary lines 65–79, interview video not viewed. Confirms comparative focus on Ávila and Los Altos, not specifically Salamanca; common landscapes as research question. Same collaborators, not independent genealogy.",
+      "license": "CC BY-NC 4.0 (article notice)",
+      "campaigns": [
+        "A03",
+        "R02",
+        "X08"
+      ],
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "A03.3 selected HTML retrieval",
+      "rights_status": "A03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and citations only",
+      "claim_extraction_status": "method_context"
     }
   ]
 }

@@ -3863,6 +3863,110 @@
         "relicense_third_party_material"
       ],
       "notes": "Indexed land-property study; not opened, author and publication details pending. No numbers extracted. Origin-side agricultural context lead. A03.2: Alternate HTML lines 4–16,20–24,41–53; pp.345–351. 2012, Campo y campesinos en la España Moderna, Culturas políticas en el mundo hispano, vol. II. No original records or page images. Grouped municipal, communal and royal categories not equivalent to legal communal ownership."
+    },
+    {
+      "source_id": "S-000146",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check original item rights before reuse; no copying of source expression.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Alternate HTML lines 140–144, printed p.185 vicinity; SciELO direct retrieval failed. Retrospective account of oral origin tradition, Salamanca hypothesis and land/kinship interpretation. Same researcher as S-000126; original genealogies and marriage book uninspected."
+    },
+    {
+      "source_id": "S-000147",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check original item rights before reuse; no copying of source expression.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Alternate HTML lines 38–45, printed pp.26–27 vicinity. Authors emphasize ecological and political-economic mechanisms rather than treating historical contacts as sole explanation; publication details beyond title, authors and year pending. Same research program as S-000126 and S-000130; not independent genealogy."
+    },
+    {
+      "source_id": "S-000148",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/3143"
+      ],
+      "access_status": "html_passages_read",
+      "license": "CC BY-NC 4.0 (journal policy; item exceptions not checked)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check original item rights before reuse; no copying of source expression.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Publisher HTML lines 32–42,95–103,117–151; journal landing page https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/3143 lines 26–56 confirms issue and CC BY-NC 4.0 general policy. Original AHAG/APNSE records not inspected. Internal inconsistencies: 274 kinship dispensations vs listed 39 affinity and 243 consanguinity (possibly overlap; not resolved); 300 all-impediment requests/4074 marriages cannot be equated with exact consanguineous rate. No unverified subtotals adopted."
+    },
+    {
+      "source_id": "S-000149",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://portal.amelica.org/ameli/jatsRepo/370/3702672013/"
+      ],
+      "access_status": "html_summary_read",
+      "license": "CC BY-NC 4.0 (article notice)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check original item rights before reuse; no copying of source expression.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Publisher summary lines 65–79, interview video not viewed. Confirms comparative focus on Ávila and Los Altos, not specifically Salamanca; common landscapes as research question. Same collaborators, not independent genealogy."
     }
   ]
 }

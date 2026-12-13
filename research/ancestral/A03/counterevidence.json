@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "substep": "A03.3",
+  "checks": [
+    {
+      "id": "CE-A03-01",
+      "claim_ids": [
+        "C-000082",
+        "C-000083"
+      ],
+      "prior_claim_ids": [
+        "C-000034",
+        "C-000035",
+        "C-000036"
+      ],
+      "source_ids": [
+        "S-000126",
+        "S-000130",
+        "S-000146",
+        "S-000147",
+        "S-000149"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H05",
+        "H06"
+      ],
+      "result": "Same researcher/collaborator program confirms the proposed Sierra de Francia link but supplies no inspected named migration record pair; comparative fieldwork concerns Ávila and Los Altos. Authors themselves emphasize non-genealogical explanatory mechanisms.",
+      "decision": "Retain specific Salamanca hypothesis as candidate; no origin edge."
+    },
+    {
+      "id": "CE-A03-02",
+      "claim_ids": [
+        "C-000069",
+        "C-000070",
+        "C-000071",
+        "C-000072",
+        "C-000073"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000024",
+        "C-000025",
+        "C-000029",
+        "C-000030"
+      ],
+      "source_ids": [
+        "S-000141",
+        "S-000123"
+      ],
+      "hypotheses": [
+        "H01",
+        "H04",
+        "H05"
+      ],
+      "result": "Origin and destination studies both document nuclear/simple households and varied residence. Age bands, legal status, census definitions, omitted communities and timing differ. No matched strata or comparable settlement-age cohorts.",
+      "decision": "Descriptive similarity, no direct transmission or pooled percentage."
+    },
+    {
+      "id": "CE-A03-03",
+      "claim_ids": [
+        "C-000074",
+        "C-000075",
+        "C-000083"
+      ],
+      "prior_claim_ids": [
+        "C-000035",
+        "C-000037",
+        "C-000038",
+        "C-000043",
+        "C-000052"
+      ],
+      "source_ids": [
+        "S-000145",
+        "S-000126",
+        "S-000129",
+        "S-000090",
+        "S-000131",
+        "S-000147"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "result": "Salamanca land categories and crop/livestock variation compared with diverse Mexican land, labor and settlement regimes. Comparable environments and productive demands could contribute to convergence; legal categories and time windows not matched.",
+      "decision": "No unique ranchero trait or single economic cause inferred."
+    },
+    {
+      "id": "CE-A03-04",
+      "claim_ids": [
+        "C-000076",
+        "C-000077",
+        "C-000078",
+        "C-000079",
+        "C-000080",
+        "C-000081"
+      ],
+      "prior_claim_ids": [
+        "C-000034"
+      ],
+      "source_ids": [
+        "S-000041",
+        "S-000142",
+        "S-000033",
+        "S-000036"
+      ],
+      "hypotheses": [
+        "H01",
+        "H04",
+        "H05"
+      ],
+      "result": "Later European-born commercial networks differ from hypothetical early settler kin groups. Prior migration counts not retested; destination table discrepancy persists; documentary samples not ancestry estimates.",
+      "decision": "No pooling cohorts or retrojection of later commercial networks."
+    },
+    {
+      "id": "CE-A03-05",
+      "claim_ids": [
+        "C-000084",
+        "C-000085",
+        "C-000086"
+      ],
+      "prior_claim_ids": [
+        "C-000034",
+        "C-000035",
+        "C-000027",
+        "C-000030",
+        "C-000031"
+      ],
+      "source_ids": [
+        "S-000148",
+        "S-000126",
+        "S-000123"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Independent author and La Encarnación parish series constrain general claims about marriage within kin groups. Dispensation petitions concentrate among certain elite families, while prior Jalostotitlán cases show mixed legal-status marriage. Different parishes and dates; shared canon law and status matter. 300 all-impediment requests / 4074 marriages not exact kin marriage rate; inconsistent kinship subtotals left unresolved.",
+      "decision": "Do not generalize elite endogamy or infer hereditary motives; independent comparison, not matched origin test."
+    },
+    {
+      "id": "CE-A03-06",
+      "claim_ids": [
+        "C-000082"
+      ],
+      "prior_claim_ids": [
+        "C-000034"
+      ],
+      "source_ids": [
+        "S-000143",
+        "S-000020",
+        "S-000023",
+        "S-000144"
+      ],
+      "hypotheses": [
+        "H01",
+        "H05"
+      ],
+      "result": "PARES search queries with Salamanca and Lagos/Jalostotitlán produced mixed geographic/name hits, including Mexican Salamanca in jurisdictional lists and a person from Portuguese Lagos. No named Iberian Salamanca-to-Los Altos match surfaced. Prior license and letter routes not retried; no original document inspected.",
+      "decision": "Failed bounded search, not proof of no migration. Keep Catalina license as intended-New-Spain lead only."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "Specific origin/destination match and historical bridge absent; oral traditions and shared authorship insufficient."
+    },
+    {
+      "id": "H02",
+      "assessment": "Shared ecclesiastical law, property rules and colonial institutions are viable alternatives; no controlled comparison."
+    },
+    {
+      "id": "H03",
+      "assessment": "Comparative researchers themselves emphasize ecology and production; origin and destination land evidence heterogeneous."
+    },
+    {
+      "id": "H04",
+      "assessment": "La Encarnación elite concentration, household life cycle and commercial networks constrain generalizations."
+    },
+    {
+      "id": "H05",
+      "assessment": "Documentary selection, petition formulas, ambiguous place names, omitted census populations and unresolved totals are material."
+    },
+    {
+      "id": "H06",
+      "assessment": "Local adaptation and hybridization remain viable; no dated chain establishing inherited or independently invented practice."
+    }
+  ],
+  "bridge": {
+    "candidate_claim_id": "C-000034",
+    "status": "not_established",
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin practice before relevant migration",
+        "status": "partial",
+        "note": "Origin household/land evidence mostly 1750s, later than early settlers."
+      },
+      {
+        "id": "B2",
+        "label": "Named origin and migration document",
+        "status": "not_met",
+        "note": "Catalina Hernández lead is catalog-only, broad New Spain destination."
+      },
+      {
+        "id": "B3",
+        "label": "Independently linked destination record",
+        "status": "not_met",
+        "note": "No matched person/family record; PARES search produced ambiguous hits."
+      },
+      {
+        "id": "B4",
+        "label": "Dated destination practice and continuity",
+        "status": "partial",
+        "note": "Local household/marriage and ethnographic reports, no continuous linked sequence."
+      },
+      {
+        "id": "B5",
+        "label": "Specificity relative to alternatives",
+        "status": "not_met",
+        "note": "Class, ecclesiastical institutions, ecology and local adaptation remain plausible."
+      }
+    ],
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "searches": [
+      {
+        "query": "site:pares.cultura.gob.es \"Lagos\" \"Salamanca\" pasajero Nueva Galicia",
+        "result": "Jurisdiction lists and homonyms, no verified linked migrant."
+      },
+      {
+        "query": "site:pares.cultura.gob.es \"Jalostotitlán\" \"Salamanca\" pasajero",
+        "result": "Mexican locality co-occurrences in archival jurisdiction lists, no verified linked migrant."
+      },
+      {
+        "query": "site:pares.cultura.gob.es \"natural de Salamanca\" \"Guadalajara\" Nueva España pasajero",
+        "result": "No relevant named match returned in this bounded search."
+      },
+      {
+        "query": "site:pares.cultura.gob.es \"natural de\" \"Lagos\" \"Nueva Galicia\" pasajero",
+        "result": "No relevant named match returned in this bounded search."
+      }
+    ],
+    "rejected_indexed_hits": [
+      {
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/40790/imprimir",
+        "reason": "List of jurisdictions includes Salamanca (New Spain), not an origin-to-destination record."
+      },
+      {
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/96240/imprimir",
+        "reason": "Indexed result includes Juan de Salamanca born in Cuba and Domingo de Lagos born in Portugal, not desired places."
+      }
+    ]
+  },
+  "access": {
+    "read": [
+      "S-000146",
+      "S-000147",
+      "S-000148",
+      "S-000149"
+    ],
+    "failed": [
+      "S-000146 SciELO manifestation",
+      "S-000129 SciELO manifestation"
+    ],
+    "indexed_only": [
+      "PARES search results; no catalog page or manuscript opened",
+      "S-000129 indexed passages"
+    ],
+    "not_retested": [
+      "S-000126",
+      "S-000130",
+      "S-000123",
+      "S-000141",
+      "S-000145",
+      "S-000143",
+      "S-000020",
+      "S-000023",
+      "S-000144"
+    ],
+    "note": "No PDF analyzed or original record inspected this tranche. S-000149 summary only; video not viewed."
+  },
+  "missing_voices": [
+    "Named linked origin and destination families",
+    "Matched household age/legal-status strata",
+    "Nonelite and Indigenous marriage strategies and first-person evidence",
+    "Dated records of practice preceding relevant migration"
+  ],
+  "decision": "O03 remains candidate; no specific Salamanca-to-Los-Altos transmission established."
+}

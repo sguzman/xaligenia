@@ -25,3 +25,7 @@ Next A03.2, C-000069 onward; no item clearance, purchases, outreach or FamilySea
 ## A03.2 — Evidence extraction
 
 See [claims](claims.json), [coverage](coverage.csv) and [notes](evidence-notes.md). Thirteen new bounded reports, three reused claims. Migration bridge remains unverified. A03.3 next.
+
+## A03.3 — Bridge test
+
+See [counterevidence](counterevidence.md) and [structured checks](counterevidence.json). Five new claim records; no matched origin/destination pair or validated transmission. A03.4 next.

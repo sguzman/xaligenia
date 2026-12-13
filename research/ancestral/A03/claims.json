@@ -24,6 +24,27 @@
       "genre": "agrarian history from Catastro and ordinances",
       "cluster": "Heras-Salamanca-land",
       "note": "Alternate HTML lines 4–16,20–24,41–53; pp.345–351. 2012, Campo y campesinos en la España Moderna, Culturas políticas en el mundo hispano, vol. II. No original records or page images. Grouped municipal, communal and royal categories not equivalent to legal communal ownership."
+    },
+    "S-000146": {
+      "url": "https://www.academia.edu/38895346/La_etnografia_El_descubrimiento_de_muchos_m%C3%A9xicos_profundos_Entrevista_a_Andr%C3%A9s_F%C3%A1bregas_Puig",
+      "author": "Andrés Fábregas Puig (interviewee)",
+      "genre": "retrospective scholarly interview",
+      "cluster": "Fabregas-frontier",
+      "note": "Alternate HTML lines 140–144, printed p.185 vicinity; SciELO direct retrieval failed. Retrospective account of oral origin tradition, Salamanca hypothesis and land/kinship interpretation. Same researcher as S-000126; original genealogies and marriage book uninspected."
+    },
+    "S-000147": {
+      "url": "https://www.academia.edu/114664320/Entre_mundos_20_a%C3%B1os_despu%C3%A9s",
+      "author": "Pedro Tomé Martín and Andrés Fábregas Puig",
+      "genre": "retrospective comparative anthropology",
+      "cluster": "Fabregas-frontier",
+      "note": "Alternate HTML lines 38–45, printed pp.26–27 vicinity. Authors emphasize ecological and political-economic mechanisms rather than treating historical contacts as sole explanation; publication details beyond title, authors and year pending. Same research program as S-000126 and S-000130; not independent genealogy."
+    },
+    "S-000148": {
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/3143/4042?inline=1",
+      "author": "Carmen Paulina Torres Franco",
+      "genre": "serial historical demography and ecclesiastical petition analysis",
+      "cluster": "Torres-Encarnacion-dispensations",
+      "note": "Publisher HTML lines 32–42,95–103,117–151; journal landing page https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/3143 lines 26–56 confirms issue and CC BY-NC 4.0 general policy. Original AHAG/APNSE records not inspected. Internal inconsistencies: 274 kinship dispensations vs listed 39 affinity and 243 consanguinity (possibly overlap; not resolved); 300 all-impediment requests/4074 marriages cannot be equated with exact consanguineous rate. No unverified subtotals adopted."
     }
   },
   "claims": [
@@ -62,7 +83,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-02; see counterevidence.json",
       "limitations": [
         "Vecinos are a historical enumeration unit, not an independently verified household count; sample not all Salamanca."
       ],
@@ -104,7 +125,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-02; see counterevidence.json",
       "limitations": [
         "Cross-sectional, not longitudinal; unknown age counts concentrated among women; denominators by age not adopted; not comparable directly with unstratified Jalostotitlán shares."
       ],
@@ -147,7 +168,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-02; see counterevidence.json",
       "limitations": [
         "Selected subgroup of widowed fathers, not all men or all widowers. Original fiscal declarations uninspected."
       ],
@@ -190,7 +211,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-02; see counterevidence.json",
       "limitations": [
         "Individual remarriage; does not establish motives or typicality. AGS DGR 1RE 1607-1 cited but uninspected."
       ],
@@ -233,7 +254,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-02; see counterevidence.json",
       "limitations": [
         "Selected case; AHPSA CME lib.325/1246 fols.1534r–1540v cited but uninspected; no inference about interior or economic conditions."
       ],
@@ -275,7 +296,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-03; see counterevidence.json",
       "limitations": [
         "Historical provincial boundary differs from today's; author describes variation, not universal ranchero practice."
       ],
@@ -318,7 +339,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-03; see counterevidence.json",
       "limitations": [
         "Grouped propios, comunales and baldíos; not strictly one legal ownership class. Sample/aggregation not a complete province inventory."
       ],
@@ -360,7 +381,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Population of peninsular residents, not people of Spanish ancestry; author emphasizes elite influence, not measured causal power."
       ],
@@ -402,7 +423,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Late-colonial resident cohort, not early settlers; modern geography differs; general census figure is 64, distinct source."
       ],
@@ -444,7 +465,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Table total 179 differs from prose total 178; no preferred denominator asserted pending page/original check. Historical categories are the author's, not modern regional borders."
       ],
@@ -486,7 +507,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Occupation categories reported; not representative of inhabitants or sixteenth-century migrants."
       ],
@@ -529,7 +550,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Specific patronage example, not proof of Salamanca migration or ranchero practice. Kinship of each assistant not established."
       ],
@@ -572,12 +593,238 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "A03.3 pending; explicit comparison limitations recorded",
+      "counterevidence_search": "A03.3: CE-A03-04; see counterevidence.json",
       "limitations": [
         "Urban elite/co-resident workers, not rural household comparison; no exact addresses reproduced."
       ],
       "status": "documented",
       "confidence_rationale": "Selected HTML passage inspected 2026-12-13; original records and page layout not independently checked."
+    },
+    {
+      "id": "C-000082",
+      "claim_type": "attributed_perception",
+      "statement": "Fábregas recalls hearing a French-origin tradition and interpreting it through a possible Salamanca connection.",
+      "scope": {
+        "scope_id": "A03-M",
+        "role": "bridge hypothesis context",
+        "place": "Los Altos / Sierra de Francia",
+        "date_range": "fieldwork recollected in 2012",
+        "actors": "researcher recounting residents' oral tradition",
+        "comparison_context": "retrospective argument, not actual bridge"
+      },
+      "dimension_ids": [
+        "D13",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000146",
+          "locator": "HTML lines 140–143; interview passage on Los Altos",
+          "url": "https://www.academia.edu/38895346/La_etnografia_El_descubrimiento_de_muchos_m%C3%A9xicos_profundos_Entrevista_a_Andr%C3%A9s_F%C3%A1bregas_Puig",
+          "access_level": "secondary_passage",
+          "genre": "retrospective scholarly interview",
+          "author_or_speaker": "Andrés Fábregas Puig (interviewee)",
+          "original_language": "Spanish",
+          "independence_cluster": "Fabregas-frontier",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "A03.3: CE-A03-01, CE-A03-06; see counterevidence.json",
+      "limitations": [
+        "Indirect report of unnamed residents; not independent confirmation of genealogy or proof of how the oral tradition arose."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage retrieved; claim is bounded attribution, not original record verification."
+    },
+    {
+      "id": "C-000083",
+      "claim_type": "interpretation",
+      "statement": "The authors place historical migration contacts within a wider comparison of productive relations and human-shaped environments rather than treating those contacts as the main explanation.",
+      "scope": {
+        "scope_id": "A03-M",
+        "role": "bridge hypothesis context",
+        "place": "Sierra de Ávila and Los Altos",
+        "date_range": "comparative research begun 1998; retrospective 2019",
+        "actors": "comparative anthropologists",
+        "comparison_context": "retrospective argument, not actual bridge"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000147",
+          "locator": "HTML lines 38–43",
+          "url": "https://www.academia.edu/114664320/Entre_mundos_20_a%C3%B1os_despu%C3%A9s",
+          "access_level": "secondary_passage",
+          "genre": "retrospective comparative anthropology",
+          "author_or_speaker": "Pedro Tomé Martín and Andrés Fábregas Puig",
+          "original_language": "Spanish",
+          "independence_cluster": "Fabregas-frontier",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "A03.3: CE-A03-01, CE-A03-03; see counterevidence.json",
+      "limitations": [
+        "Same research program as Fábregas origin hypothesis; interpretive framework, not a demonstrated historical mechanism. Ávila is not Salamanca."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage retrieved; claim is bounded attribution, not original record verification."
+    },
+    {
+      "id": "C-000084",
+      "claim_type": "demographic_observation",
+      "statement": "The study reports 300 requests for dispensations across 4,074 marriages, including impediments other than consanguinity.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "La Encarnación parish",
+        "date_range": "1778–1822",
+        "actors": "recorded marriages and dispensation requests",
+        "comparison_context": "late colonial comparison"
+      },
+      "dimension_ids": [
+        "D03",
+        "D06"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000148",
+          "locator": "HTML lines 103,139–141; section Las dispensas matrimoniales en los Altos de Jalisco",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/3143/4042?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "serial historical demography and ecclesiastical petition analysis",
+          "author_or_speaker": "Carmen Paulina Torres Franco",
+          "original_language": "Spanish",
+          "independence_cluster": "Torres-Encarnacion-dispensations",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "A03.3: CE-A03-05; see counterevidence.json",
+      "limitations": [
+        "Requests are not confirmed grants or blood-relative marriages; author gives 7.37% and 7.36% in different passages. Exact calculated requests/marriages ratio about 7.36%; not an endogamy rate."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage retrieved; claim is bounded attribution, not original record verification."
+    },
+    {
+      "id": "C-000085",
+      "claim_type": "interpretation",
+      "statement": "The author finds kinship dispensations concentrated among a subset of elite Spanish-classified families, rather than a practice common to all residents or all elite families.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "La Encarnación parish",
+        "date_range": "1778–1822",
+        "actors": "families applying for kinship dispensations",
+        "comparison_context": "late colonial comparison"
+      },
+      "dimension_ids": [
+        "D03",
+        "D04",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000148",
+          "locator": "HTML lines 124–126,147–150; conclusions",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/3143/4042?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "serial historical demography and ecclesiastical petition analysis",
+          "author_or_speaker": "Carmen Paulina Torres Franco",
+          "original_language": "Spanish",
+          "independence_cluster": "Torres-Encarnacion-dispensations",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "A03.3: CE-A03-05; see counterevidence.json",
+      "limitations": [
+        "Historical calidad and honorifics are not ancestry or genetic measures; underlying parish records uninspected. No inference of universal elite behavior."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage retrieved; claim is bounded attribution, not original record verification."
+    },
+    {
+      "id": "C-000086",
+      "claim_type": "interpretation",
+      "statement": "The historian warns that grounds offered in requests followed church-approved formulas and cannot reliably reveal the private reasons for choosing a relative as spouse.",
+      "scope": {
+        "scope_id": "A03-D",
+        "role": "destination",
+        "place": "La Encarnación parish",
+        "date_range": "1778–1822",
+        "actors": "applicants and ecclesiastical authorities",
+        "comparison_context": "late colonial comparison"
+      },
+      "dimension_ids": [
+        "D03",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000148",
+          "locator": "HTML lines 145–146,151; conclusions",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/3143/4042?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "serial historical demography and ecclesiastical petition analysis",
+          "author_or_speaker": "Carmen Paulina Torres Franco",
+          "original_language": "Spanish",
+          "independence_cluster": "Torres-Encarnacion-dispensations",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "A03.3: CE-A03-05; see counterevidence.json",
+      "limitations": [
+        "Attributed methodological finding; not proof that economic motives were absent."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected HTML passage retrieved; claim is bounded attribution, not original record verification."
     }
   ],
   "reused_claims": [
@@ -611,7 +858,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000073"
+      ]
     },
     {
       "scope_id": "A03-O",
@@ -621,7 +871,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -634,7 +885,11 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000071",
+        "C-000072"
+      ]
     },
     {
       "scope_id": "A03-O",
@@ -650,7 +905,14 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000069",
+        "C-000070",
+        "C-000071",
+        "C-000072",
+        "C-000073"
+      ]
     },
     {
       "scope_id": "A03-O",
@@ -660,7 +922,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -670,7 +933,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -683,7 +947,11 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000074",
+        "C-000075"
+      ]
     },
     {
       "scope_id": "A03-O",
@@ -695,7 +963,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000075"
+      ]
     },
     {
       "scope_id": "A03-O",
@@ -705,7 +976,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -715,7 +987,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -725,7 +998,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -735,7 +1009,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -745,7 +1020,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -755,7 +1031,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-O",
@@ -765,7 +1042,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -777,7 +1055,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000081"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -787,17 +1068,27 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
       "dimension_id": "D03",
       "label": "Marriage and courtship",
-      "status": "not_searched",
-      "claim_ids": [],
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000084",
+        "C-000085",
+        "C-000086"
+      ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000084",
+        "C-000085",
+        "C-000086"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -805,14 +1096,19 @@
       "label": "Kinship and inheritance",
       "status": "bounded_observation",
       "claim_ids": [
-        "C-000080"
+        "C-000080",
+        "C-000085"
       ],
       "reused_claim_ids": [
         "C-000022",
         "C-000024"
       ],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000080",
+        "C-000085"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -822,17 +1118,23 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
       "dimension_id": "D06",
       "label": "Religion and ritual",
-      "status": "not_searched",
-      "claim_ids": [],
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000084"
+      ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000084"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -848,7 +1150,14 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000077",
+        "C-000078",
+        "C-000079",
+        "C-000080",
+        "C-000081"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -856,11 +1165,18 @@
       "label": "Authority and honor",
       "status": "bounded_observation",
       "claim_ids": [
-        "C-000076"
+        "C-000076",
+        "C-000085",
+        "C-000086"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Bounded historical report, no validated transmission; comparability limits in ledger."
+      "limitations": "Bounded source reports; no matched transmission inference.",
+      "core_claim_ids": [
+        "C-000076",
+        "C-000085",
+        "C-000086"
+      ]
     },
     {
       "scope_id": "A03-D",
@@ -870,7 +1186,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -880,7 +1197,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -890,7 +1208,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -900,7 +1219,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -910,7 +1230,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -920,7 +1241,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-D",
@@ -930,7 +1252,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "No new local evidence.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -940,7 +1263,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -950,7 +1274,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -960,7 +1285,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -975,7 +1301,8 @@
         "S-000023",
         "S-000144"
       ],
-      "limitations": "Previously recorded comparator or migration lead, not new verification."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -985,7 +1312,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -995,19 +1323,23 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
       "dimension_id": "D07",
       "label": "Work and economic ethics",
       "status": "lead_only",
-      "claim_ids": [],
+      "claim_ids": [
+        "C-000083"
+      ],
       "reused_claim_ids": [],
       "lead_source_ids": [
         "S-000143"
       ],
-      "limitations": "Previously recorded comparator or migration lead, not new verification."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1017,7 +1349,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1027,7 +1360,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1037,7 +1371,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1047,7 +1382,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1057,17 +1393,21 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
       "dimension_id": "D13",
       "label": "Self-perception",
-      "status": "not_searched",
-      "claim_ids": [],
+      "status": "lead_only",
+      "claim_ids": [
+        "C-000082"
+      ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
@@ -1077,14 +1417,18 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No targeted evidence extracted."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "A03-M",
       "dimension_id": "D15",
       "label": "Transmission and change",
       "status": "lead_only",
-      "claim_ids": [],
+      "claim_ids": [
+        "C-000082",
+        "C-000083"
+      ],
       "reused_claim_ids": [
         "C-000034"
       ],
@@ -1098,7 +1442,8 @@
         "S-000143",
         "S-000126"
       ],
-      "limitations": "Previously recorded comparator or migration lead, not new verification."
+      "limitations": "Bridge context or lead only; no matched migration evidence, even where author statements read.",
+      "core_claim_ids": []
     }
   ],
   "numerical_observations": [
@@ -1149,6 +1494,15 @@
       "denominator": null,
       "unit": "author's Castillas grouping, Guadalajara",
       "note": "Table total 179, prose 178; no computed percentage"
+    },
+    {
+      "id": "N-A03-07",
+      "claim_id": "C-000084",
+      "numerator": 300,
+      "denominator": 4074,
+      "computed_percent": 7.363770250368189,
+      "unit": "dispensation requests per recorded marriages",
+      "note": "Not a rate of consanguineous marriage or completed grants."
     }
   ],
   "migration_context": {
@@ -1174,7 +1528,8 @@
         "note": "Catalog lead for intended travel, no underlying record or match."
       }
     ],
-    "validated_bridge": false
+    "validated_bridge": false,
+    "bridge_test": "counterevidence.json"
   },
   "source_independence": "Three distinct works; two origin-side studies use overlapping Catastro system, not independent confirmation of same practice. Destination author uses distinct late-colonial registers. No bridge record inspected.",
   "access": {

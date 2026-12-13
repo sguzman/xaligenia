@@ -189,8 +189,8 @@
       "substep_status": {
         "A03.1": "complete_bounded_access_test",
         "A03.2": "complete_bounded_claim_extraction",
-        "A03.3": "next",
-        "A03.4": "queued"
+        "A03.3": "complete_bounded_counterevidence",
+        "A03.4": "next"
       },
       "outputs": [
         "research/ancestral/A03/plan.json",
@@ -198,7 +198,9 @@
         "research/ancestral/A03/README.md",
         "research/ancestral/A03/claims.json",
         "research/ancestral/A03/coverage.csv",
-        "research/ancestral/A03/evidence-notes.md"
+        "research/ancestral/A03/evidence-notes.md",
+        "research/ancestral/A03/counterevidence.json",
+        "research/ancestral/A03/counterevidence.md"
       ]
     },
     {
