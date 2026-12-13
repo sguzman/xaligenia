@@ -265,7 +265,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content."
+      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content. A01.1 direct_failed; no item clearance."
     },
     {
       "source_id": "S-000007",
@@ -587,7 +587,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed PARES guidance permits reproduction and use of descriptive information and public-domain state archive images with source attribution; other items may have restrictions or fees."
+      "notes": "Indexed PARES guidance permits reproduction and use of descriptive information and public-domain state archive images with source attribution; other items may have restrictions or fees. A01.1 direct_failed; no item clearance."
     },
     {
       "source_id": "S-000019",
@@ -645,7 +645,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Indexed PARES guidance permits reproduction and use of descriptive information and public-domain state archive images with source attribution; other items may have restrictions or fees."
+      "notes": "Indexed PARES guidance permits reproduction and use of descriptive information and public-domain state archive images with source attribution; other items may have restrictions or fees. A01.1 direct_failed; no item clearance."
     },
     {
       "source_id": "S-000021",
@@ -727,7 +727,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content."
+      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content. A01.1 direct_failed; no item clearance."
     },
     {
       "source_id": "S-000024",
@@ -931,7 +931,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content."
+      "notes": "No source-specific permission established. Archive directory or bibliographic metadata does not grant rights to underlying content. A01.1 direct_failed; no item clearance."
     },
     {
       "source_id": "S-000032",
@@ -984,7 +984,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Selected aggregate factual observations only; no scan, text or complete table imported. Reproduces Boyd-Bowman 1976, p. 602."
+      "notes": "Selected aggregate factual observations only; no scan, text or complete table imported. Reproduces Boyd-Bowman 1976, p. 602. A01.1 prior_not_retested; no item clearance."
     },
     {
       "source_id": "S-000034",
@@ -1010,7 +1010,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Reports Boyd-Bowman cohort 4022 and rounded origin percentages; later city-level sentence contains inconsistent counts/percentages, excluded."
+      "notes": "Reports Boyd-Bowman cohort 4022 and rounded origin percentages; later city-level sentence contains inconsistent counts/percentages, excluded. A01.1 html_passages_read; no item clearance."
     },
     {
       "source_id": "S-000035",
@@ -1064,7 +1064,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Selected age-declaration sample not representative of all emigration; table 5 is restricted to three origins and birth decades 1540–90. Do not use as general shares."
+      "notes": "Selected age-declaration sample not representative of all emigration; table 5 is restricted to three origins and birth decades 1540–90. Do not use as general shares. A01.1 html_abstract_read; no item clearance."
     },
     {
       "source_id": "S-000037",
@@ -1090,16 +1090,16 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Alternate verified record for S-000006; publisher abstract describes ~55,000 documented emigrants to Indies with identified birthplace. This is not the separate HAHR paper."
+      "notes": "Alternate verified record for S-000006; publisher abstract describes ~55,000 documented emigrants to Indies with identified birthplace. This is not the separate HAHR paper. A01.1 publisher_extract_read; no item clearance."
     },
     {
       "source_id": "S-000038",
       "policy_id": null,
-      "reviewed_on": "2026-12-12",
+      "reviewed_on": "2026-12-13",
       "review_level": "limited_factual_observations",
       "status": "item_terms_unverified",
       "provider_policy_evidence": [],
-      "access_status": "indexed_passage_only",
+      "access_status": "pdf_selected_page_image_checked",
       "rights_holder": null,
       "license": null,
       "clearance": "none_item_specific",
@@ -1116,7 +1116,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Search-indexed passage explicitly cautions against comparing raw sample sizes across periods; original full paper and publication metadata remain to verify."
+      "notes": "Search-indexed passage explicitly cautions against comparing raw sample sizes across periods; original full paper and publication metadata remain to verify. A01.1 pdf_selected_page_image_checked; no item clearance."
     },
     {
       "source_id": "S-000039",
@@ -1194,7 +1194,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1 selected introductory passages; no item clearance. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read."
+      "notes": "Passage on 1786 division and Aguascalientes reassignment in October 1803; source for the later elite-migration dossier as well. A03.1 selected introductory passages; no item clearance. A03.2: Alternate HTML lines 107–130,137–149, printed pp.21–24,27–29. SciELO direct failed. Table 4 totals 179; prose states 178; table 10 malformed in HTML, not used. Original AGN padrones not read. A01.1 direct_failed_prior_html_retained; no item clearance."
     },
     {
       "source_id": "S-000042",
@@ -4767,6 +4767,208 @@
         "relicense_third_party_material"
       ],
       "notes": "Author attributes introduction of stills to Spaniards and quotes Arregui ca.1621; distinguishes fermentation and distillation and describes licensing. Excerpt of 1995 work, assertion not proof of exclusive European introduction, shares Arregui source chain. No original document inspected."
+    },
+    {
+      "source_id": "S-000182",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified item rights",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "15 localities, 10,664 directly studied secular households and 40,419 persons, mainly Granada and Jaén; 76.4% nuclear in reported 1752 comparison; confirm denominator before extraction. Loss of western Andalusian records, no ecclesiastical households in direct sample, over 55,000 combined with literature across different dates; no inference to whole region. Original registers and PDF images not inspected."
+    },
+    {
+      "source_id": "S-000183",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": "Publisher copyright notice, no reproduction clearance",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Named family reunification and destinations; p.43 prose dates Luis de Illescas letter 24 Dec 1564, footnote 14 dates 24 Sep 1564; preserve discrepancy. p.46 Ana de Esquivel aged 80, 1602 Guadalajara destination, 33 records explicitly Guadalajara; author reports 1,348 estate files vs 11,943 registered migrants, distinct populations not linked sample; no total local share. Original files not inspected."
+    },
+    {
+      "source_id": "S-000184",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified item rights",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Research corpus almost 34,000 fichas for 1509–1790, 20,957 identified 16th-century persons and 7,171 New Spain destinations; coverage and missing ages/occupations noted. Same investigator and overlapping corpus as S-000183, not independent counts. No full tables or primary files read."
+    },
+    {
+      "source_id": "S-000185",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified edition rights",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Edited letter excerpt read and 1596 license application reported; family separation, intermediaries, remittance, shared reading and administrative selection. Wife's precise origin not established by inspected passage; application not proof arrival. No original letter or full Otte edition."
+    },
+    {
+      "source_id": "S-000186",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passages_read",
+      "license": "Unverified edition rights",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Edited Juan López de Sande to Leonor de Haro, Triana April 1568, and Luis de Illescas to Catalina Gutiérrez, Jerez 24 Sep 1564; contrasts reunion letters with abandoned spouses' Inquisition evidence. Otte chain shared; not all letters Andalusian, no arrival or household outcomes proven."
+    },
+    {
+      "source_id": "S-000187",
+      "policy_id": "P03",
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/139374"
+      ],
+      "access_status": "indexed_direct_failed",
+      "license": "P03 conditional; no item clearance",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Describes resident of Seville, mother of Santiago de Esquivel (Guadalajara cathedral treasurer), destination Nueva Galicia. Item indexed as digitized, direct retrieval failed, no folio inspected, no proof actual departure or arrival. Indexed public-domain guidance not item clearance."
+    },
+    {
+      "source_id": "S-000188",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "pdf_text_read_image_failed",
+      "license": "Publisher copyright notice, no reuse clearance",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Córdoba and Jaén notarial evidence of widows managing minors' inheritance, legal constraints and qualitative selection; no original protocols or page images inspected, no rate extracted. Footer on one page inconsistent volume/year; title-page citation used."
+    },
+    {
+      "source_id": "S-000189",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [
+        "https://cehgr.es/index.php/cehgr/article/view/473"
+      ],
+      "access_status": "abstract_read",
+      "license": "CC BY-NC 4.0 per journal page",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Verify original item and edition-specific rights before reproduction or further extraction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Granada household structures, inheritance and neighborhood ties; abstract only, no numerical or substantive claim extracted; full PDF lead available."
     }
   ]
 }

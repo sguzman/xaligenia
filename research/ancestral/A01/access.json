@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A01",
+  "substep": "A01.1",
+  "routes": [
+    {
+      "source_id": "S-000006",
+      "scope": "A01-M",
+      "outcome": "direct_failed",
+      "url": "https://doi.org/10.2307/979988",
+      "locator": "DOI direct failed; same work as S-000037",
+      "note": "Publisher record verifies work identity; one work."
+    },
+    {
+      "source_id": "S-000018",
+      "scope": "A01-M",
+      "outcome": "direct_failed",
+      "url": "https://pares.cultura.gob.es/MovimientosMigratorios/staticContent.form?viewName=fuentes2",
+      "locator": "Direct retrieval failed",
+      "note": "Prior overview retained, no original item."
+    },
+    {
+      "source_id": "S-000020",
+      "scope": "A01-M",
+      "outcome": "direct_failed",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/151729",
+      "locator": "Direct retrieval failed",
+      "note": "1668 manifest not read or counted."
+    },
+    {
+      "source_id": "S-000023",
+      "scope": "A01-M",
+      "outcome": "direct_failed",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/bnd/644/w3-article-64242.html",
+      "locator": "Direct retrieval failed",
+      "note": "Otte edition excerpts in S-000183/185/186, no full edition."
+    },
+    {
+      "source_id": "S-000031",
+      "scope": "A01-M",
+      "outcome": "direct_failed",
+      "url": "https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/view/610/0",
+      "locator": "Direct retrieval failed",
+      "note": "Prior metadata retained."
+    },
+    {
+      "source_id": "S-000033",
+      "scope": "A01-M",
+      "outcome": "prior_not_retested",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/78/02/2020717802/2020717802.pdf#page=70",
+      "locator": "Prior G03 p.56 table 1.2",
+      "note": "Prior image review retained, derivative Boyd-Bowman; no new PDF analysis."
+    },
+    {
+      "source_id": "S-000034",
+      "scope": "A01-M",
+      "outcome": "html_passages_read",
+      "url": "https://www.elem.mx/estgrp/datos/290",
+      "locator": "HTML 53–62",
+      "note": "1520–1539 New Spain cohort and rounded shares derived from Boyd-Bowman; city counts inconsistent; no fresh figures adopted; linguistic inference not ancestry."
+    },
+    {
+      "source_id": "S-000036",
+      "scope": "A01-M",
+      "outcome": "html_abstract_read",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ehr.13279",
+      "locator": "HTML 15–29,67–98",
+      "note": "Age-heaping proxy, correction concerns affiliation per publisher; no table freshly extracted."
+    },
+    {
+      "source_id": "S-000037",
+      "scope": "A01-M",
+      "outcome": "publisher_extract_read",
+      "url": "https://www.cambridge.org/core/journals/americas/article/abs/patterns-of-spanish-emigration-to-the-indies-15791600/322796A84449097FE05B1C0C40B3820F",
+      "locator": "HTML 424–469",
+      "note": "1976 pp.78–95 DOI matches S-000006; 55k approximate corpus all Indies not this interval or Jalisco."
+    },
+    {
+      "source_id": "S-000038",
+      "scope": "A01-M",
+      "outcome": "pdf_selected_page_image_checked",
+      "url": "https://www.corchado.org/upr/patterns_spanish.pdf",
+      "locator": "PDF index 0, opening page note 2",
+      "note": "Image confirms distinct HAHR 56(4) article, exact five statistical analyses total 54,881 and additional late identifications excluded; same underlying index as S-000037, not independent."
+    },
+    {
+      "source_id": "S-000041",
+      "scope": "A01-J",
+      "outcome": "direct_failed_prior_html_retained",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232020000100003&script=sci_arttext_plus&tlng=es",
+      "locator": "Direct failed; prior A03 pp.21–24,27–29",
+      "note": "Prior alternate passage retained; 178/179 inconsistency and elite scope; no new count."
+    },
+    {
+      "source_id": "S-000182",
+      "scope": "A01-O",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/44057037/Bajo_el_mismo_techo_Los_hogares_en_Andaluc%C3%ADa_a_finales_del_Antiguo_R%C3%A9gimen",
+      "locator": "pp.133–137; HTML 25–37,45–53",
+      "note": "15 localities, 10,664 directly studied secular households and 40,419 persons, mainly Granada and Jaén; 76.4% nuclear in reported 1752 comparison; confirm denominator before extraction. Loss of western Andalusian records, no ecclesiastical households in direct sample, over 55,000 combined with literature across different dates; no inference to whole region. Original registers and PDF images not inspected."
+    },
+    {
+      "source_id": "S-000183",
+      "scope": "A01-M/A01-J",
+      "outcome": "pdf_selected_pages_image_checked",
+      "url": "https://www.uco.es/aaf/garcia-abasolo/files/5b2ba.pdf",
+      "locator": "PDF indices 26,29; printed pp.43,46; parsed lines 416–428,453–460",
+      "note": "Named family reunification and destinations; p.43 prose dates Luis de Illescas letter 24 Dec 1564, footnote 14 dates 24 Sep 1564; preserve discrepancy. p.46 Ana de Esquivel aged 80, 1602 Guadalajara destination, 33 records explicitly Guadalajara; author reports 1,348 estate files vs 11,943 registered migrants, distinct populations not linked sample; no total local share. Original files not inspected."
+    },
+    {
+      "source_id": "S-000184",
+      "scope": "A01-M",
+      "outcome": "html_passages_read",
+      "url": "https://www2.ual.es/ideimand/emigracion-andaluza-a-indias-en-el-siglo-xvi/",
+      "locator": "HTML 55–75",
+      "note": "Research corpus almost 34,000 fichas for 1509–1790, 20,957 identified 16th-century persons and 7,171 New Spain destinations; coverage and missing ages/occupations noted. Same investigator and overlapping corpus as S-000183, not independent counts. No full tables or primary files read."
+    },
+    {
+      "source_id": "S-000185",
+      "scope": "A01-M",
+      "outcome": "html_passages_read",
+      "url": "https://www2.ual.es/ideimand/cartas-de-emigrantes-en-el-mundo-atlantico/",
+      "locator": "HTML 45–70; letter Juan Cabeza de Vaca to Elvira de Cantalejos, Mexico City 1594; Otte 1988 edition",
+      "note": "Edited letter excerpt read and 1596 license application reported; family separation, intermediaries, remittance, shared reading and administrative selection. Wife's precise origin not established by inspected passage; application not proof arrival. No original letter or full Otte edition."
+    },
+    {
+      "source_id": "S-000186",
+      "scope": "A01-M",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/110007873/Encuentros_y_desencuentros_entre_el_Nuevo_y_el_Viejo_Mundo_en_cartas_de_particulares_del_siglo_XVI_una_lectura_dial%C3%B3gica",
+      "locator": "HTML 81–87,105–114; printed pp.91–93; Otte 1996 letters 11,19,23",
+      "note": "Edited Juan López de Sande to Leonor de Haro, Triana April 1568, and Luis de Illescas to Catalina Gutiérrez, Jerez 24 Sep 1564; contrasts reunion letters with abandoned spouses' Inquisition evidence. Otte chain shared; not all letters Andalusian, no arrival or household outcomes proven."
+    },
+    {
+      "source_id": "S-000187",
+      "scope": "A01-M/A01-J",
+      "outcome": "indexed_direct_failed",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/139374",
+      "locator": "PARES indexed description and signature from associated authority search",
+      "note": "Describes resident of Seville, mother of Santiago de Esquivel (Guadalajara cathedral treasurer), destination Nueva Galicia. Item indexed as digitized, direct retrieval failed, no folio inspected, no proof actual departure or arrival. Indexed public-domain guidance not item clearance."
+    },
+    {
+      "source_id": "S-000188",
+      "scope": "A01-O",
+      "outcome": "pdf_text_read_image_failed",
+      "url": "https://revistas.uma.es/index.php/baetica/article/download/9548/12591",
+      "locator": "pp.125–126; parsed lines 69–95; screenshot attempt PDF index 17 failed",
+      "note": "Córdoba and Jaén notarial evidence of widows managing minors' inheritance, legal constraints and qualitative selection; no original protocols or page images inspected, no rate extracted. Footer on one page inconsistent volume/year; title-page citation used."
+    },
+    {
+      "source_id": "S-000189",
+      "scope": "A01-O",
+      "outcome": "abstract_read",
+      "url": "https://cehgr.es/index.php/cehgr/article/view/473",
+      "locator": "HTML 26–37,48–51,77–81",
+      "note": "Granada household structures, inheritance and neighborhood ties; abstract only, no numerical or substantive claim extracted; full PDF lead available."
+    }
+  ],
+  "search_log": [
+    {
+      "scope": "A01-O",
+      "queries": [
+        "Andalucía siglo XVIII hogares familia estructura hogar Cádiz Granada Jaén historia familia Andalucía catastro Ensenada estudio",
+        "Andalucía familia matrimonio siglo XVI XVII Sevilla hogares dote historia emigración Nueva España cartas emigrantes Andalucía Otte Guadalajara"
+      ],
+      "outcome": "Eastern household sample and Córdoba/Jaén guardianship cases available; western dowry article direct failed; Granada abstract lead."
+    },
+    {
+      "scope": "A01-M/A01-J",
+      "queries": [
+        "cartas emigrantes Indias Andalucía Nueva España Sevilla Guadalajara siglo XVI carta esposa emigrante Otte transcripción",
+        "andaluces Nueva Galicia Guadalajara siglo XVI XVII pobladores origen Andalucía estudio emigración",
+        "PARES Ana de Esquivel Guadalajara 1602 pasajeros"
+      ],
+      "outcome": "García-Abásolo chapter, synthesis and edited letters accessed; item-level 1602 PARES lead direct failed. Destination-side evidence remains mediated."
+    }
+  ],
+  "independence_notes": [
+    "S-000006/037 same DOI; S-000038 distinct article but same index; S-000033/034 derivative.",
+    "S-000183/184 overlapping author/corpus. S-000185/186 and letter quotations in S-000183 share Otte edition chain.",
+    "S-000182 combines new data with published and unpublished studies; do not double count S-000189 where overlap; no matched household sample."
+  ],
+  "gaps": [
+    "Original Ana license and local arrival evidence unavailable; no manuscript or original passenger record inspected.",
+    "Western Andalusia and early period undercovered; dowry lead direct failed.",
+    "Direct Jalisco residence/household records for named Andalusian immigrants and matched transmission bridge missing.",
+    "Illescas letter date discrepancy December versus September retained; no silent reconciliation."
+  ],
+  "read_counts": {
+    "new_sources": 8,
+    "new_readable_works": 6,
+    "new_abstract_or_index_leads": 2,
+    "reused_routes": 11,
+    "pdf_page_images_checked": 3,
+    "pdf_image_attempt_failed": 1,
+    "original_historical_manuscripts_inspected": 0,
+    "edited_letter_passages_read": true,
+    "claims_allocated": 0
+  },
+  "next": "A01.2 bounded extraction from C-000124; distinguish source-side households, migration, local destination evidence, and prior claim reuse."
+}
