@@ -2698,6 +2698,82 @@
       "rights_status": "G08_limited_facts_only",
       "notes": "HTML abstract and contents read, lines 64–99. Full chapter explicitly not accessible. Same book as S-000113; not independent evidence.",
       "claim_extraction_status": "method_context"
+    },
+    {
+      "id": "S-000115",
+      "citation": "BPEJ, Real Audiencia, Ramo Civil, collection 111",
+      "url": "https://virtual.bpej.udg.mx/coleccion/111",
+      "source_type": "finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "catalog_item_metadata_read",
+      "access_basis": "Direct public HTML catalog and record descriptions; no manuscript scans inspected",
+      "campaigns": [
+        "R01",
+        "R02",
+        "R03",
+        "G06"
+      ],
+      "rights_status": "R01_metadata_only",
+      "allowed_uses": "Limited bibliographic facts and links only",
+      "notes": "Initial displayed records; no search form submitted or bulk collection retrieved. Detail panels expose metadata, file formats and counts but no accessible scan link in retrieved text.",
+      "claim_extraction_status": "catalog_metadata_only"
+    },
+    {
+      "id": "S-000116",
+      "citation": "BPEJ, Real Audiencia, Ramo Criminal, collection 112",
+      "url": "https://virtual.bpej.udg.mx/coleccion/112",
+      "source_type": "finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "catalog_item_metadata_read",
+      "access_basis": "Direct public HTML catalog and record descriptions; no manuscript scans inspected",
+      "campaigns": [
+        "R01",
+        "R02",
+        "R03",
+        "G06"
+      ],
+      "rights_status": "R01_metadata_only",
+      "allowed_uses": "Limited bibliographic facts and links only",
+      "notes": "Initial displayed records; no search form submitted or bulk collection retrieved. Detail panels expose metadata, file formats and counts but no accessible scan link in retrieved text.",
+      "claim_extraction_status": "catalog_metadata_only"
+    },
+    {
+      "id": "S-000117",
+      "citation": "BPEJ, Real Audiencia, Ramo Fiscal, collection 113",
+      "url": "https://virtual.bpej.udg.mx/coleccion/113",
+      "source_type": "finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "catalog_item_metadata_read",
+      "access_basis": "Direct public HTML catalog and record descriptions; no manuscript scans inspected",
+      "campaigns": [
+        "R01",
+        "R02",
+        "R03",
+        "G06"
+      ],
+      "rights_status": "R01_metadata_only",
+      "allowed_uses": "Limited bibliographic facts and links only",
+      "notes": "Initial displayed records; no search form submitted or bulk collection retrieved. Detail panels expose metadata, file formats and counts but no accessible scan link in retrieved text.",
+      "claim_extraction_status": "catalog_metadata_only"
+    },
+    {
+      "id": "S-000118",
+      "citation": "BPEJ, Real Audiencia, Ramo Bienes Difuntos, collection 114",
+      "url": "https://virtual.bpej.udg.mx/coleccion/114",
+      "source_type": "finding_aid",
+      "access_date": "2026-12-12",
+      "access_status": "catalog_item_metadata_read",
+      "access_basis": "Direct public HTML catalog and record descriptions; no manuscript scans inspected",
+      "campaigns": [
+        "R01",
+        "R02",
+        "R03",
+        "G06"
+      ],
+      "rights_status": "R01_metadata_only",
+      "allowed_uses": "Limited bibliographic facts and links only",
+      "notes": "Initial displayed records; no search form submitted or bulk collection retrieved. Detail panels expose metadata, file formats and counts but no accessible scan link in retrieved text.",
+      "claim_extraction_status": "catalog_metadata_only"
     }
   ]
 }

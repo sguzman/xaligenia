@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "scope": "R01.1 bounded first-page archival access test and selected edition access",
+  "routes": [
+    {
+      "source_id": "S-000069",
+      "url": "https://bpej.udg.mx/node/267",
+      "outcome": "success",
+      "method": "Opened inventory and followed all four catalog links. Each collection returned public HTML; no scan links exposed in text view. Search forms visible but not submitted."
+    },
+    {
+      "source_id": "S-000077",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+      "outcome": "edited_primary_text_accessible",
+      "method": "Journal landing page → HTML viewer → iframe; prior URL failed. Read lines 198–361 and notes 19–25. No original image or modern translation copied. Article default CC BY-NC 4.0."
+    },
+    {
+      "source_id": "S-000070",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+      "outcome": "published_article_accessible",
+      "method": "Landing → PDF viewer → download. Read selected parsed passages pp.16–18,24–25; screenshot p.25 verified. Original records not inspected. No direct FamilySearch access."
+    },
+    {
+      "source_id": "S-000072",
+      "url": "https://signoshistoricos.izt.uam.mx/index.php/historicos/article/view/524",
+      "outcome": "abstract_and_archive_bibliography_accessible",
+      "method": "SciELO direct retrieval failed; found publisher alternate. Analco/Mexicaltzingo original map not inspected."
+    },
+    {
+      "source_id": "S-000010",
+      "url": "https://archivomunicipal.guadalajara.gob.mx/",
+      "outcome": "direct_retrieval_failed",
+      "method": "Attempted public landing page; tool could not retrieve. No claim site generally offline."
+    },
+    {
+      "source_id": "S-000012",
+      "url": "https://sic.gob.mx/ficha.php?table=archivo&table_id=535",
+      "outcome": "directory_accessible_only",
+      "method": "Government directory gives in-person request and delivery hours; no digitized notarial records exposed there."
+    }
+  ],
+  "records": [
+    {
+      "id": "AR01",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 4
+      },
+      "year": 1693,
+      "folios": 7,
+      "place": "Guadalajara",
+      "description": "Dispute over sleeves commissioned by María de Heredia.",
+      "dimension_ids": [
+        "D10",
+        "D07"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR02",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 8
+      },
+      "year": 1697,
+      "folios": 6,
+      "place": "Guadalajara; parties associated with Tequila and Amatitán",
+      "description": "Money dispute involving Ana María of Amatitán.",
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR03",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 9
+      },
+      "year": 1659,
+      "folios": 7,
+      "place": "Guadalajara",
+      "description": "Approval of estate inventory of Gabriel Ramón de Torres.",
+      "dimension_ids": [
+        "D01",
+        "D04"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR04",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 11
+      },
+      "year": 1665,
+      "folios": 9,
+      "place": "Guadalajara",
+      "description": "Claim for assets held by María de Sanabria following Agustina de Salazar's death.",
+      "dimension_ids": [
+        "D01",
+        "D04"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR05",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 13
+      },
+      "year": 1647,
+      "folios": 5,
+      "place": "Guadalajara",
+      "description": "Merchant Antonio Francisco Colín requests inventory.",
+      "dimension_ids": [
+        "D01",
+        "D07"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR06",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 14
+      },
+      "year": 1690,
+      "folios": 41,
+      "place": "Guadalajara",
+      "description": "Will and estate inventory of Juan Lasso de la Vega.",
+      "dimension_ids": [
+        "D01",
+        "D04",
+        "D12"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR07",
+      "source_id": "S-000116",
+      "locator": {
+        "box": 1,
+        "expediente": 2
+      },
+      "year": 1692,
+      "folios": 5,
+      "place": "Guadalajara",
+      "description": "Merchandise dispute involving a priest and muleteer.",
+      "dimension_ids": [
+        "D07",
+        "D08"
+      ],
+      "scope": "core_period",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR08",
+      "source_id": "S-000115",
+      "locator": {
+        "box": 1,
+        "expediente": 9
+      },
+      "year": 1593,
+      "folios": 86,
+      "place": "Oconagua",
+      "description": "Petition for a priest; catalog notes Indigenous-language material.",
+      "dimension_ids": [
+        "D06",
+        "D09"
+      ],
+      "scope": "earlier_context_not_core_sample",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR09",
+      "source_id": "S-000115",
+      "locator": {
+        "box": 1,
+        "expediente": 13
+      },
+      "year": 1586,
+      "folios": 16,
+      "place": "Tala",
+      "description": "Complaint over livestock damage to crops, spanning 1586–1590.",
+      "dimension_ids": [
+        "D02",
+        "D07",
+        "D08"
+      ],
+      "scope": "earlier_context_not_core_sample",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR10",
+      "source_id": "S-000115",
+      "locator": {
+        "box": 1,
+        "expediente": 7
+      },
+      "year": 1575,
+      "folios": 5,
+      "place": "Amatitán",
+      "description": "Crop damage dispute spanning 1575–1578.",
+      "dimension_ids": [
+        "D02",
+        "D07"
+      ],
+      "scope": "earlier_context_not_core_sample",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    },
+    {
+      "id": "AR11",
+      "source_id": "S-000115",
+      "locator": {
+        "box": 1,
+        "expediente": 11
+      },
+      "year": 1579,
+      "folios": 62,
+      "place": "Nochistlán / Juchipila",
+      "description": "Administrative justice file, 1579–1580, including Indigenous-language texts.",
+      "dimension_ids": [
+        "D08",
+        "D09"
+      ],
+      "scope": "earlier_context_not_core_sample",
+      "access": "catalog_description_only",
+      "original_inspected": false,
+      "rights": "no_item_clearance"
+    }
+  ],
+  "edition_routes": [
+    {
+      "id": "ED01",
+      "source_id": "S-000077",
+      "locator": "HTML section Carta al gobernador de parte de los pobladores de Sayula, numbered manuscript lines 1–25; note 25",
+      "custody": "Archivo del Arzobispado de Guadalajara (AAG), documentos en náhuatl; no exact shelfmark provided in article note",
+      "date": "undated, editors assign first half of 17th century",
+      "access": "edited_primary_transcription_inspected",
+      "language": "Nahuatl; editors' Spanish translation and normalized text available",
+      "rights": "article NC; original factual notes only, no reproduction clearance",
+      "limitations": "Only petitioners' account; named recipient inferred, testament and result not found by editors. No original image compared."
+    },
+    {
+      "id": "ED02",
+      "source_id": "S-000070",
+      "locator": "pp. 16–17, section La documentación procedente de las cofradías",
+      "custody": "Archivo Histórico de la Arquidiócesis de Guadalajara",
+      "date": "1672–1683",
+      "access": "secondary_description_of_primary_collection",
+      "language": "predominantly Nahuatl",
+      "rights": "no item clearance; FamilySearch copy excluded",
+      "limitations": "Editors describe approx. 172 folios, incomplete annual sequence; no original inspected."
+    },
+    {
+      "id": "ED03",
+      "source_id": "S-000070",
+      "locator": "p.25 note 21; Sagrario Metropolitano, Libro de Defunciones 1641–1730, fol.97r–v, visit 11 Feb 1683",
+      "custody": "Archivo de la Parroquia del Sagrario Metropolitano de Guadalajara",
+      "date": "1683-02-11",
+      "access": "published_excerpt_inspected_via_scholarship",
+      "language": "Spanish",
+      "rights": "article NC; original custody route only; no direct FamilySearch use",
+      "limitations": "Screenshot verified printed article page, not original manuscript; excerpt not full decree. Authors consulted digitized microfilm via FamilySearch."
+    }
+  ],
+  "original_archival_scans_inspected": 0,
+  "edited_primary_texts_inspected": 1,
+  "primary_excerpt_via_scholarship": 1
+}

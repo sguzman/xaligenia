@@ -3101,6 +3101,90 @@
         "relicense_third_party_material"
       ],
       "notes": "HTML abstract and contents read, lines 64–99. Full chapter explicitly not accessible. Same book as S-000113; not independent evidence."
+    },
+    {
+      "source_id": "S-000115",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "catalog_metadata",
+      "status": "item_terms_unverified",
+      "access_status": "catalog_item_metadata_read",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Check documented public scan access and rights; no login, bypass, bulk extraction, or reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
+    },
+    {
+      "source_id": "S-000116",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "catalog_metadata",
+      "status": "item_terms_unverified",
+      "access_status": "catalog_item_metadata_read",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Check documented public scan access and rights; no login, bypass, bulk extraction, or reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
+    },
+    {
+      "source_id": "S-000117",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "catalog_metadata",
+      "status": "item_terms_unverified",
+      "access_status": "catalog_item_metadata_read",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Check documented public scan access and rights; no login, bypass, bulk extraction, or reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
+    },
+    {
+      "source_id": "S-000118",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "catalog_metadata",
+      "status": "item_terms_unverified",
+      "access_status": "catalog_item_metadata_read",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata"
+      ],
+      "conditional_next": "Check documented public scan access and rights; no login, bypass, bulk extraction, or reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ]
     }
   ]
 }
