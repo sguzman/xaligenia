@@ -24,3 +24,7 @@
 - R03-C/R03-S, S-000136: Test trans-Pacific technology transfer rather than equating technique with ancestry; route and continuity unverified; substantive article reading pending.
 
 No original manuscript or map inspected; no item clearance. Autlán and coastal Nayarit domestic evidence weak. Avoid direct archival claims from secondary references. Preserve R01 Sayula claims rather than duplicate them. R03.2 starts at C-000043, with separate locality/time coverage and explicit gaps. No unified F03 folkway assumed. No new campaign IDs, purchases or outreach.
+
+## R03.2 — Evidence extraction
+
+See [claim ledger](claims.json), [separate locality coverage](coverage.csv), and [evidence notes](evidence-notes.md). Twenty new claims and three reused Sayula claims; no primary originals or item clearance. R03.3 next.

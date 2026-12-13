@@ -1,0 +1,1422 @@
+{
+  "schema_version": 1,
+  "campaign": "R03",
+  "substep": "R03.2",
+  "as_of": "2026-12-13",
+  "sources": {
+    "S-000090": {
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+      "author": "Ramón Goyas Mejía",
+      "genre": "agrarian history",
+      "cluster": "Goyas-Tequila-Amatitan",
+      "access": "secondary_passage",
+      "note": "Printed pp.50,54,58 image rechecked on 2026-12-13; no archive originals."
+    },
+    "S-000131": {
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+      "author": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+      "genre": "agrarian history with archival and testimonial evidence",
+      "cluster": "Navarro-Goyas-Ameca",
+      "access": "secondary_passage",
+      "note": "HTML lines 46–64,90–108,153–166 rechecked."
+    },
+    "S-000132": {
+      "url": "https://www.academia.edu/39751420/Normatividad_y_conflicto_La_propiedad_de_la_tierra_en_los_pueblos_de_indios_de_la_Alcald%C3%ADa_Mayor_de_Sayula_a_fines_del_siglo_XVIII",
+      "author": "Ramón Goyas Mejía",
+      "genre": "colonial land-law history",
+      "cluster": "Goyas-Sayula-land",
+      "access": "secondary_passage",
+      "note": "Publisher PDF retry failed; alternate HTML text lines 99–159 read; prior R03.1 p.147 image check retained. Same work, not new source ID."
+    },
+    "S-000133": {
+      "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+      "author": "Ramón Goyas Mejía",
+      "genre": "historical geography and demographic history",
+      "cluster": "Goyas-Purificacion",
+      "access": "secondary_passage",
+      "note": "Publisher HTML retry failed; alternate HTML text lines 77–90,109–113,135–142 read. No map or original manuscript."
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000043",
+      "claim_type": "observed_practice",
+      "statement": "The historian reports communal use of Tizaticatca for confraternity livestock and seasonal maize, and a land concession in 1706.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Tizaticatca, Tequila",
+        "date_range": "1706",
+        "actors": "Indigenous corporate community",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D06",
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.50 n.3",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Original land file unread; recognition not proof of uninterrupted possession."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000044",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study links land disputes to distillers' demand for timber and fuel.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Tequila",
+        "date_range": "18th century",
+        "actors": "community and estate owners",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.50 nn.2–3",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Attributed economic explanation, not independently established causation."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000045",
+      "claim_type": "observed_practice",
+      "statement": "The study reports a predominantly agave-oriented estate normally employing 200–300 workers, chiefly local residents.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "San José del Refugio, Amatitán",
+        "date_range": "early 20th century",
+        "actors": "estate workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.54 n.20",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Reported approximate range, not a census or employment trend."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000046",
+      "claim_type": "observed_practice",
+      "statement": "The historian describes varied occupations beyond agricultural labor, including barrel makers, transport workers, musicians and craftspeople.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Amatitán",
+        "date_range": "early 20th century",
+        "actors": "town workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.54 n.21",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Occupational list not a distribution or measure of leisure."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000047",
+      "claim_type": "attributed_perception",
+      "statement": "Applicants used an Indigenous self-designation when asserting claims to ejidal land.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Amatitán and Tequila",
+        "date_range": "postrevolutionary agrarian petitions",
+        "actors": "land applicants",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D08",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.58",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Documentary self-positioning in a legal dispute; not ancestry, private identity or all residents."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000048",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Goyas distinguishes allegations of dispossession from documentary evidence of successive purchases; he also recognizes violent dispossession.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Amatitán and Tequila",
+        "date_range": "19th century through agrarian reform",
+        "actors": "land claimants and landowners",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D08",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.58",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Deeds do not establish voluntary or fair transactions; original documents uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000049",
+      "claim_type": "observed_practice",
+      "statement": "The study describes division of estate holdings among heirs after the owner's death and later sales and debt arrangements.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "El Cabezón and associated estates",
+        "date_range": "1886 onward",
+        "actors": "Cañedo family",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 51–56, section La concentración y desconcentración de la tierra",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Elite family case; no general inheritance rule or original wills checked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000050",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Agrarian records discussed by the authors describe temporary migration among estates according to production needs.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Ameca valley",
+        "date_range": "early 20th century",
+        "actors": "temporary agricultural workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 94–96",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "No measured frequency or representative worker trajectory."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000051",
+      "claim_type": "observed_practice",
+      "statement": "Residents applied for land on 20 October 1935; the agrarian commission opened a case on 28 October.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "El Cabezón, Ameca",
+        "date_range": "1935",
+        "actors": "land applicants",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 153–159",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Petition and file initiation, not grant or effective possession."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000052",
+      "claim_type": "observed_practice",
+      "statement": "The authors describe a diversified crop economy and workers operating as day laborers, resident estate laborers or cultivators of small plots.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "El Cabezón, Ameca",
+        "date_range": "1930s",
+        "actors": "rural workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 154–158",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Crop production is not household diet or income distribution."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000053",
+      "claim_type": "attributed_perception",
+      "statement": "Petitioners alleged that sales of maize outside the locality caused scarcity and forced residents of San Antonio Matute to subsist on beans and greens.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Ameca and San Antonio Matute",
+        "date_range": "1919 petition referring to 1918",
+        "actors": "petitioners",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D02",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 163–166",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Attributed allegation, not independently verified famine, diet or trade balance."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000054",
+      "claim_type": "prescribed_norm",
+      "statement": "Goyas distinguishes the 1,200-vara-sided square recognized under Mexico's jurisdiction from the square-league entitlement associated with Nueva Galicia.",
+      "scope": {
+        "scope_id": "R03-S",
+        "place": "Sayula jurisdiction",
+        "date_range": "1687–18th century",
+        "actors": "colonial authorities and Indigenous corporations",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000132",
+          "locator": "section Entre las 1,200 varas y la legua cuadrada; alternate HTML lines 99–115",
+          "url": "https://www.academia.edu/39751420/Normatividad_y_conflicto_La_propiedad_de_la_tierra_en_los_pueblos_de_indios_de_la_Alcald%C3%ADa_Mayor_de_Sayula_a_fines_del_siglo_XVIII",
+          "access_level": "secondary_passage",
+          "genre": "colonial land-law history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Sayula-land",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Legal norms reported by scholar, not actual land allocations; avoid unverified area conversions."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000055",
+      "claim_type": "attributed_perception",
+      "statement": "A land dispute involved competing interpretations of the smaller entitlement and Indigenous priority in purchasing additional land.",
+      "scope": {
+        "scope_id": "R03-S",
+        "place": "Teocuitatlán",
+        "date_range": "1761",
+        "actors": "estate owner and Indigenous legal defender",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D08",
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000132",
+          "locator": "alternate HTML lines 126–127; AIPJ Tierras y aguas 2nd collection vol.238 exp.9",
+          "url": "https://www.academia.edu/39751420/Normatividad_y_conflicto_La_propiedad_de_la_tierra_en_los_pueblos_de_indios_de_la_Alcald%C3%ADa_Mayor_de_Sayula_a_fines_del_siglo_XVIII",
+          "access_level": "secondary_passage",
+          "genre": "colonial land-law history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Sayula-land",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Arguments attributed to parties, not a final ruling."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000056",
+      "claim_type": "prescribed_norm",
+      "statement": "The author reports a viceregal instruction to measure and deliver the smaller legal allotment following a restitution request.",
+      "scope": {
+        "scope_id": "R03-S",
+        "place": "San Miguel Cocula",
+        "date_range": "1703",
+        "actors": "Indigenous petitioners and viceroy",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000132",
+          "locator": "alternate HTML lines 143–150",
+          "url": "https://www.academia.edu/39751420/Normatividad_y_conflicto_La_propiedad_de_la_tierra_en_los_pueblos_de_indios_de_la_Alcald%C3%ADa_Mayor_de_Sayula_a_fines_del_siglo_XVIII",
+          "access_level": "secondary_passage",
+          "genre": "colonial land-law history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Sayula-land",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Instruction not proof of survey or transfer; historic jurisdiction distinct from present geographic classification."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000057",
+      "claim_type": "observed_practice",
+      "statement": "The cited 1585 description identifies Apozolco as a salt-producing community.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Apozolco, Purificación jurisdiction",
+        "date_range": "1585",
+        "actors": "Indigenous salt workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 79–85",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Earlier contextual evidence; not identical with the valleys' Amatitán; no extraction volume adopted."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000058",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Goyas identifies salt tribute and explicitly states that evidence has not established excessive salt work as the cause of settlement disappearance.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "south coast of Nueva Galicia",
+        "date_range": "colonial period",
+        "actors": "Indigenous tribute communities",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 84–85",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Negative finding in this study; neither proves nor rules out contribution of labor exploitation."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000059",
+      "claim_type": "demographic_observation",
+      "statement": "The cited census records 13 dwellings and 11 tributaries, with Nahuatl identified as the community language.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "San Juan Cacoma",
+        "date_range": "1629",
+        "actors": "enumerated residents and tributaries",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D01",
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 109–113, n.22; ARAG Civil box 12 exp.21",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Dwellings and tributaries are different units, not total people or speakers; original census unread."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000060",
+      "claim_type": "demographic_observation",
+      "statement": "The historian reports five baptisms in the cited interval.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "San Juan Cacoma",
+        "date_range": "1623–1629",
+        "actors": "recorded baptisms",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D06"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 109–113, n.22",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Not a birth rate; completeness and denominator unknown."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000061",
+      "claim_type": "observed_practice",
+      "statement": "A later description records church ruins and surviving fruit trees and roses on abandoned plots.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "San Juan Cacoma",
+        "date_range": "1777",
+        "actors": "abandoned settlement",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D01",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 111–113",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Survival of vegetation is not evidence of continuous occupation; disappearance date unknown."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000062",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study describes provisioning from Guadalajara and a salt road linking the Talpa mountains to Tomatlán and coastal localities.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Tomatlán and coastal salt works",
+        "date_range": "18th century",
+        "actors": "salt workers and supply networks",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 135–139, n.31",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "limitations": [
+        "Map and records uninspected; seasonal labor analogy with Colima and Michoacán not adopted as local fact."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    }
+  ],
+  "reused_claims": [
+    {
+      "id": "C-000001",
+      "scope_id": "R03-S",
+      "origin": "research/regions/R01/claims.json",
+      "reason": "Same Sayula petition; no duplicate extraction"
+    },
+    {
+      "id": "C-000002",
+      "scope_id": "R03-S",
+      "origin": "research/regions/R01/claims.json",
+      "reason": "Same Sayula petition; no duplicate extraction"
+    },
+    {
+      "id": "C-000003",
+      "scope_id": "R03-S",
+      "origin": "research/regions/R01/claims.json",
+      "reason": "Same Sayula petition; no duplicate extraction"
+    }
+  ],
+  "coverage": [
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000053"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000049"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000043"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000043",
+        "C-000044",
+        "C-000045",
+        "C-000046",
+        "C-000048",
+        "C-000049",
+        "C-000050",
+        "C-000052"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000043",
+        "C-000047",
+        "C-000048",
+        "C-000051",
+        "C-000053"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000046"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000047"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-V",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000044",
+        "C-000048",
+        "C-000050"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000002"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000002"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000002"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000055"
+      ],
+      "reused_claim_ids": [
+        "C-000002"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000054",
+        "C-000055",
+        "C-000056"
+      ],
+      "reused_claim_ids": [
+        "C-000001",
+        "C-000003"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000001"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [],
+      "reused_claim_ids": [
+        "C-000003"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-S",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000059",
+        "C-000061"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000060"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000057",
+        "C-000058",
+        "C-000062"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [
+        "S-000136"
+      ],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000059"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No substantive claim extracted in this tranche."
+    },
+    {
+      "scope_id": "R03-C",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000058",
+        "C-000061",
+        "C-000062"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [
+        "S-000136"
+      ],
+      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+    }
+  ],
+  "source_independence_note": "Four works, all Goyas-authored or coauthored. Distinct archive contexts do not establish independent author corroboration. Alternate HTML manifestations are not independent works.",
+  "primary_manuscripts_inspected": 0,
+  "rights": "Original limited factual observations only; no third-party text, images or files copied.",
+  "access_limits": "Publisher routes S-000132 and S-000133 failed on recheck; alternate HTML text read; S-000090 three printed page images checked. Raicilla abstract not promoted."
+}
