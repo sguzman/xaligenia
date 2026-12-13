@@ -28,3 +28,7 @@ No original manuscript or map inspected; no item clearance. Autlán and coastal 
 ## R03.2 — Evidence extraction
 
 See [claim ledger](claims.json), [separate locality coverage](coverage.csv), and [evidence notes](evidence-notes.md). Twenty new claims and three reused Sayula claims; no primary originals or item clearance. R03.3 next.
+
+## R03.3 — Comparative checks
+
+See [counterevidence](counterevidence.md) and [structured log](counterevidence.json). Six new claim records, seven checks. Technology origin unresolved; external archaeological evidence excluded from local core coverage. R03.4 next.

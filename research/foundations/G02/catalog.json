@@ -2125,7 +2125,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Conclusion and archive list lines 344–358; first stage lasted at least 14 years according to author; three file numbers and 1930 map lead.",
+      "notes": "Conclusion and archive list lines 344–358; first stage lasted at least 14 years according to author; three file numbers and 1930 map lead. HTML lines 132–161,183,331–333 inspected; author cites Navarro and Goyas and provides separate local archive discussion.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -3141,10 +3141,10 @@
       "id": "S-000136",
       "citation": "Ana G. Valenzuela Zapata, Aristarco Regalado Pinedo and Michiko Mizoguchi, Influencia asiática en la producción de mezcal en la costa de Jalisco. El caso de la raicilla, México y la Cuenca del Pacífico 11(33), 91–116 (2008 issue; portal 2015)",
       "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/view/317",
-      "access_status": "abstract_read",
+      "access_status": "pdf_selected_pages_image_checked",
       "license": "CC BY-NC (journal landing page)",
       "scope": "R03-C/R03-S",
-      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317.",
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected.",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
       "access_basis": "R03.1 targeted searches and selected direct retrieval",
@@ -3155,7 +3155,83 @@
       ],
       "rights_status": "R03_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "claim_extraction_status": "pending_R03.2"
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000137",
+      "citation": "Daniel Zizumbo-Villarreal and Patricia Colunga-GarcíaMarín, Early coconut distillation and the origins of mezcal and tequila spirits in west-central Mexico, Genetic Resources and Crop Evolution 55 (2008), 493–510. DOI 10.1007/s10722-007-9255-0",
+      "url": "https://agris.fao.org/search/en/providers/122535/records/65df9cd60f3e94b9e5da8523",
+      "access_status": "indexed_abstract_only",
+      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
+      "campaigns": [
+        "R03",
+        "X08",
+        "A08"
+      ],
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only",
+      "rights_status": "R03_limited_facts_only",
+      "claim_extraction_status": "lead_or_abstract"
+    },
+    {
+      "id": "S-000138",
+      "citation": "Daniel Zizumbo-Villarreal et al., Distillation in Western Mesoamerica before European Contact, Economic Botany 63 (2009), 413–426",
+      "url": "https://ezcurralab.ucr.edu/sites/default/files/2020-05/zizumbo_et_al-econ_botany.pdf",
+      "access_status": "pdf_selected_page_image_checked",
+      "notes": "Printed p.413 image checked; pp.414–415 parsed. Experimental feasibility, not demonstrated historic use. Copyright NY Botanical Garden Press, no reuse clearance.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
+      "campaigns": [
+        "R03",
+        "X08",
+        "A08"
+      ],
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only",
+      "rights_status": "R03_limited_facts_only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000139",
+      "citation": "Patrick E. McGovern et al., Pre-Hispanic Distillation? A Biomolecular Archaeological Investigation, Open Access Journal of Archaeology and Anthropology 1(2), 2019, DOI 10.33552/OAJAA.2019.01.000509",
+      "url": "https://www.academia.edu/44648700/Pre_Hispanic_Distillation_A_Biomolecular_Archaeological_Investigation",
+      "access_status": "html_passages_read",
+      "notes": "Abstract and discussion text (lines 2–5,91–97) inspected; publisher record located, not full PDF verified. Negative chemical result on selected ancient vessels; degradation and sampling caveats.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
+      "campaigns": [
+        "R03",
+        "X08",
+        "A08"
+      ],
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only",
+      "rights_status": "R03_limited_facts_only",
+      "claim_extraction_status": "selected_observations"
+    },
+    {
+      "id": "S-000140",
+      "citation": "Avto Goguitchaichvili et al., Archaeomagnetic evidence of pre-Hispanic origin of Mezcal, Journal of Archaeological Science: Reports 21 (2018), 504–511",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352409X18302001",
+      "access_status": "indexed_abstract_only",
+      "notes": "Abstract reports dating of burned artifacts in Xochitécatl-Cacaxtla, Tlaxcala; full study not read. Date of oven use distinct from demonstrated distillation.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-13",
+      "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
+      "campaigns": [
+        "R03",
+        "X08",
+        "A08"
+      ],
+      "license": null,
+      "allowed_uses": "Original limited factual notes and links only",
+      "rights_status": "R03_limited_facts_only",
+      "claim_extraction_status": "lead_or_abstract"
     }
   ]
 }

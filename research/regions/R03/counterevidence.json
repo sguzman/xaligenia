@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "substep": "R03.3",
+  "checks": [
+    {
+      "id": "CE-R03-01",
+      "claim_ids": [
+        "C-000043",
+        "C-000044",
+        "C-000045",
+        "C-000052"
+      ],
+      "prior_claim_ids": [
+        "C-000012",
+        "C-000013",
+        "C-000026",
+        "C-000037"
+      ],
+      "source_ids": [
+        "S-000090",
+        "S-000131",
+        "S-000074",
+        "S-000129"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H04"
+      ],
+      "result": "Agave specialization, diversified estate production, wheat cultivation and frontier settlement involve distinct labor/land regimes. Sources and dates not matched; Goyas overlaps across R02 and R03.",
+      "decision": "Do not posit one western agricultural folkway."
+    },
+    {
+      "id": "CE-R03-02",
+      "claim_ids": [
+        "C-000047",
+        "C-000048",
+        "C-000067",
+        "C-000068"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000089",
+        "S-000090",
+        "S-000131",
+        "S-000085"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Lizama's local archival discussion adds independent authorship, but cites Navarro/Goyas and may use overlapping petitions. Redistribution is not sole cause of production decline. S-000085 not newly read.",
+      "decision": "Keep legal self-designation and land loss distinct from ancestry; no singular causal model."
+    },
+    {
+      "id": "CE-R03-03",
+      "claim_ids": [
+        "C-000054",
+        "C-000055",
+        "C-000056"
+      ],
+      "prior_claim_ids": [
+        "C-000001",
+        "C-000002",
+        "C-000003",
+        "C-000008"
+      ],
+      "source_ids": [
+        "S-000132",
+        "S-000077",
+        "S-000070"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Jurisdictional differences, collective petitions and confraternity organization demonstrate differing legal and institutional contexts. Existing Sayula claims reused. Norms and actual use differ.",
+      "decision": "No homogeneous Indigenous communal-property practice."
+    },
+    {
+      "id": "CE-R03-04",
+      "claim_ids": [
+        "C-000057",
+        "C-000058",
+        "C-000059",
+        "C-000060",
+        "C-000061",
+        "C-000062"
+      ],
+      "prior_claim_ids": [
+        "C-000037",
+        "C-000038"
+      ],
+      "source_ids": [
+        "S-000133",
+        "S-000129"
+      ],
+      "hypotheses": [
+        "H02",
+        "H03",
+        "H05"
+      ],
+      "result": "Coastal abandoned settlements compared with estate sites retaining Indigenous names in Los Altos. Same historian, no matched primary sample. Salt work causality explicitly unresolved.",
+      "decision": "Do not infer shared disappearance mechanism or continuous population from landscape."
+    },
+    {
+      "id": "CE-R03-05",
+      "claim_ids": [
+        "C-000063",
+        "C-000064",
+        "C-000065",
+        "C-000066"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000136",
+        "S-000137",
+        "S-000138",
+        "S-000139",
+        "S-000140"
+      ],
+      "hypotheses": [
+        "H01",
+        "H05",
+        "H06"
+      ],
+      "result": "Technical similarity, feasibility in replicas, negative ancient residue tests and dated ovens address different propositions. Indexed 2008 Philippine route and 2018 Tlaxcala study remain abstract leads; 2008/2009 studies share Zizumbo and Colunga. No direct dated transfer chain.",
+      "decision": "Retain multiple origin hypotheses, no Asian ancestry inference or validated transmission edge."
+    },
+    {
+      "id": "CE-R03-06",
+      "claim_ids": [
+        "C-000049",
+        "C-000050",
+        "C-000052",
+        "C-000053"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000024",
+        "C-000041",
+        "C-000042"
+      ],
+      "source_ids": [
+        "S-000131",
+        "S-000123",
+        "S-000093"
+      ],
+      "hypotheses": [
+        "H03",
+        "H04",
+        "H05"
+      ],
+      "result": "Elite inheritance, crop production and labor mobility cannot be equated with Los Altos household census and recent life histories; no matched household reconstruction.",
+      "decision": "Domestic comparisons unresolved."
+    },
+    {
+      "id": "CE-R03-07",
+      "claim_ids": [
+        "C-000057",
+        "C-000059",
+        "C-000062"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000133",
+        "S-000134",
+        "S-000135"
+      ],
+      "hypotheses": [
+        "H03",
+        "H05"
+      ],
+      "result": "Search for independent coastal history returned municipal-plan material of uncertain dependence and prior map/review leads. No independent coastal domestic study inspected this tranche; do not promote municipal plan or uninspected map.",
+      "decision": "Explicit coastal and Nayarit gaps; no region-wide inference."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H01",
+      "assessment": "Migration/kinship: no matched origin/destination chain; technology does not imply ancestry."
+    },
+    {
+      "id": "H02",
+      "assessment": "Institutional variation: jurisdiction, petitions and landholding plausibly shape local difference."
+    },
+    {
+      "id": "H03",
+      "assessment": "Economic/ecological adaptation: crop regimes, salt supply, land use and labor distinguish contexts; not a causal ranking."
+    },
+    {
+      "id": "H04",
+      "assessment": "Class, gender and occupation: elite inheritance and worker petitions concern distinct actors; domestic gap remains."
+    },
+    {
+      "id": "H05",
+      "assessment": "Archival/rhetorical selection: shared author and record dependencies, petition rhetoric, residue preservation and missing data matter."
+    },
+    {
+      "id": "H06",
+      "assessment": "Innovation/hybridization: competing technology hypotheses remain open; no demonstrable continuity."
+    }
+  ],
+  "access": {
+    "substantive": [
+      "S-000136",
+      "S-000138",
+      "S-000139",
+      "S-000089"
+    ],
+    "indexed_only": [
+      "S-000137",
+      "S-000140"
+    ],
+    "pdf_page_images_checked": 4,
+    "coastal_search": "No new independent coastal domestic source read; municipal plan indexed only; existing map and review remain leads.",
+    "not_retested": [
+      "S-000029",
+      "S-000085",
+      "S-000134",
+      "S-000135"
+    ]
+  },
+  "missing_voices": [
+    "Autlán and coastal Nayarit household records",
+    "women's and children's accounts",
+    "Indigenous and Afro-descended testimony",
+    "matched cross-regional household samples",
+    "dated original evidence of technology transfer"
+  ],
+  "formation_decision": "F03 remains provisional umbrella; no common folkway, transmission edge or ancestry inference established."
+}

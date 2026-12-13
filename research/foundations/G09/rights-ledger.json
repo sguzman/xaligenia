@@ -2448,7 +2448,7 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Conclusion and archive list lines 344–358; first stage lasted at least 14 years according to author; three file numbers and 1930 map lead."
+      "notes": "Conclusion and archive list lines 344–358; first stage lasted at least 14 years according to author; three file numbers and 1930 map lead. HTML lines 132–161,183,331–333 inspected; author cites Navarro and Goyas and provides separate local archive discussion."
     },
     {
       "source_id": "S-000090",
@@ -3625,7 +3625,7 @@
       "provider_policy_evidence": [
         "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/view/317"
       ],
-      "access_status": "abstract_read",
+      "access_status": "pdf_selected_pages_image_checked",
       "license": "CC BY-NC (journal landing page)",
       "clearance": "none_item_specific",
       "allowed_now": [
@@ -3641,7 +3641,103 @@
         "commercial_reproduction",
         "relicense_third_party_material"
       ],
-      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317."
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected."
+    },
+    {
+      "source_id": "S-000137",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "indexed_abstract_only",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138."
+    },
+    {
+      "source_id": "S-000138",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_page_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Printed p.413 image checked; pp.414–415 parsed. Experimental feasibility, not demonstrated historic use. Copyright NY Botanical Garden Press, no reuse clearance."
+    },
+    {
+      "source_id": "S-000139",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract and discussion text (lines 2–5,91–97) inspected; publisher record located, not full PDF verified. Negative chemical result on selected ancient vessels; degradation and sampling caveats."
+    },
+    {
+      "source_id": "S-000140",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "access_status": "indexed_abstract_only",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Verify item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract reports dating of burned artifacts in Xochitécatl-Cacaxtla, Tlaxcala; full study not read. Date of oven use distinct from demonstrated distillation."
     }
   ]
 }

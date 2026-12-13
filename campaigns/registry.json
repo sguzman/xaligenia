@@ -406,8 +406,8 @@
       "substep_status": {
         "R03.1": "complete_bounded_access_test",
         "R03.2": "complete_bounded_claim_extraction",
-        "R03.3": "next",
-        "R03.4": "queued"
+        "R03.3": "complete_bounded_counterevidence",
+        "R03.4": "next"
       },
       "outputs": [
         "research/regions/R03/plan.json",
@@ -415,7 +415,9 @@
         "research/regions/R03/README.md",
         "research/regions/R03/claims.json",
         "research/regions/R03/coverage.csv",
-        "research/regions/R03/evidence-notes.md"
+        "research/regions/R03/evidence-notes.md",
+        "research/regions/R03/counterevidence.json",
+        "research/regions/R03/counterevidence.md"
       ]
     },
     {

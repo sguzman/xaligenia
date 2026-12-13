@@ -35,6 +35,38 @@
       "cluster": "Goyas-Purificacion",
       "access": "secondary_passage",
       "note": "Publisher HTML retry failed; alternate HTML text lines 77–90,109–113,135–142 read. No map or original manuscript."
+    },
+    "S-000136": {
+      "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/download/317/314",
+      "author": "Ana G. Valenzuela Zapata, Aristarco Regalado Pinedo and Michiko Mizoguchi",
+      "genre": "comparative ethnography and history of technology",
+      "cluster": "Valenzuela-raicilla",
+      "access": "secondary_passage",
+      "note": "Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected."
+    },
+    "S-000138": {
+      "url": "https://ezcurralab.ucr.edu/sites/default/files/2020-05/zizumbo_et_al-econ_botany.pdf",
+      "author": "Daniel Zizumbo-Villarreal et al.",
+      "genre": "experimental archaeology",
+      "cluster": "Zizumbo-Capacha",
+      "access": "secondary_passage",
+      "note": "Printed p.413 image checked; pp.414–415 parsed. Experimental feasibility, not demonstrated historic use. Copyright NY Botanical Garden Press, no reuse clearance."
+    },
+    "S-000139": {
+      "url": "https://www.academia.edu/44648700/Pre_Hispanic_Distillation_A_Biomolecular_Archaeological_Investigation",
+      "author": "Patrick E. McGovern et al.",
+      "genre": "biomolecular archaeology",
+      "cluster": "McGovern-residue",
+      "access": "secondary_passage",
+      "note": "Abstract and discussion text (lines 2–5,91–97) inspected; publisher record located, not full PDF verified. Negative chemical result on selected ancient vessels; degradation and sampling caveats."
+    },
+    "S-000089": {
+      "url": "https://www.scielo.cl/scielo.php?pid=S0717-88322019000200183&script=sci_arttext",
+      "author": "Gladys Lizama Silva",
+      "genre": "archival agrarian history",
+      "cluster": "Lizama-Tequila",
+      "access": "secondary_passage",
+      "note": "HTML lines 132–161,183,331–333 inspected; author cites Navarro and Goyas and provides separate local archive discussion."
     }
   },
   "claims": [
@@ -74,7 +106,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-01; see counterevidence.json",
       "limitations": [
         "Original land file unread; recognition not proof of uninterrupted possession."
       ],
@@ -116,7 +148,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-01; see counterevidence.json",
       "limitations": [
         "Attributed economic explanation, not independently established causation."
       ],
@@ -157,7 +189,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-01; see counterevidence.json",
       "limitations": [
         "Reported approximate range, not a census or employment trend."
       ],
@@ -199,7 +231,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3 contextual review; no independent claim-specific counterevidence located.",
       "limitations": [
         "Occupational list not a distribution or measure of leisure."
       ],
@@ -241,7 +273,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-02; see counterevidence.json",
       "limitations": [
         "Documentary self-positioning in a legal dispute; not ancestry, private identity or all residents."
       ],
@@ -284,7 +316,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-02; see counterevidence.json",
       "limitations": [
         "Deeds do not establish voluntary or fair transactions; original documents uninspected."
       ],
@@ -326,7 +358,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-06; see counterevidence.json",
       "limitations": [
         "Elite family case; no general inheritance rule or original wills checked."
       ],
@@ -368,7 +400,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-06; see counterevidence.json",
       "limitations": [
         "No measured frequency or representative worker trajectory."
       ],
@@ -409,7 +441,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3 contextual review; no independent claim-specific counterevidence located.",
       "limitations": [
         "Petition and file initiation, not grant or effective possession."
       ],
@@ -450,7 +482,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-01, CE-R03-06; see counterevidence.json",
       "limitations": [
         "Crop production is not household diet or income distribution."
       ],
@@ -492,7 +524,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-06; see counterevidence.json",
       "limitations": [
         "Attributed allegation, not independently verified famine, diet or trade balance."
       ],
@@ -533,7 +565,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-03; see counterevidence.json",
       "limitations": [
         "Legal norms reported by scholar, not actual land allocations; avoid unverified area conversions."
       ],
@@ -575,7 +607,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-03; see counterevidence.json",
       "limitations": [
         "Arguments attributed to parties, not a final ruling."
       ],
@@ -616,7 +648,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-03; see counterevidence.json",
       "limitations": [
         "Instruction not proof of survey or transfer; historic jurisdiction distinct from present geographic classification."
       ],
@@ -657,7 +689,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04, CE-R03-07; see counterevidence.json",
       "limitations": [
         "Earlier contextual evidence; not identical with the valleys' Amatitán; no extraction volume adopted."
       ],
@@ -699,7 +731,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04; see counterevidence.json",
       "limitations": [
         "Negative finding in this study; neither proves nor rules out contribution of labor exploitation."
       ],
@@ -741,7 +773,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04, CE-R03-07; see counterevidence.json",
       "limitations": [
         "Dwellings and tributaries are different units, not total people or speakers; original census unread."
       ],
@@ -782,7 +814,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04; see counterevidence.json",
       "limitations": [
         "Not a birth rate; completeness and denominator unknown."
       ],
@@ -824,7 +856,7 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04; see counterevidence.json",
       "limitations": [
         "Survival of vegetation is not evidence of continuous occupation; disappearance date unknown."
       ],
@@ -866,12 +898,273 @@
         "H04",
         "H05"
       ],
-      "counterevidence_search": "R03.3 pending; source dependence and limits recorded",
+      "counterevidence_search": "R03.3: CE-R03-04, CE-R03-07; see counterevidence.json",
       "limitations": [
         "Map and records uninspected; seasonal labor analogy with Colima and Michoacán not adopted as local fact."
       ],
       "status": "documented",
       "confidence_rationale": "Bounded statement from inspected scholarly passage; no independent original-record confirmation."
+    },
+    {
+      "id": "C-000063",
+      "claim_type": "observed_practice",
+      "statement": "The authors compare comparable still designs in El Tuito, Zapotitlán de Vadillo, La Manzanilla de la Paz and southern Japan, using family-production field visits and other sources.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "El Tuito and comparative Jalisco/Japan localities",
+        "date_range": "2001, 2007–2008 fieldwork",
+        "actors": "artisanal producers",
+        "comparison_context": "bounded locality or technology comparison"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000136",
+          "locator": "p.91; methods lines 68–71",
+          "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/download/317/314",
+          "access_level": "secondary_passage",
+          "genre": "comparative ethnography and history of technology",
+          "author_or_speaker": "Ana G. Valenzuela Zapata, Aristarco Regalado Pinedo and Michiko Mizoguchi",
+          "original_language": "Spanish",
+          "independence_cluster": "Valenzuela-raicilla",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-05; see counterevidence.json",
+      "limitations": [
+        "Modern comparison, not original date of adoption or proof of direct migration; cross-scope comparison only."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
+    },
+    {
+      "id": "C-000064",
+      "claim_type": "transmission_hypothesis",
+      "statement": "The authors propose post-conquest technology transfer via potentially multiple routes and explicitly distinguish technical knowledge from the ancestry of its carriers.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Pacific western Mexico",
+        "date_range": "colonial origin hypothesis published 2008",
+        "actors": "technology users and intermediaries",
+        "comparison_context": "bounded locality or technology comparison"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000136",
+          "locator": "pp.91,95,113",
+          "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/download/317/314",
+          "access_level": "secondary_passage",
+          "genre": "comparative ethnography and history of technology",
+          "author_or_speaker": "Ana G. Valenzuela Zapata, Aristarco Regalado Pinedo and Michiko Mizoguchi",
+          "original_language": "Spanish",
+          "independence_cluster": "Valenzuela-raicilla",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-05; see counterevidence.json",
+      "limitations": [
+        "Uncertain arrival date; absence of sixteenth-century evidence in their discussion is not proof of absence."
+      ],
+      "status": "candidate",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
+    },
+    {
+      "id": "C-000065",
+      "claim_type": "observed_practice",
+      "statement": "Experiments produced ethanol-containing liquid in replicas of Capacha vessels.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Colima (external comparator)",
+        "date_range": "Early Formative vessels; experiment published 2009",
+        "actors": "experimental archaeologists",
+        "comparison_context": "external technology comparison, excluded from local core coverage"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000138",
+          "locator": "p.413 (abstract), pp.414–415",
+          "url": "https://ezcurralab.ucr.edu/sites/default/files/2020-05/zizumbo_et_al-econ_botany.pdf",
+          "access_level": "secondary_passage",
+          "genre": "experimental archaeology",
+          "author_or_speaker": "Daniel Zizumbo-Villarreal et al.",
+          "original_language": "English",
+          "independence_cluster": "Zizumbo-Capacha",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-05; see counterevidence.json",
+      "limitations": [
+        "Modern experimental capability is not evidence of ancient operation. Colima is a comparator, not a Jalisco locality."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
+    },
+    {
+      "id": "C-000066",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Residue study did not detect diagnostic agave compounds in the ancient vessels despite detection in modern replicas.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Colima (external comparator)",
+        "date_range": "Capacha vessels; study published 2019",
+        "actors": "biomolecular research team",
+        "comparison_context": "external technology comparison, excluded from local core coverage"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000139",
+          "locator": "abstract; discussion HTML lines 91–97",
+          "url": "https://www.academia.edu/44648700/Pre_Hispanic_Distillation_A_Biomolecular_Archaeological_Investigation",
+          "access_level": "secondary_passage",
+          "genre": "biomolecular archaeology",
+          "author_or_speaker": "Patrick E. McGovern et al.",
+          "original_language": "English",
+          "independence_cluster": "McGovern-residue",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-05; see counterevidence.json",
+      "limitations": [
+        "Negative result for studied objects only; preservation and sample limitations; no proof of universal absence of ancient distillation."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
+    },
+    {
+      "id": "C-000067",
+      "claim_type": "attributed_perception",
+      "statement": "The land petition invoked an Indigenous corporate identity and earlier legal entitlement in requesting restitution.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Tequila",
+        "date_range": "1915 agrarian claim",
+        "actors": "Luciano Hernández and claimant community",
+        "comparison_context": "bounded locality or technology comparison"
+      },
+      "dimension_ids": [
+        "D08",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000089",
+          "locator": "HTML lines 138–143,183",
+          "url": "https://www.scielo.cl/scielo.php?pid=S0717-88322019000200183&script=sci_arttext",
+          "access_level": "secondary_passage",
+          "genre": "archival agrarian history",
+          "author_or_speaker": "Gladys Lizama Silva",
+          "original_language": "Spanish",
+          "independence_cluster": "Lizama-Tequila",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-02; see counterevidence.json",
+      "limitations": [
+        "Legal self-positioning, not ancestry or confirmation of title. Related to C-000047, adds dated actor and independent scholarly discussion; underlying petition may overlap."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
+    },
+    {
+      "id": "C-000068",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Lizama argues that land redistribution worsened an existing agave and tequila production crisis but was not its sole cause; she considers land type and the Cristero conflict.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Tequila",
+        "date_range": "early 20th century, especially 1930–1941",
+        "actors": "agrarian historian",
+        "comparison_context": "bounded locality or technology comparison"
+      },
+      "dimension_ids": [
+        "D07",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000089",
+          "locator": "HTML lines 331–333",
+          "url": "https://www.scielo.cl/scielo.php?pid=S0717-88322019000200183&script=sci_arttext",
+          "access_level": "secondary_passage",
+          "genre": "archival agrarian history",
+          "author_or_speaker": "Gladys Lizama Silva",
+          "original_language": "Spanish",
+          "independence_cluster": "Lizama-Tequila",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "R03.3: CE-R03-02; see counterevidence.json",
+      "limitations": [
+        "Attributed causal assessment; no independent quantitative reconstruction. Not a refutation of any particular land transaction."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Bounded source statement; no independent original record confirmation."
     }
   ],
   "reused_claims": [
@@ -903,7 +1196,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -915,7 +1209,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000053"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -925,7 +1222,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -937,7 +1235,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000049"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -947,7 +1248,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -959,7 +1261,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000043"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -974,11 +1279,23 @@
         "C-000048",
         "C-000049",
         "C-000050",
-        "C-000052"
+        "C-000052",
+        "C-000068"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000043",
+        "C-000044",
+        "C-000045",
+        "C-000046",
+        "C-000048",
+        "C-000049",
+        "C-000050",
+        "C-000052",
+        "C-000068"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -990,11 +1307,20 @@
         "C-000047",
         "C-000048",
         "C-000051",
-        "C-000053"
+        "C-000053",
+        "C-000067"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000043",
+        "C-000047",
+        "C-000048",
+        "C-000051",
+        "C-000053",
+        "C-000067"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -1004,7 +1330,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -1016,7 +1343,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000046"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -1026,7 +1356,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -1036,7 +1367,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -1044,11 +1376,16 @@
       "label": "Self-perception",
       "status": "bounded_observation",
       "claim_ids": [
-        "C-000047"
+        "C-000047",
+        "C-000067"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000047",
+        "C-000067"
+      ]
     },
     {
       "scope_id": "R03-V",
@@ -1058,7 +1395,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-V",
@@ -1068,11 +1406,18 @@
       "claim_ids": [
         "C-000044",
         "C-000048",
-        "C-000050"
+        "C-000050",
+        "C-000068"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000044",
+        "C-000048",
+        "C-000050",
+        "C-000068"
+      ]
     },
     {
       "scope_id": "R03-S",
@@ -1084,7 +1429,8 @@
         "C-000002"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1094,7 +1440,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1104,7 +1451,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1116,7 +1464,8 @@
         "C-000002"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1126,7 +1475,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1138,7 +1488,8 @@
         "C-000002"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1152,7 +1503,10 @@
         "C-000002"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000055"
+      ]
     },
     {
       "scope_id": "R03-S",
@@ -1169,7 +1523,12 @@
         "C-000003"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000054",
+        "C-000055",
+        "C-000056"
+      ]
     },
     {
       "scope_id": "R03-S",
@@ -1181,7 +1540,8 @@
         "C-000001"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1191,7 +1551,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1201,7 +1562,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1211,7 +1573,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1223,7 +1586,8 @@
         "C-000003"
       ],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1233,7 +1597,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-S",
@@ -1243,7 +1608,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1256,7 +1622,11 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000059",
+        "C-000061"
+      ]
     },
     {
       "scope_id": "R03-C",
@@ -1266,7 +1636,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1276,7 +1647,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1286,7 +1658,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1296,7 +1669,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1308,7 +1682,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000060"
+      ]
     },
     {
       "scope_id": "R03-C",
@@ -1318,13 +1695,20 @@
       "claim_ids": [
         "C-000057",
         "C-000058",
-        "C-000062"
+        "C-000062",
+        "C-000063"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [
         "S-000136"
       ],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000057",
+        "C-000058",
+        "C-000062",
+        "C-000063"
+      ]
     },
     {
       "scope_id": "R03-C",
@@ -1334,7 +1718,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1346,7 +1731,10 @@
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000059"
+      ]
     },
     {
       "scope_id": "R03-C",
@@ -1356,7 +1744,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1366,7 +1755,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1376,7 +1766,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1386,7 +1777,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1396,7 +1788,8 @@
       "claim_ids": [],
       "reused_claim_ids": [],
       "lead_source_ids": [],
-      "limitations": "No substantive claim extracted in this tranche."
+      "limitations": "No local substantive evidence; comparison leads not core coverage.",
+      "core_claim_ids": []
     },
     {
       "scope_id": "R03-C",
@@ -1406,13 +1799,23 @@
       "claim_ids": [
         "C-000058",
         "C-000061",
-        "C-000062"
+        "C-000062",
+        "C-000063",
+        "C-000064",
+        "C-000065",
+        "C-000066"
       ],
       "reused_claim_ids": [],
       "lead_source_ids": [
         "S-000136"
       ],
-      "limitations": "Local reports, differing dates and genres; not evidence of common regional custom."
+      "limitations": "Bounded locality reports; compare dates and genres, no common regional norm.",
+      "core_claim_ids": [
+        "C-000058",
+        "C-000061",
+        "C-000062",
+        "C-000063"
+      ]
     }
   ],
   "source_independence_note": "Four works, all Goyas-authored or coauthored. Distinct archive contexts do not establish independent author corroboration. Alternate HTML manifestations are not independent works.",
