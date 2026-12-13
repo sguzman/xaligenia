@@ -154,7 +154,7 @@
       "group": "Ancestral population dossiers",
       "title": "Andalusia",
       "deliverable": "Regional origins, migration cohorts and documented household patterns.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -164,7 +164,8 @@
       "substep_status": {
         "A01.1": "complete_bounded_access_test",
         "A01.2": "complete_bounded_claim_extraction",
-        "A01.3": "complete_bounded_counterevidence"
+        "A01.3": "complete_bounded_counterevidence",
+        "A01.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A01/plan.json",
@@ -173,8 +174,11 @@
         "research/ancestral/A01/coverage.csv",
         "research/ancestral/A01/evidence-notes.md",
         "research/ancestral/A01/counterevidence.json",
-        "research/ancestral/A01/counterevidence.md"
-      ]
+        "research/ancestral/A01/counterevidence.md",
+        "research/ancestral/A01/DOSSIER.md",
+        "research/ancestral/A01/audit.json"
+      ],
+      "completion_scope": "Bounded dossier complete; O01 candidate, no verified linked practice pair or promoted edge."
     },
     {
       "id": "A02",
@@ -186,7 +190,8 @@
         "G01",
         "G02",
         "G09"
-      ]
+      ],
+      "execution_plan": "research/ancestral/A02/plan.json"
     },
     {
       "id": "A03",

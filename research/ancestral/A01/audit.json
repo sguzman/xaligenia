@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A01",
+  "substep": "A01.4",
+  "scope": "Internal persisted-record audit; no new external inspection",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Origin-side eighteenth-century households, sixteenth–eighteenth-century migration, and late colonial Jalisco residents separated."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Evidence and access references resolve; no new external source inspection during internal audit."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Limited factual notes; no original document or edition-specific reproduction clearance."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Fiscal enumeration, passenger records, edited letters, allegations, archive catalogue and later scholarship distinguished."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "8/45 bounded cells; 37 unsearched; seven reused comparator claims excluded from core."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Six comparisons link all fourteen claims; five bridge requirements assessed."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Shared institutions, occupational selection, household life cycle, transatlantic reciprocity and local adaptation remain viable."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Six claim-bearing works, five evidence clusters; Boyd-Bowman derivatives and Garcia-Abasolo overlapping corpus, repeated Villete letter one source."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Original migration/arrival and household records, western Andalusia, migrant women and servants, matched definitions and strata lacking."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "O01 candidate; one catalog-level candidate name match, no verified linked practice pair, no promoted edge or publication authorization."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Household forms and family obligations observed in several contexts; not a distinctive shared inheritance."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Different source genres and authors but overlapping corpora, editorial chains and incomplete original records."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Sanlucar family case strengthens migration lead, but arrival and same practice in matched households unverified."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Six tests and counterexamples; different fiscal/parish and licensing/Inquisition selection frames remain unmatched."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Widow percentages, register total, letter date discrepancies and missing household bridge remain material."
+    }
+  ],
+  "decision": {
+    "candidate_id": "O01",
+    "status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 14,
+    "reused_comparison_only": 7,
+    "claim_bearing_works": 6,
+    "evidence_clusters": 5,
+    "new_sources": 12,
+    "coverage": {
+      "bounded_observation": 8,
+      "not_searched": 37
+    },
+    "comparative_checks": 6,
+    "numerical_notes_reviewed": 8,
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "original_historical_manuscripts_inspected": 0
+  },
+  "profiles": [
+    {
+      "scope_id": "A01-O",
+      "summary": "Four fiscal household observations illustrate variation within eastern Andalusia; the adjusted female-head sample differs from the main sample.",
+      "limits": "Western coverage incomplete; subsets not independent, unequal sample sizes, no causal rural/urban comparison.",
+      "claim_ids": [
+        "C-000124",
+        "C-000125",
+        "C-000126",
+        "C-000127"
+      ],
+      "comparison_only_claim_ids": [],
+      "bounded_dimensions": [
+        "D04"
+      ]
+    },
+    {
+      "scope_id": "A01-M",
+      "summary": "Official migration series and four edited letter passages document family reunification requests, obligations and conflict. Ana de Esquivel declared Guadalajara destination; Villete family case strengthens named route in comparative evidence.",
+      "limits": "Neither passenger intention nor reported travel confirms arrival; overlapping corpora and selected correspondence, missing women/servants' post-arrival testimony.",
+      "claim_ids": [
+        "C-000128",
+        "C-000129",
+        "C-000130",
+        "C-000131",
+        "C-000132",
+        "C-000133",
+        "C-000134",
+        "C-000135"
+      ],
+      "comparison_only_claim_ids": [],
+      "bounded_dimensions": [
+        "D03",
+        "D04",
+        "D07",
+        "D08",
+        "D11"
+      ]
+    },
+    {
+      "scope_id": "A01-J",
+      "summary": "1791 Guadalajara register reports 23 Andalusian-origin residents and revenue-office association. Villete 1716–1725 archive catalogue is candidate local name match.",
+      "limits": "European resident cohort is not founding population or descendant count; original registers and estate folios uninspected, household practices not linked.",
+      "claim_ids": [
+        "C-000136",
+        "C-000137"
+      ],
+      "comparison_only_claim_ids": [
+        "C-000076",
+        "C-000078",
+        "C-000084",
+        "C-000085",
+        "C-000086",
+        "C-000022",
+        "C-000023"
+      ],
+      "bounded_dimensions": [
+        "D07",
+        "D08"
+      ]
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin practice",
+        "status": "partial",
+        "note": "Eastern Andalusian household sample, not matched Sanlúcar household."
+      },
+      {
+        "id": "B2",
+        "label": "Named migration evidence",
+        "status": "partial",
+        "note": "Published Villete family route and Ana declared destination, no original voyage files."
+      },
+      {
+        "id": "B3",
+        "label": "Linked destination residence and intervening records",
+        "status": "partial",
+        "note": "Villete catalog candidate name/date/place match; family arrival not verified."
+      },
+      {
+        "id": "B4",
+        "label": "Same practice observed in linked contexts",
+        "status": "not_met"
+      },
+      {
+        "id": "B5",
+        "label": "Independent comparisons addressing alternatives",
+        "status": "not_met"
+      }
+    ],
+    "edge_promoted": false
+  },
+  "structural_checks": {
+    "source_rights_bijection": true,
+    "claim_schema": true,
+    "coverage_matrix": true,
+    "comparators_excluded": true,
+    "counterevidence": true,
+    "bridge_not_promoted": true,
+    "access_references": true,
+    "numeric_notes": true,
+    "candidate_and_queue": true,
+    "prior_substeps": true
+  },
+  "project_unique_claim_count_verified": 137,
+  "reused_claim_statement_status_verified": true,
+  "interpretation_caveats": [
+    "10,664 household sample and adjusted 11,606 sample differ; 1,980 Granada households are a subset; Cijuela n=21.",
+    "Female-head widow shares 83.52 vs 83.17 excluded; no unrounded counts inferred.",
+    "20,957 and 33,775 migration cohorts overlap; 33 Guadalajara named destinations not all settlers.",
+    "Illescas date September versus December preserved; Otte edition chain shared.",
+    "1791 1+2+20=23 Andalusian origins, total 178/179 unresolved; no percentage adopted.",
+    "Villete 1724 letter shared by Macias and Bravo; distinct local catalogue entry is metadata only. No verified family arrival or practice match.",
+    "Guardianship source recheck and screenshot failures retained; no new guardian claim."
+  ],
+  "missing_voices": [
+    "Original passenger and arrival records, especially Francisca and children",
+    "Original Sanlúcar household and marriage records and linked Guadalajara household records",
+    "Women's and servants' own accounts of travel and settlement",
+    "Comparable household definitions and matched age/status/place strata"
+  ],
+  "followup_routes": [
+    {
+      "campaign": "X01",
+      "topic": "Matched household structure and life-cycle evidence"
+    },
+    {
+      "campaign": "X03",
+      "topic": "Occupational and institutional selection"
+    },
+    {
+      "campaign": "X04",
+      "topic": "Language evidence without ancestry inference"
+    },
+    {
+      "campaign": "X05",
+      "topic": "Marriage obligations and administrative selection"
+    },
+    {
+      "campaign": "X08",
+      "topic": "Villete and Esquivel linked records and dated practices"
+    },
+    {
+      "campaign": "X09",
+      "topic": "Women, servants and undercovered western origins"
+    }
+  ]
+}

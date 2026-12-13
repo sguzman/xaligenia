@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "campaign": "A02",
+  "candidate": "O02",
+  "scope": {
+    "focus": "Extremaduran rural, urban, occupational and family networks across migration waves; dated New Spain and Jalisco comparisons.",
+    "scopes": [
+      {
+        "id": "A02-O",
+        "label": "Origin-side Extremadura households and institutions",
+        "note": "Distinguish Caceres/Badajoz, Trujillo and other local contexts, urban/rural, land tenure, class and period."
+      },
+      {
+        "id": "A02-M",
+        "label": "Migration cohorts and routes",
+        "note": "Separate conquest-era cohorts from later families and occupations; distinguish all Indies, New Spain and Jalisco destinations."
+      },
+      {
+        "id": "A02-J",
+        "label": "Destination-side New Spain/Jalisco",
+        "note": "Named origin and local residence evidence, institutions and household practices; distinguish broader New Spain from Jalisco."
+      }
+    ],
+    "note": "No extrapolation from prominent conquerors to regional personality; no surname or resemblance-based ancestry. Prior Andalusian/Castilian studies are comparative context only."
+  },
+  "steps": [
+    {
+      "id": "A02.1",
+      "task": "Bounded source discovery for early modern Extremaduran households, property and labor, marriage and migration networks; seek Trujillo/Caceres/Badajoz local records, passenger/letter editions and destination-side New Spain/Jalisco evidence.",
+      "sources": [
+        "S-000006",
+        "S-000018",
+        "S-000020",
+        "S-000023",
+        "S-000033",
+        "S-000034",
+        "S-000037",
+        "S-000038",
+        "S-000041",
+        "S-000182"
+      ],
+      "acceptance": "Precise access, location, period, source-dependence and rights; distinguish metadata from observed evidence; record unsuccessful routes."
+    },
+    {
+      "id": "A02.2",
+      "task": "Extract dated observations with explicit denominators, occupations, household relations and migration cohorts.",
+      "acceptance": "New claims from C-000138; three scopes kept distinct, prior evidence reused without duplication."
+    },
+    {
+      "id": "A02.3",
+      "task": "Test migration and specific practice bridges against institutional, ecological, class and local adaptation alternatives; audit shared migration indices.",
+      "acceptance": "Explicit counterevidence and missing links; no unsupported transmission or ancestry edge."
+    },
+    {
+      "id": "A02.4",
+      "task": "Audit dossier and route outstanding research within registry.",
+      "acceptance": "Separate bounded process completion from formation gate; no publication authorization."
+    }
+  ],
+  "stop_rule": "Bounded searches; no purchases, outreach, FamilySearch, restricted imports or indefinite retries.",
+  "rights": "G09 and archive item-specific terms; original limited factual notes and links only."
+}
