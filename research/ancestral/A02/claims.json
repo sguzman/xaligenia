@@ -87,7 +87,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-01; CE-A02-06; see counterevidence.json",
       "limitations": [
         "Denominators 1,211 and 1,385 reconstructed by summing six top-level categories in parsed table; no original enumerations or table image inspected. Different fiscal/census sources, not linked households."
       ],
@@ -134,7 +134,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-01; see counterevidence.json",
       "limitations": [
         "Cross-sectional counts, not proof of fertility decline or changes within same families. Percent denominator all enumerated households, not only couples."
       ],
@@ -183,7 +183,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-01; CE-A02-06; see counterevidence.json",
       "limitations": [
         "Author suggests possible omission of widows in first enumeration; changing coverage and fiscal head definition limit trend interpretation. No exact 1829 denominator inferred."
       ],
@@ -230,7 +230,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-02; see counterevidence.json",
       "limitations": [
         "Counts sum to 281. Parsed text reports 193 as 60%, inconsistent with 193/281; percentage not adopted. Persons linked with America are not necessarily emigrants; unmatched does not mean illicit migration."
       ],
@@ -278,7 +278,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-04; see counterevidence.json",
       "limitations": [
         "Reported legal delegation, not verified sale; Peru external comparator, not New Spain or Jalisco."
       ],
@@ -326,7 +326,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-04; see counterevidence.json",
       "limitations": [
         "Nominal ducats and contractual conditions, not proof of payment or travel completion. Original contract not inspected."
       ],
@@ -373,7 +373,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-04; see counterevidence.json",
       "limitations": [
         "Nominal reales; no conversion to ducats or modern purchasing power; no verified completion or actual local residence."
       ],
@@ -420,7 +420,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-02; see counterevidence.json",
       "limitations": [
         "Catalogue entries of license applicants; no actual embarkation, arrival or Jalisco residence verified. No independent sample beyond table."
       ],
@@ -467,7 +467,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-02; CE-A02-06; see counterevidence.json",
       "limitations": [
         "Number of children not specified; recorded company is not arrival or a household enumeration."
       ],
@@ -516,7 +516,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-04; CE-A02-05; see counterevidence.json",
       "limitations": [
         "Author's interpretation of edited/translated correspondence; Otte source chain, not independent original testimony. Invitation and reported prosperity do not prove outcome or representative family practice."
       ],
@@ -564,7 +564,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-04; CE-A02-06; see counterevidence.json",
       "limitations": [
         "Reported testimony, no independent confirmation of shop or later family reunion; Mexico City external to Jalisco."
       ],
@@ -611,7 +611,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-03; CE-A02-05; CE-A02-06; see counterevidence.json",
       "limitations": [
         "Secondary account, precise unit and original enumeration not established; categories sum to 63 but not entire local population. No named linked migration or household practice."
       ],
@@ -658,7 +658,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-03; CE-A02-05; see counterevidence.json",
       "limitations": [
         "Appointment is not evidence of residence or exercise of office; underlying records uninspected."
       ],
@@ -705,7 +705,7 @@
         "H05",
         "H06"
       ],
-      "counterevidence_search": "Pending A02.3",
+      "counterevidence_search": "CE-A02-03; see counterevidence.json",
       "limitations": [
         "Guadalajara table has 14 generic European origins and 178/179 total discrepancy; cannot infer zero actual Extremaduran residents or descendants. Different years and jurisdictions; original registers uninspected."
       ],

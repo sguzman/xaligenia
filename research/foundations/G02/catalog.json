@@ -4369,6 +4369,63 @@
       "allowed_uses": "Original limited factual notes and links only",
       "notes": "Abstract identifies return migration, goods, capital and ideas as research themes. Full volume not opened; no substantive claim from abstract.",
       "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000200",
+      "citation": "University of New Mexico, A Most Splendid Company, Melchior Pérez [de la Torre], biographical entry and documentary references",
+      "url": "https://coronado.unm.edu/node/7896",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.3 selected direct retrieval",
+      "campaigns": [
+        "A02",
+        "X08"
+      ],
+      "locator": "HTML 25–39,102–130,191–204; AGI México 1064 L.1 fol.237r; Justicia 339 N.2 and N.1 R.3; Patronato 181 R.14/7",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Curated research entry reports Villa de la Torre in Badajoz origin and residence in Guadalajara. Documentary notes cite different New Spain arrival dates 1529, 1531, 1536; 1544 residency and 1551 probanza, marriage alliance and encomienda-related dowry. Notes report slave trading and competing portrayals of wealth. No archival folios or full Flint edition inspected. Shared Icaza, Boyd-Bowman and Flint chains, not independent witnesses merely because listed in one compilation.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000201",
+      "citation": "Thomas Hillerkuss, La información de servicios y méritos de Hernán Gómez de Ribera, vecino de Guadalajara en el siglo XVI. Un ejemplo en insensatez y torpeza, Letras Históricas 7 (2012–2013), 193–213",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2096/1853/",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "A02.3 selected direct retrieval",
+      "campaigns": [
+        "A02",
+        "X08"
+      ],
+      "locator": "Printed pp.197–198,202–203,210–211; PDF indices 4,17 visually checked; AGI Guadalajara 47 núm.38, ff.7v–8",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Edited 1584–1585 inquiry: Ana de la Cerda reports Isabel Mejía's marriage to Alonso de la Vera, their daughter Leonor's marriage to Hernán Gómez, four children and other young kin supported by the household. Witness distinguishes personal knowledge from hearsay. Hillerkuss contrasts petition's poverty narrative with slave trading, assets, inheritance disputes and intermarriage. No original folio or independent wealth estimate checked. Opening abstract says 1548, edited inquiry and body date 1584–85; discrepancy retained.",
+      "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000202",
+      "citation": "Lidia Margarita Camacho Gámez, ¿Qué era aquello que hacía un conquistador? El caso de Juan de Zaldívar Oñate y su familia en la Nueva Galicia, 1531–1590, Universidad de Guadalajara MA thesis, January 2020",
+      "url": "https://www.academia.edu/178231978/_Qu%C3%A9_era_aquello_que_hac%C3%ADa_un_conquistador_El_caso_de_Juan_de_Zald%C3%ADvar_O%C3%B1ate_y_su_familia_en_la_Nueva_Galicia_1531_1590",
+      "source_type": "historical scholarship",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A02.3 selected direct retrieval",
+      "campaigns": [
+        "A02",
+        "X08"
+      ],
+      "locator": "HTML 0–1,873–885, printed pp.147–149, table 2 and note 266",
+      "license": null,
+      "rights_status": "A02_limited_facts_only",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Repeats 63 founding members, six Extremadurans; explicitly distinguishes heads of families from inhabitants, lists Pérez among named founders. Later reconstruction, table flattened in HTML, not newly verified enumeration or independent corroboration. Discusses Urquidi family reorganization model as alternative to transplanted intact households. No original records or PDF images examined.",
+      "claim_extraction_status": "comparative_context"
     }
   ]
 }

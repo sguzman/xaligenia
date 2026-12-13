@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "campaign": "A02",
+  "substep": "A02.3",
+  "as_of": "2026-12-13",
+  "checks": [
+    {
+      "id": "CE-A02-01",
+      "claim_ids": [
+        "C-000138",
+        "C-000139",
+        "C-000140"
+      ],
+      "prior_claim_ids": [
+        "C-000124",
+        "C-000125",
+        "C-000127",
+        "C-000022",
+        "C-000023"
+      ],
+      "source_ids": [
+        "S-000194",
+        "S-000182",
+        "S-000123",
+        "S-000201"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Prior extracted Brozas nuclear shares 72.6% and 75.5%, eastern Andalusian 76.4%, Jalostotitlán simple household shares 74% and 72% in separately classified cohorts. These are unlike enumeration units and strata, and sources were not freshly rechecked. New edited 1585 Guadalajara testimony reports Gómez de Ribera/Leonor supporting four children and other young relatives, with poverty and absent dowry cited. This is one earlier elite-connected household rather than a comparable rate. Life cycle, economic conditions and local kinship support are plausible alternatives.",
+      "decision": "No pooled household statistic or diagnostic Extremaduran pattern; retain historical testimony as comparison context, not new claim or matched origin-side household."
+    },
+    {
+      "id": "CE-A02-02",
+      "claim_ids": [
+        "C-000141",
+        "C-000145",
+        "C-000146"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000196",
+        "S-000197",
+        "S-000006",
+        "S-000037",
+        "S-000038",
+        "S-000033",
+        "S-000034"
+      ],
+      "hypotheses": [
+        "H01",
+        "H05"
+      ],
+      "result": "Sánchez Rubio HTML 59–63 reopened: 281 persons, 47 matched, 193 unlisted, 41 unresolved; parsed 60% remains inconsistent, count sums preserved, print image unavailable. Source acknowledges missing parental, origin and date identifiers; persons with America ties not all emigrants. Published passenger table prior inspection retained. Boyd-Bowman derivatives and shared index noted from earlier access; no fresh inspection. Shared passenger records cannot be counted as independent confirmation.",
+      "decision": "No migration completeness estimate or claim of illegal migration from unmatched records. Distinguish documented licences from voyages."
+    },
+    {
+      "id": "CE-A02-03",
+      "claim_ids": [
+        "C-000149",
+        "C-000150",
+        "C-000151"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000198",
+        "S-000200",
+        "S-000202",
+        "S-000195",
+        "S-000041"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H05"
+      ],
+      "result": "Camacho Gámez thesis p.147 note 266 distinguishes 63 founding household heads from inhabitants, repeats six extremeños; UDG uses inhabitants. Keep unit discrepancy unresolved until original enumeration checked; do not use as whole population. UNM Pérez entry cites origin in Villa de la Torre, Badajoz, 1544 Guadalajara residence, and 1551 local probanza; arrival dates vary across referenced accounts. Distinct local records in compilation strengthen candidate individual link but originals uninspected. Prior Valverde appointment-not-residence and late colonial nonenumeration retained, not rechecked.",
+      "decision": "One strengthened named origin–destination candidate; no verified linked voyage or matched practices. No count of descendants, continuous founding-to-1791 trajectory, or promoted graph edge."
+    },
+    {
+      "id": "CE-A02-04",
+      "claim_ids": [
+        "C-000142",
+        "C-000143",
+        "C-000144",
+        "C-000147",
+        "C-000148"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000196",
+        "S-000195",
+        "S-000200",
+        "S-000201"
+      ],
+      "hypotheses": [
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H06"
+      ],
+      "result": "Reopened Camargo contract excerpts HTML 57–64: conditional transport fees and family destination distinguish obligations from payments and arrival. Prior Puebla invitation and Mexico City tailor testimony not rechecked. Pérez documentary summary and Hillerkuss analysis introduce locally formed marriage alliances, dowry involving encomienda claims, slavery, and inheritance disputes. These institutions, coercion and assets can structure family networks independently of origin-side practice. Peru and Puebla examples remain external comparators.",
+      "decision": "Support bounded family and contractual activity, not a region-specific work ethic or uniform lineage tradition. Do not infer household continuity from named relatives alone."
+    },
+    {
+      "id": "CE-A02-05",
+      "claim_ids": [
+        "C-000147",
+        "C-000149",
+        "C-000150"
+      ],
+      "prior_claim_ids": [],
+      "source_ids": [
+        "S-000195",
+        "S-000198",
+        "S-000200",
+        "S-000201"
+      ],
+      "hypotheses": [
+        "H02",
+        "H04",
+        "H05"
+      ],
+      "result": "Hillerkuss p.197 visually checked: editor challenges merits petition's lifelong-poverty account using references to profitable slave trading and unequal inheritance. Published p.210 witness statement differentiates known kin relations from hearsay about earlier events. AGI Guadalajara 47 no.38 dated 1584–85 in edition despite abstract's 1548; preserve discrepancy. UNM notes share some Icaza, Flint and Romero source chains; no original folios or independent wealth values checked.",
+      "decision": "Treat testimony as interested and attributed; retain contradictory portrayals, avoid ethnic character generalization, and separate kinship from wealth and actual grant of royal reward."
+    },
+    {
+      "id": "CE-A02-06",
+      "claim_ids": [
+        "C-000138",
+        "C-000140",
+        "C-000146",
+        "C-000148",
+        "C-000149"
+      ],
+      "prior_claim_ids": [
+        "C-000022",
+        "C-000023"
+      ],
+      "source_ids": [
+        "S-000194",
+        "S-000197",
+        "S-000195",
+        "S-000123",
+        "S-000201",
+        "S-000202"
+      ],
+      "hypotheses": [
+        "H01",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "result": "Camacho pp.148–149 discusses Urquidi's model of reorganization of kin support after migration, not wholesale transplantation of Spanish family structures. New 1585 edited testimony offers a bounded local example of supporting affinal kin; does not establish mechanism or regional origin. Prior Brozas and Jalostotitlán observations not freshly inspected. No matched age, marital status, rural/urban, class or legal-category strata. Women's testimony accessed through merits process, not representative of women or servants.",
+      "decision": "Local reorganization and adaptation remain viable; require matched dated practices on both sides and independent controls before promoting transmission."
+    }
+  ],
+  "access": [
+    {
+      "source_id": "S-000200",
+      "url": "https://coronado.unm.edu/node/7896",
+      "outcome": "html_passages_read",
+      "locator": "HTML 25–39,102–130,191–204; AGI México 1064 L.1 fol.237r; Justicia 339 N.2 and N.1 R.3; Patronato 181 R.14/7",
+      "note": "Curated research entry reports Villa de la Torre in Badajoz origin and residence in Guadalajara. Documentary notes cite different New Spain arrival dates 1529, 1531, 1536; 1544 residency and 1551 probanza, marriage alliance and encomienda-related dowry. Notes report slave trading and competing portrayals of wealth. No archival folios or full Flint edition inspected. Shared Icaza, Boyd-Bowman and Flint chains, not independent witnesses merely because listed in one compilation."
+    },
+    {
+      "source_id": "S-000201",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2096/1853/",
+      "outcome": "pdf_selected_pages_image_checked",
+      "locator": "Printed pp.197–198,202–203,210–211; PDF indices 4,17 visually checked; AGI Guadalajara 47 núm.38, ff.7v–8",
+      "note": "Edited 1584–1585 inquiry: Ana de la Cerda reports Isabel Mejía's marriage to Alonso de la Vera, their daughter Leonor's marriage to Hernán Gómez, four children and other young kin supported by the household. Witness distinguishes personal knowledge from hearsay. Hillerkuss contrasts petition's poverty narrative with slave trading, assets, inheritance disputes and intermarriage. No original folio or independent wealth estimate checked. Opening abstract says 1548, edited inquiry and body date 1584–85; discrepancy retained."
+    },
+    {
+      "source_id": "S-000202",
+      "url": "https://www.academia.edu/178231978/_Qu%C3%A9_era_aquello_que_hac%C3%ADa_un_conquistador_El_caso_de_Juan_de_Zald%C3%ADvar_O%C3%B1ate_y_su_familia_en_la_Nueva_Galicia_1531_1590",
+      "outcome": "html_passages_read",
+      "locator": "HTML 0–1,873–885, printed pp.147–149, table 2 and note 266",
+      "note": "Repeats 63 founding members, six Extremadurans; explicitly distinguishes heads of families from inhabitants, lists Pérez among named founders. Later reconstruction, table flattened in HTML, not newly verified enumeration or independent corroboration. Discusses Urquidi family reorganization model as alternative to transplanted intact households. No original records or PDF images examined."
+    },
+    {
+      "source_id": "S-000196",
+      "url": "https://www.academia.edu/65467712/La_emigraci%C3%B3n_extreme%C3%B1a_a_Indias_en_las_fuentes_locales_los_protocolos_notariales_de_Trujillo_durante_el_siglo_XVI",
+      "outcome": "html_passages_reopened",
+      "locator": "HTML 56–65",
+      "note": "Counts and contracts rechecked; parsed percentage unresolved. State archives bibliographic catalogue direct retrieval failed; no print image accessed."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin-side practice",
+        "status": "partial",
+        "note": "Brozas later household sample, not Pérez family origin household."
+      },
+      {
+        "id": "B2",
+        "label": "Named origin and migration route",
+        "status": "partial",
+        "note": "UNM cited Badajoz origin and conflicting arrival dates, no voyage record inspected."
+      },
+      {
+        "id": "B3",
+        "label": "Linked local residence",
+        "status": "partial",
+        "note": "Multiple documentary references to Guadalajara residence and later kin, compiled and edited rather than original folios."
+      },
+      {
+        "id": "B4",
+        "label": "Same dated practice observed on both sides",
+        "status": "not_met"
+      },
+      {
+        "id": "B5",
+        "label": "Independent matched comparisons addressing alternatives",
+        "status": "not_met"
+      }
+    ],
+    "edge_promoted": false
+  },
+  "missing_voices": [
+    "Pérez original origin and passenger documents, local residence and marriage/inheritance records",
+    "Dated origin household and matched Jalisco household practice",
+    "Indigenous and enslaved people's own testimony, ordinary families and servants",
+    "Comparable enumeration units, class, age and household status strata"
+  ],
+  "source_dependence": [
+    "UNM compilation cites Icaza, Boyd-Bowman, Flint and later local histories",
+    "Hillerkuss shares some underlying citations with UNM; distinct 1584–85 edited inquiry, no original folio",
+    "Camacho founding account repeats prior 63/6 counts; no independently verified enumeration",
+    "Earlier household and passenger comparisons carried forward rather than independently re-read"
+  ],
+  "new_sources": [
+    "S-000200",
+    "S-000201",
+    "S-000202"
+  ],
+  "new_claim_ids": [],
+  "read_counts": {
+    "new_sources": 3,
+    "new_pdf_page_images_checked": 2,
+    "edited_historical_document_passages_read": 1,
+    "new_original_historical_manuscripts_inspected": 0
+  },
+  "decision": "O02 remains candidate; one stronger named Extremadura–Guadalajara origin/residence lead and multigenerational local testimony, not a verified linked practice chain. No promoted edge or new claim ID."
+}

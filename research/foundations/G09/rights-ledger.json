@@ -5207,6 +5207,78 @@
         "relicense_third_party_material"
       ],
       "notes": "Abstract identifies return migration, goods, capital and ideas as research themes. Full volume not opened; no substantive claim from abstract."
+    },
+    {
+      "source_id": "S-000200",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction; verify underlying archive references.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Curated research entry reports Villa de la Torre in Badajoz origin and residence in Guadalajara. Documentary notes cite different New Spain arrival dates 1529, 1531, 1536; 1544 residency and 1551 probanza, marriage alliance and encomienda-related dowry. Notes report slave trading and competing portrayals of wealth. No archival folios or full Flint edition inspected. Shared Icaza, Boyd-Bowman and Flint chains, not independent witnesses merely because listed in one compilation."
+    },
+    {
+      "source_id": "S-000201",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "pdf_selected_pages_image_checked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction; verify underlying archive references.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Edited 1584–1585 inquiry: Ana de la Cerda reports Isabel Mejía's marriage to Alonso de la Vera, their daughter Leonor's marriage to Hernán Gómez, four children and other young kin supported by the household. Witness distinguishes personal knowledge from hearsay. Hillerkuss contrasts petition's poverty narrative with slave trading, assets, inheritance disputes and intermarriage. No original folio or independent wealth estimate checked. Opening abstract says 1548, edited inquiry and body date 1584–85; discrepancy retained."
+    },
+    {
+      "source_id": "S-000202",
+      "policy_id": null,
+      "reviewed_on": "2026-12-13",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "html_passages_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction; verify underlying archive references.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Repeats 63 founding members, six Extremadurans; explicitly distinguishes heads of families from inhabitants, lists Pérez among named founders. Later reconstruction, table flattened in HTML, not newly verified enumeration or independent corroboration. Discusses Urquidi family reorganization model as alternative to transplanted intact households. No original records or PDF images examined."
     }
   ]
 }
