@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A13",
+  "substep": "A13.1",
+  "scope": "Bounded access investigation; no new claim IDs allocated",
+  "routes": [
+    {
+      "source_id": "S-000136",
+      "scope": "A13-T",
+      "outcome": "abstract_rechecked_prior_pdf_retained",
+      "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/view/317",
+      "locator": "HTML 51–57; prior printed pp.91,95,113 image checks retained",
+      "note": "Modern comparison, multiple possible pathways, authors explicitly distinguish technique from ancestry; reuse C-000063/064, no new PDF inspection."
+    },
+    {
+      "source_id": "S-000137",
+      "scope": "A13-T",
+      "outcome": "abstract_read",
+      "url": "https://agris.fao.org/search/en/providers/122535/records/65df9cd60f3e94b9e5da8523",
+      "locator": "HTML 22, AGRIS abstract",
+      "note": "Authors' Philippine adaptation hypothesis; full article not opened. No claim from abstract alone."
+    },
+    {
+      "source_id": "S-000138",
+      "scope": "A13-T",
+      "outcome": "prior_pdf_read_retained_not_retested",
+      "url": "https://ezcurralab.ucr.edu/sites/default/files/2020-05/zizumbo_et_al-econ_botany.pdf",
+      "locator": "Prior R03 p.413 image check, pp.414–415 parsed",
+      "note": "No fresh PDF analysis. Experimental feasibility, not ancient operation; reuse C-000065 if supported."
+    },
+    {
+      "source_id": "S-000139",
+      "scope": "A13-T",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/44648700/Pre_Hispanic_Distillation_A_Biomolecular_Archaeological_Investigation",
+      "locator": "HTML 92–99, discussion",
+      "note": "Negative selected biomarker result, preservation caveat, and ambiguous 1535 Oviedo terminology. No new archaeological item inspected. Reuse C-000066; historical quotation not independently inspected."
+    },
+    {
+      "source_id": "S-000140",
+      "scope": "A13-T",
+      "outcome": "direct_failed_prior_index_retained",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352409X18302001",
+      "locator": "Direct open failed; prior abstract index retained",
+      "note": "Archaeomagnetic dating lead only; oven age not proof of distillation."
+    },
+    {
+      "source_id": "S-000165",
+      "scope": "A13-J",
+      "outcome": "html_passages_read",
+      "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+      "locator": "HTML 70–78, ficha 55",
+      "note": "Isabel's reported Mexico City birth and parents described as chinos, local residence and marriage allegations; no parents' birthplace established. Reuse C-000103, original file uninspected."
+    },
+    {
+      "source_id": "S-000170",
+      "scope": "A13-M",
+      "outcome": "html_passages_read",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+      "locator": "HTML 3–18,84–91; journal landing lines 10–35,54–55",
+      "note": "Colima provisioning route, 1636 Bartolomé Vázquez judicial episode and 1642 mixed-population office election; no original files inspected, authority scope uncertain. Colima is external comparator, not Jalisco settlement."
+    },
+    {
+      "source_id": "S-000171",
+      "scope": "A13-M",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/106043676/Microhistoria_global_de_una_escritura_peregrina_el_alfabeto_filipino_baybayin_en_Colima_de_la_Nueva_Espa%C3%B1a_1600_1604_",
+      "locator": "HTML 10–24,52–56,96,116–125; printed pp.87–89,96–98,106,110–112; AHMC sección B caja 49 exp.7 pos.8 ff.21–32v (note 22)",
+      "note": "Three signatories studied; selected text describes named workers, signatures, court records and source-side Chirino quotation. No signature image or original manuscript inspected; source-side quotation not independently verified; same researcher as S-000170/173."
+    },
+    {
+      "source_id": "S-000172",
+      "scope": "A13-J",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+      "locator": "HTML 14–16,233–256,367–370,558–560; printed pp.59–62,82–83,132–133, annex 5",
+      "note": "1675 edited will identifies Osaka origin and Guadalajara residence/occupation; includes spouse and burial/endowment provisions. Authors explicitly report original testament not found. Orthography modernized. Route and tutor speculative, not verified. Elite household also participated in slavery; do not generalize one person or infer present ancestry. No underlying archival record or figure inspected."
+    },
+    {
+      "source_id": "S-000173",
+      "scope": "A13-M",
+      "outcome": "html_passages_read",
+      "url": "https://www.academia.edu/2015205/De_porcelanas_chinas_y_otros_menesteres_Cultura_material_de_origen_asi%C3%A1tico_en_Colima_siglos_XVI_XVII",
+      "locator": "HTML 129–133, notes 77–79; section Los objetos y sus rutas comerciales",
+      "note": "Selected 1616 inventory and 1624 shipping example; author notes limits in reconstructing owners and object routes. SciELO direct failed. Objects do not establish migrant identity; Machuca research cluster shared."
+    },
+    {
+      "source_id": "S-000174",
+      "scope": "A13-L",
+      "outcome": "html_passages_read",
+      "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+      "locator": "HTML 79–98,111–126",
+      "note": "Interview describes arrival via family restaurant network in 1999, dancing to local music; community representative reports language and cultural activities. Individual and dated account, not population estimate, current status or colonial continuity. No address, personal contact or speculative claims about immigration status adopted."
+    },
+    {
+      "source_id": "S-000175",
+      "scope": "A13-L",
+      "outcome": "abstract_read",
+      "url": "https://www.researchgate.net/publication/345026022_Presencia_japonesa_en_jalisco_httpwwwpublicacionescucshudgmxkiosko2020E-book_Presencia_japonesa_INTERNET_FINALpdf",
+      "locator": "HTML 4–16; book abstract",
+      "note": "Four migration periods and 2018 Nikkei survey identified; full study, sample design, figures and interview material not inspected; no claim extracted. Overlaps Falck research program."
+    },
+    {
+      "source_id": "S-000176",
+      "scope": "A13-M",
+      "outcome": "indexed_abstract_only",
+      "url": "https://pure.psu.edu/en/publications/asian-slaves-in-colonial-mexico-from-chinos-to-indians/",
+      "locator": "Search index abstract only; direct monograph not opened",
+      "note": "Forced migration and legal classification research lead; no claim extraction or uniform route/count inferred."
+    },
+    {
+      "source_id": "S-000177",
+      "scope": "A13-M",
+      "outcome": "indexed_direct_failed",
+      "url": "https://sitios.colmich.edu.mx/relaciones25/index.php/numeros-anteriores/10-articulos/2017-articulo-147-la-migracion-asiatica-libre-al-centro-del-virreinato-novohispano-1565-1700",
+      "locator": "Search index only; Colmich direct open failed",
+      "note": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending."
+    }
+  ],
+  "search_log": [
+    {
+      "scope": "A13-M",
+      "queries": [
+        "Asian slaves New Spain Guadalajara Colima Jalisco chinos Manila galleon Tatiana Seijas historical migration local records",
+        "Manila galleon Asian migration Mexico Colima Jalisco primary documents chinos Guadalajara"
+      ],
+      "outcome": "Machuca Colima judicial and material-culture studies readable; Seijas indexed only; free-migration direct failed; no original travel record."
+    },
+    {
+      "scope": "A13-J",
+      "queries": [
+        "Melba Falck Héctor Palacios Juan de Páez Guadalajara japonés texto Luis Encío Guadalajara siglo XVII"
+      ],
+      "outcome": "2025 edition selected text and testament transcription read; authors report original missing; local 1653 extract reread."
+    },
+    {
+      "scope": "A13-T",
+      "queries": [
+        "Filipinos Colima Jalisco coconut wine distillation 17th century archival study"
+      ],
+      "outcome": "Existing hypotheses rechecked via abstract and HTML, prior PDF evidence retained; no new PDF analysis. No proof of transmission to Jalisco."
+    },
+    {
+      "scope": "A13-L",
+      "queries": [
+        "inmigración china Guadalajara Jalisco siglo XX comunidad china historia testimonio Guadalajara chinos",
+        "Presencia japonesa en Jalisco Melba Falck censo nikkei 2018 pdf Universidad Guadalajara"
+      ],
+      "outcome": "2011 interviews readable; Japanese collection abstract only. Later historical strata and independent community-authored materials incomplete."
+    }
+  ],
+  "independence_notes": [
+    "Machuca S-000170/171/173 one research program and overlapping municipal archives, not three independent confirmations.",
+    "Falck S-000172/175 same researcher; distinct works, no independent replication implied. 2025 edition not an additional original record.",
+    "S-000137/138 overlapping authors; competing precontact experiment and postcontact hypothesis are not independent studies of historical use.",
+    "S-000136/137 modern typological comparison and origin hypothesis distinct from dated documentary migration. S-000139 negative result limited to selected objects."
+  ],
+  "gaps": [
+    "Original 1675 testament not located by authors; no verified Japan–Manila–Mexico route for Páez.",
+    "No independent images of historical signatures or original Colima judicial files inspected.",
+    "No linked dated source-side technique and earliest Jalisco use; 1535 chronicler wording and archaeology need comparison in A13.3.",
+    "Free and forced migration coverage uneven; Seijas book and later Japanese study not read beyond leads.",
+    "No original later migration records or community-authored organization publication inspected."
+  ],
+  "read_counts": {
+    "new_sources": 8,
+    "new_selected_html_works": 5,
+    "new_abstract_or_index_leads": 3,
+    "reused_routes": 6,
+    "new_pdf_pages_image_checked": 0,
+    "edited_historical_document_passages_read": 2,
+    "original_historical_manuscripts_inspected": 0,
+    "claims_allocated": 0
+  },
+  "next": "A13.2 extract bounded dated observations from selected passages, retain existing claim IDs C-000063–066 and C-000103; start C-000112."
+}

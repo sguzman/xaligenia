@@ -3146,14 +3146,15 @@
       "access_status": "pdf_selected_pages_image_checked",
       "license": "CC BY-NC (journal landing page)",
       "scope": "R03-C/R03-S",
-      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected.",
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317. Printed pp.91,95,113 image checked; methods parsed lines 68–71; no primary archival records inspected. A13.1: Modern comparison, multiple possible pathways, authors explicitly distinguish technique from ancestry; reuse C-000063/064, no new PDF inspection. Locator: HTML 51–57; prior printed pp.91,95,113 image checks retained",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
       "access_basis": "R03.1 targeted searches and selected direct retrieval",
       "campaigns": [
         "R03",
         "X08",
-        "X03"
+        "X03",
+        "A13"
       ],
       "rights_status": "R03_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
@@ -3164,14 +3165,15 @@
       "citation": "Daniel Zizumbo-Villarreal and Patricia Colunga-GarcíaMarín, Early coconut distillation and the origins of mezcal and tequila spirits in west-central Mexico, Genetic Resources and Crop Evolution 55 (2008), 493–510. DOI 10.1007/s10722-007-9255-0",
       "url": "https://agris.fao.org/search/en/providers/122535/records/65df9cd60f3e94b9e5da8523",
       "access_status": "indexed_abstract_only",
-      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138.",
+      "notes": "Abstract proposes adaptation of Philippine coconut distillation in Colima; full article not inspected; overlaps authors with S-000138. A13.1: Authors' Philippine adaptation hypothesis; full article not opened. No claim from abstract alone. Locator: HTML 22, AGRIS abstract",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
       "campaigns": [
         "R03",
         "X08",
-        "A08"
+        "A08",
+        "A13"
       ],
       "license": null,
       "allowed_uses": "Original limited factual notes and links only",
@@ -3183,14 +3185,15 @@
       "citation": "Daniel Zizumbo-Villarreal et al., Distillation in Western Mesoamerica before European Contact, Economic Botany 63 (2009), 413–426",
       "url": "https://ezcurralab.ucr.edu/sites/default/files/2020-05/zizumbo_et_al-econ_botany.pdf",
       "access_status": "pdf_selected_page_image_checked",
-      "notes": "Printed p.413 image checked; pp.414–415 parsed. Experimental feasibility, not demonstrated historic use. Copyright NY Botanical Garden Press, no reuse clearance.",
+      "notes": "Printed p.413 image checked; pp.414–415 parsed. Experimental feasibility, not demonstrated historic use. Copyright NY Botanical Garden Press, no reuse clearance. A13.1: No fresh PDF analysis. Experimental feasibility, not ancient operation; reuse C-000065 if supported. Locator: Prior R03 p.413 image check, pp.414–415 parsed",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
       "campaigns": [
         "R03",
         "X08",
-        "A08"
+        "A08",
+        "A13"
       ],
       "license": null,
       "allowed_uses": "Original limited factual notes and links only",
@@ -3202,14 +3205,15 @@
       "citation": "Patrick E. McGovern et al., Pre-Hispanic Distillation? A Biomolecular Archaeological Investigation, Open Access Journal of Archaeology and Anthropology 1(2), 2019, DOI 10.33552/OAJAA.2019.01.000509",
       "url": "https://www.academia.edu/44648700/Pre_Hispanic_Distillation_A_Biomolecular_Archaeological_Investigation",
       "access_status": "html_passages_read",
-      "notes": "Abstract and discussion text (lines 2–5,91–97) inspected; publisher record located, not full PDF verified. Negative chemical result on selected ancient vessels; degradation and sampling caveats.",
+      "notes": "Abstract and discussion text (lines 2–5,91–97) inspected; publisher record located, not full PDF verified. Negative chemical result on selected ancient vessels; degradation and sampling caveats. A13.1: Negative selected biomarker result, preservation caveat, and ambiguous 1535 Oviedo terminology. No new archaeological item inspected. Reuse C-000066; historical quotation not independently inspected. Locator: HTML 92–99, discussion",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
       "campaigns": [
         "R03",
         "X08",
-        "A08"
+        "A08",
+        "A13"
       ],
       "license": null,
       "allowed_uses": "Original limited factual notes and links only",
@@ -3221,14 +3225,15 @@
       "citation": "Avto Goguitchaichvili et al., Archaeomagnetic evidence of pre-Hispanic origin of Mezcal, Journal of Archaeological Science: Reports 21 (2018), 504–511",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352409X18302001",
       "access_status": "indexed_abstract_only",
-      "notes": "Abstract reports dating of burned artifacts in Xochitécatl-Cacaxtla, Tlaxcala; full study not read. Date of oven use distinct from demonstrated distillation.",
+      "notes": "Abstract reports dating of burned artifacts in Xochitécatl-Cacaxtla, Tlaxcala; full study not read. Date of oven use distinct from demonstrated distillation. A13.1: Archaeomagnetic dating lead only; oven age not proof of distillation. Locator: Direct open failed; prior abstract index retained",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R03.3 targeted search, selected retrieval and page image checks",
       "campaigns": [
         "R03",
         "X08",
-        "A08"
+        "A08",
+        "A13"
       ],
       "license": null,
       "allowed_uses": "Original limited factual notes and links only",
@@ -3714,7 +3719,7 @@
       "license": "Unverified reproduction rights; no copying",
       "rights_status": "A12_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used. A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used. A12.2 selected passages reinspected; see claims.json for exact locators and limits. A13.1: Isabel's reported Mexico City birth and parents described as chinos, local residence and marriage allegations; no parents' birthplace established. Reuse C-000103, original file uninspected. Locator: HTML 70–78, ficha 55",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -3791,6 +3796,158 @@
       "allowed_uses": "Original limited factual notes and links only",
       "notes": "Interviewee self-identifies with Jalisco and Guanajuato roots, recounts family sugarcane work in Tala and identity reflection through workshops. Lived account of self-identification, not independently verified genealogy or colonial transmission. No personal contact or unnecessary phenotypic details retained. Exact edition date and item rights not verified.",
       "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000170",
+      "citation": "Claudia Paulina Machuca Chávez, El alcalde de los chinos en la Provincia de Colima durante el siglo XVII: Un sistema de representación en torno a un oficio, Letras Históricas 1 (2009–2010 issue; portal 2015)",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/2050/6286?inline=1",
+      "source_type": "historical scholarship from colonial municipal records",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-M",
+      "locator": "HTML 3–18,84–91; journal landing lines 10–35,54–55",
+      "license": "CC BY-NC 4.0 (journal policy, no commercial clearance)",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Colima provisioning route, 1636 Bartolomé Vázquez judicial episode and 1642 mixed-population office election; no original files inspected, authority scope uncertain. Colima is external comparator, not Jalisco settlement.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000171",
+      "citation": "Paulina Machuca, Microhistoria global de una escritura peregrina: el alfabeto filipino baybayin en Colima de la Nueva España (1600–1604), Allpanchis 90 (2022), 85–121",
+      "url": "https://www.academia.edu/106043676/Microhistoria_global_de_una_escritura_peregrina_el_alfabeto_filipino_baybayin_en_Colima_de_la_Nueva_Espa%C3%B1a_1600_1604_",
+      "source_type": "historical scholarship and interpreted historical signatures",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-M",
+      "locator": "HTML 10–24,52–56,96,116–125; printed pp.87–89,96–98,106,110–112; AHMC sección B caja 49 exp.7 pos.8 ff.21–32v (note 22)",
+      "license": "Item rights unverified",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Three signatories studied; selected text describes named workers, signatures, court records and source-side Chirino quotation. No signature image or original manuscript inspected; source-side quotation not independently verified; same researcher as S-000170/173.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000172",
+      "citation": "Melba Falck Reyes and Héctor Palacios, El japonés que conquistó Guadalajara: La historia de Juan de Páez en la Guadalajara del siglo XVII, UdeG/BPEJ, 2025 edition",
+      "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+      "source_type": "historical monograph and edited testament",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-J",
+      "locator": "HTML 14–16,233–256,367–370,558–560; printed pp.59–62,82–83,132–133, annex 5",
+      "license": "Edition-specific permissions for images stated; no reuse clearance",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "1675 edited will identifies Osaka origin and Guadalajara residence/occupation; includes spouse and burial/endowment provisions. Authors explicitly report original testament not found. Orthography modernized. Route and tutor speculative, not verified. Elite household also participated in slavery; do not generalize one person or infer present ancestry. No underlying archival record or figure inspected.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000173",
+      "citation": "Paulina Machuca, De porcelanas chinas y otros menesteres. Cultura material de origen asiático en Colima, siglos XVI–XVII, Relaciones 131 (2012), 77–134",
+      "url": "https://www.academia.edu/2015205/De_porcelanas_chinas_y_otros_menesteres_Cultura_material_de_origen_asi%C3%A1tico_en_Colima_siglos_XVI_XVII",
+      "source_type": "historical material culture scholarship from inventories",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-M",
+      "locator": "HTML 129–133, notes 77–79; section Los objetos y sus rutas comerciales",
+      "license": "Item rights unverified",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Selected 1616 inventory and 1624 shipping example; author notes limits in reconstructing owners and object routes. SciELO direct failed. Objects do not establish migrant identity; Machuca research cluster shared.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000174",
+      "citation": "El Informador, Kim, tres restaurantes en 12 años, 29 December 2011",
+      "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+      "source_type": "dated newspaper interviews with migrant and community representative",
+      "access_date": "2026-12-13",
+      "access_status": "html_passages_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-L",
+      "locator": "HTML 79–98,111–126",
+      "license": "Copyright newspaper; limited factual notes only",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Interview describes arrival via family restaurant network in 1999, dancing to local music; community representative reports language and cultural activities. Individual and dated account, not population estimate, current status or colonial continuity. No address, personal contact or speculative claims about immigration status adopted.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000175",
+      "citation": "Melba Falck Reyes (coord.), Presencia japonesa en Jalisco, UdeG, 2020, ISBN 978-607-547-803-6",
+      "url": "https://www.researchgate.net/publication/345026022_Presencia_japonesa_en_jalisco_httpwwwpublicacionescucshudgmxkiosko2020E-book_Presencia_japonesa_INTERNET_FINALpdf",
+      "source_type": "edited collection abstract lead",
+      "access_date": "2026-12-13",
+      "access_status": "abstract_read",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-L",
+      "locator": "HTML 4–16; book abstract",
+      "license": "Item rights unverified",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Four migration periods and 2018 Nikkei survey identified; full study, sample design, figures and interview material not inspected; no claim extracted. Overlaps Falck research program.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000176",
+      "citation": "Tatiana Seijas, Asian Slaves in Colonial Mexico: From Chinos to Indians (2014), university publication record",
+      "url": "https://pure.psu.edu/en/publications/asian-slaves-in-colonial-mexico-from-chinos-to-indians/",
+      "source_type": "monograph metadata and abstract lead",
+      "access_date": "2026-12-13",
+      "access_status": "indexed_abstract_only",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-M",
+      "locator": "Search index abstract only; direct monograph not opened",
+      "license": "Item rights unverified",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Forced migration and legal classification research lead; no claim extraction or uniform route/count inferred.",
+      "claim_extraction_status": "not_started"
+    },
+    {
+      "id": "S-000177",
+      "citation": "La migración asiática libre al centro del virreinato novohispano, 1565–1700, Relaciones (2016 issue lead)",
+      "url": "https://sitios.colmich.edu.mx/relaciones25/index.php/numeros-anteriores/10-articulos/2017-articulo-147-la-migracion-asiatica-libre-al-centro-del-virreinato-novohispano-1565-1700",
+      "source_type": "indexed historical scholarship lead",
+      "access_date": "2026-12-13",
+      "access_status": "indexed_direct_failed",
+      "access_basis": "A13.1 bounded search and selected direct HTML retrieval",
+      "campaigns": [
+        "A13"
+      ],
+      "scope": "A13-M",
+      "locator": "Search index only; Colmich direct open failed",
+      "license": "Item rights unverified",
+      "rights_status": "A13_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only; no copied source expression or figures",
+      "notes": "Free migration, named occupations and Colima settlement lead; no indexed counts adopted; full text and bibliographic detail pending.",
+      "claim_extraction_status": "not_started"
     }
   ]
 }
