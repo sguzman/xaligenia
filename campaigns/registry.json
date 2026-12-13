@@ -394,7 +394,7 @@
       "group": "Emergent regional folkways",
       "title": "Valles, southern Jalisco and coastal west",
       "deliverable": "Distinguish valleys, towns and coastal populations; refine geography from sources.",
-      "status": "queued",
+      "status": "in_progress",
       "depends_on": [
         "G01",
         "G02",
@@ -402,7 +402,18 @@
         "R01",
         "R02"
       ],
-      "execution_plan": "research/regions/R03/plan.json"
+      "execution_plan": "research/regions/R03/plan.json",
+      "substep_status": {
+        "R03.1": "complete_bounded_access_test",
+        "R03.2": "next",
+        "R03.3": "queued",
+        "R03.4": "queued"
+      },
+      "outputs": [
+        "research/regions/R03/plan.json",
+        "research/regions/R03/access.json",
+        "research/regions/R03/README.md"
+      ]
     },
     {
       "id": "R04",

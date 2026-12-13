@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "substep": "R03.1",
+  "scope_searches": [
+    {
+      "scope": "R03-V",
+      "queries": [
+        "Amatitán Tequila Goyas pérdida tierras creación ejidos Ameca historia haciendas Jalisco"
+      ],
+      "result": "Two new substantive reads (one existing source upgraded)."
+    },
+    {
+      "scope": "R03-S",
+      "queries": [
+        "Sayula Autlán Jalisco historia colonial indígenas salinas pueblos historia siglo XVII",
+        "Goyas Normatividad y conflicto Sayula propiedad tierra pueblos indios revista",
+        "Autlán Jalisco colonial historia vida cotidiana pueblos indios sal comercio artículo"
+      ],
+      "result": "One substantive PDF; Autlán-specific household sources still not obtained."
+    },
+    {
+      "scope": "R03-C",
+      "queries": [
+        "Villa Purificación Jalisco costa colonial historia salinas población indígena siglo XVII estudio",
+        "Goyas Selvas yermas pueblos indios desaparecidos costa sur Nueva Galicia revista pdf",
+        "PARES mapa villa Nuestra Señora Purificación jurisdicción MP México 295",
+        "Nayarit costa altiplanicie momento contacto Marina Anguiano libro UNAM",
+        "Valenzuela Zapata Regalado Mizoguchi 2008 mezcal destilación Nueva Galicia México cuenca pacifico"
+      ],
+      "result": "One substantive HTML; two abstracts; map indexed only, direct failed."
+    }
+  ],
+  "routes": [
+    {
+      "source_id": "S-000090",
+      "scope": "R03-V",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+      "outcome": "selected_pdf_pages_read",
+      "locator": "Printed pp.50,54,58 (PDF indices 1,5,9); image checked",
+      "notes": "AIPJ Tierras y aguas 1st collection book 10 exp.20, 2nd collection vol.39 exp.1; AHAJ Amatitán exp.70. Earlier colonial land arrangements and 20th-century social conflict separated."
+    },
+    {
+      "source_id": "S-000131",
+      "scope": "R03-V",
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+      "outcome": "html_passages_read",
+      "locator": "HTML paragraphs on repatriation and seasonal labor, and El Cabezón petition of 20 October 1935; lines 86–95,149–156; DOI 10.18234/secuencia.v0i92.1337. No original records.",
+      "rights": "not established"
+    },
+    {
+      "source_id": "S-000132",
+      "scope": "R03-S",
+      "url": "https://revistas.uas.edu.mx/index.php/ESCRIPTA/en/article/download/111/120/243",
+      "outcome": "pdf_selected_page_image_checked",
+      "locator": "Printed p.147 image checked, pp.149–151 parsed. Distinct legal norms and overlapping jurisdiction; archive references on p.150 notes 3–4; no original law or land file inspected.",
+      "rights": "CC BY-ND 4.0 (journal landing page)"
+    },
+    {
+      "source_id": "S-000133",
+      "scope": "R03-C",
+      "url": "https://revistas.unal.edu.co/index.php/historelo/article/download/53481/html/311739?inline=1",
+      "outcome": "html_passages_read",
+      "locator": "HTML lines 94–100,123–126,148–152,203–209 inspected; San Juan Cacoma, salt supply, cattle and settlement disappearance; author explicitly notes no evidence establishing salt extraction as cause of disappearance. Pagination differs by language edition; use section and note locators.",
+      "rights": "CC BY-NC-ND 4.0 (journal landing page)"
+    },
+    {
+      "source_id": "S-000134",
+      "scope": "R03-C",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/21154",
+      "outcome": "indexed_catalog_direct_failed",
+      "locator": "Catalog indexed, direct retrieval failed. Map also cited in S-000133 note 31; no image inspected or reproduced.",
+      "rights": "not established"
+    },
+    {
+      "source_id": "S-000135",
+      "scope": "R03-C",
+      "url": "https://revistas.inah.gob.mx/index.php/dimension/article/view/8540",
+      "outcome": "abstract_read",
+      "locator": "Abstract and bibliographic metadata inspected; reviewed book not read. Comparative Nayarit lead only.",
+      "rights": "CC BY-NC-SA 4.0 (portal notice)"
+    },
+    {
+      "source_id": "S-000136",
+      "scope": "R03-C/R03-S",
+      "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/view/317",
+      "outcome": "abstract_read",
+      "locator": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317.",
+      "rights": "CC BY-NC (journal landing page)"
+    },
+    {
+      "source_id": "S-000077",
+      "scope": "R03-S",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+      "outcome": "prior_read_reused_not_retested",
+      "locator": "R01 ED01, manuscript lines 1–25; C-000001–003",
+      "notes": "Refer to existing claims, no duplication."
+    },
+    {
+      "source_id": "S-000089",
+      "scope": "R03-V",
+      "url": "https://www.scielo.cl/scielo.php?pid=S0717-88322019000200183&script=sci_arttext",
+      "outcome": "prior_read_reused_not_retested",
+      "locator": "G07, conclusion and bibliography lines 344–358",
+      "notes": "No new direct read."
+    },
+    {
+      "source_id": "S-000024",
+      "scope": "all",
+      "url": "https://books.google.com.mx/books?hl=es&id=IkUWAAAAYAAJ&lr=&num=20",
+      "outcome": "indexed_book_preview_only",
+      "locator": "Search result edition metadata; full text not obtained",
+      "notes": "Arregui remains primary edition lead."
+    },
+    {
+      "source_id": "S-000069",
+      "scope": "all",
+      "url": "https://bpej.udg.mx/node/267",
+      "outcome": "prior_catalog_reused_not_retested",
+      "locator": "R01 access log",
+      "notes": "No new original record inspection."
+    }
+  ],
+  "extraction_leads": [
+    {
+      "scope": "R03-V",
+      "source_id": "S-000090",
+      "locator": "pp.50,54,58",
+      "question": "Contrast communal grazing/maize and distilling demand for wood; later occupation diversity, claims of Indigenous identity and competing explanations for land transfers. Distinguish allegations and legal titles from actual possession."
+    },
+    {
+      "scope": "R03-V",
+      "source_id": "S-000131",
+      "locator": "HTML lines 94–95,153–156",
+      "question": "Compare El Cabezón 1935 land petition, seasonal workers, transport and crop diversity to agave specialization; original interviews and agrarian files pending."
+    },
+    {
+      "scope": "R03-S",
+      "source_id": "S-000132",
+      "locator": "p.147; pp.150–151 notes 3–4",
+      "question": "Compare jurisdiction-dependent land entitlements and conflict; AGI Guadalajara 231 L.4 ff.233–236, AIPJ Tierras y aguas 2nd collection vol.159 exp.18 as cited. Exact original not inspected."
+    },
+    {
+      "scope": "R03-C",
+      "source_id": "S-000133",
+      "locator": "HTML lines 123–126,149–152; notes 22,31–35",
+      "question": "Use Cacoma 1629 census and 1777 abandoned orchards as leads for domestic landscape and mortality; salt routes and food provisioning; distinguish author's seasonal analogy from direct local evidence."
+    },
+    {
+      "scope": "R03-C/R03-S",
+      "source_id": "S-000136",
+      "locator": "Abstract lines 49–58",
+      "question": "Test trans-Pacific technology transfer rather than equating technique with ancestry; route and continuity unverified; substantive article reading pending."
+    }
+  ],
+  "substantive_works_read": 4,
+  "pdf_pages_image_checked": 4,
+  "original_manuscripts_inspected": 0,
+  "notes": "Sources heavily concentrated in land history and Goyas authorship; four works are not four independent author chains. S-000059/053/054 not retested in this tranche; no claims from them. No new claim IDs, no FamilySearch, no purchases, outreach or source files imported."
+}

@@ -2134,8 +2134,8 @@
       "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf#page=2",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-12",
-      "access_status": "indexed_pdf_lead_only",
-      "access_basis": "G07 web search and selected HTML retrieval; PDF results are leads only",
+      "access_status": "pdf_selected_pages_image_checked",
+      "access_basis": "R03.1 publisher PDF; printed pp.50,54,58 image checked; prior indexed lead retained in G07",
       "campaigns": [
         "G07",
         "R03",
@@ -2147,8 +2147,8 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Bibliographic lead for paired-town comparison; PDF not inspected.",
-      "claim_extraction_status": "lead_only"
+      "notes": "Tequila communal land, Amatitán occupations and competing land claims; 2024 issue header inconsistent (137 August on first page, 138 November later); exact issue pending. No item clearance or original files.",
+      "claim_extraction_status": "pending_R03.2"
     },
     {
       "id": "S-000091",
@@ -3033,6 +3033,129 @@
       "allowed_uses": "Original limited factual observations and links only",
       "rights_status": "R02_limited_facts_only",
       "claim_extraction_status": "lead_only"
+    },
+    {
+      "id": "S-000131",
+      "citation": "Angélica Navarro Ochoa and Ramón Goyas Mejía, Desintegración de la hacienda y conformación de ejidos en el valle de Ameca, Jalisco. El caso de la hacienda El Cabezón (2015), Secuencia 92",
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+      "access_status": "html_passages_read",
+      "license": null,
+      "scope": "R03-V",
+      "notes": "HTML paragraphs on repatriation and seasonal labor, and El Cabezón petition of 20 October 1935; lines 86–95,149–156; DOI 10.18234/secuencia.v0i92.1337. No original records.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "X03",
+        "A08",
+        "X09"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
+    },
+    {
+      "id": "S-000132",
+      "citation": "Ramón Goyas Mejía, Normatividad y conflicto. La propiedad de la tierra en los pueblos de indios de la Alcaldía Mayor de Sayula a fines del siglo XVIII, Escripta 1(1), 145–171 (2019 issue; portal 2023)",
+      "url": "https://revistas.uas.edu.mx/index.php/ESCRIPTA/en/article/download/111/120/243",
+      "access_status": "pdf_selected_page_image_checked",
+      "license": "CC BY-ND 4.0 (journal landing page)",
+      "scope": "R03-S",
+      "notes": "Printed p.147 image checked, pp.149–151 parsed. Distinct legal norms and overlapping jurisdiction; archive references on p.150 notes 3–4; no original law or land file inspected.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "X03",
+        "A08",
+        "X09"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
+    },
+    {
+      "id": "S-000133",
+      "citation": "Ramón Goyas Mejía, Selvas yermas. Los pueblos de indios desaparecidos en la costa sur de la Nueva Galicia durante el periodo colonial (2017), HiSTOReLo 9(17), DOI 10.15446/historelo.v9n17.53481",
+      "url": "https://revistas.unal.edu.co/index.php/historelo/article/download/53481/html/311739?inline=1",
+      "access_status": "html_passages_read",
+      "license": "CC BY-NC-ND 4.0 (journal landing page)",
+      "scope": "R03-C",
+      "notes": "HTML lines 94–100,123–126,148–152,203–209 inspected; San Juan Cacoma, salt supply, cattle and settlement disappearance; author explicitly notes no evidence establishing salt extraction as cause of disappearance. Pagination differs by language edition; use section and note locators.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "X03",
+        "A08",
+        "X09"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
+    },
+    {
+      "id": "S-000134",
+      "citation": "AGI, Mapa del curato de la villa de Nuestra Señora de la Purificación y su jurisdicción, MP-MEXICO,295",
+      "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/21154",
+      "access_status": "indexed_catalog_direct_failed",
+      "license": null,
+      "scope": "R03-C",
+      "notes": "Catalog indexed, direct retrieval failed. Map also cited in S-000133 note 31; no image inspected or reproduced.",
+      "source_type": "primary_catalog",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "G04"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
+    },
+    {
+      "id": "S-000135",
+      "citation": "Celia Islas Jiménez, review of Marina Anguiano, Nayarit. Costa y Altiplanicie en el momento del contacto (1992), Dimensión Antropológica 17 (1999), 181–183",
+      "url": "https://revistas.inah.gob.mx/index.php/dimension/article/view/8540",
+      "access_status": "abstract_read",
+      "license": "CC BY-NC-SA 4.0 (portal notice)",
+      "scope": "R03-C",
+      "notes": "Abstract and bibliographic metadata inspected; reviewed book not read. Comparative Nayarit lead only.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "X03",
+        "A08",
+        "X09"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
+    },
+    {
+      "id": "S-000136",
+      "citation": "Ana G. Valenzuela Zapata, Aristarco Regalado Pinedo and Michiko Mizoguchi, Influencia asiática en la producción de mezcal en la costa de Jalisco. El caso de la raicilla, México y la Cuenca del Pacífico 11(33), 91–116 (2008 issue; portal 2015)",
+      "url": "https://mexicoylacuencadelpacifico.cucsh.udg.mx/index.php/mc/article/view/317",
+      "access_status": "abstract_read",
+      "license": "CC BY-NC (journal landing page)",
+      "scope": "R03-C/R03-S",
+      "notes": "Abstract lines 49–58 read; comparative distillation hypothesis for El Tuito, Zapotitlán de Vadillo and La Manzanilla de la Paz; full article not read; route and ancestry not established. DOI 10.32870/mycp.v11i33.317.",
+      "source_type": "secondary_or_finding_aid",
+      "access_date": "2026-12-12",
+      "access_basis": "R03.1 targeted searches and selected direct retrieval",
+      "campaigns": [
+        "R03",
+        "X08",
+        "X03"
+      ],
+      "rights_status": "R03_limited_facts_only",
+      "allowed_uses": "Original limited factual notes and links only",
+      "claim_extraction_status": "pending_R03.2"
     }
   ]
 }
