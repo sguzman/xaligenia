@@ -1897,6 +1897,402 @@
         "relicense_third_party_material"
       ],
       "notes": "Ongoing investigation of stone craft production; not finalized exchange network."
+    },
+    {
+      "source_id": "S-000069",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Institutional inventory, sections 1.1.1–1.1.4; database links listed, individual records not opened."
+    },
+    {
+      "source_id": "S-000070",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "noncommercial_article_license_not_book_clearance",
+      "provider_policy_evidence": [
+        "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/view/7541"
+      ],
+      "access_status": "abstract_read",
+      "rights_holder": null,
+      "license": "CC BY-NC 4.0 (article page)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract and bibliography; Nahuatl death accounts compared with parish book; epidemic hypothesis not confirmed."
+    },
+    {
+      "source_id": "S-000071",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "noncommercial_article_license_not_book_clearance",
+      "provider_policy_evidence": [
+        "https://secuencia.mora.edu.mx/Secuencia/article/view/2126"
+      ],
+      "access_status": "abstract_read",
+      "rights_holder": null,
+      "license": "CC BY-NC 4.0 (article page)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract and bibliography; land conflicts and loss of military privileges as author's interpretation."
+    },
+    {
+      "source_id": "S-000072",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passage on communal land categories and Analco/Mexicaltzingo boundary; original documents not consulted."
+    },
+    {
+      "source_id": "S-000073",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "abstract_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Abstract, DOI 10.31836/lh.29.7444; municipal own revenue, taxes and alternative financing; full text not read."
+    },
+    {
+      "source_id": "S-000074",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passages",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passages on labor allocation, seasonal paid work, and food supply regulation; compare primary records before causal interpretation."
+    },
+    {
+      "source_id": "S-000075",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passages on local devotions, confraternities, parish differentiation; original full article not read."
+    },
+    {
+      "source_id": "S-000076",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "html_passage_read",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Introduction; distinguishes compulsory labor and forced merchandise distribution; author explicitly notes limited Franciscan evidence."
+    },
+    {
+      "source_id": "S-000077",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passages",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed article description of seventeenth-century Nahuatl property dispute; DOI 10.31836/lh.19.6717. No transcription or translation copied."
+    },
+    {
+      "source_id": "S-000078",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "noncommercial_article_license_not_book_clearance",
+      "provider_policy_evidence": [
+        "https://ru.historicas.unam.mx/handle/20.500.12525/5765?show=full"
+      ],
+      "access_status": "indexed_metadata",
+      "rights_holder": null,
+      "license": "CC BY-NC-SA 4.0 (indexed repository metadata)",
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Repository metadata; article title and abstract have different chronological ranges, resolve in A12; no quantitative extraction."
+    },
+    {
+      "source_id": "S-000079",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_failed",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed passages on female religious institutions and Franciscan presence in Analco/Mexicaltzingo; full article inaccessible."
+    },
+    {
+      "source_id": "S-000080",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_passages",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Indexed case of interconnected mining and agricultural enterprises; one elite individual, not representative of all migrants or clergy."
+    },
+    {
+      "source_id": "S-000081",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_direct_no_text",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Directory lead for western notarial archives and custody; direct retrieval returned no readable text."
+    },
+    {
+      "source_id": "S-000082",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_pdf_lead_only",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Bibliographic lead for mission geography and settlement; no PDF page analyzed or numerical claim adopted."
+    },
+    {
+      "source_id": "S-000083",
+      "policy_id": null,
+      "reviewed_on": "2026-12-12",
+      "review_level": "limited_factual_observations",
+      "status": "item_terms_unverified",
+      "provider_policy_evidence": [],
+      "access_status": "indexed_metadata",
+      "rights_holder": null,
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Recheck item terms and original archive permissions; no commercial republication of NC expression without separate basis.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Lead on baptismal books and parish boundaries; no demographic figures extracted."
     }
   ]
 }

@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-12",
+  "scope": "Western Mexico colonial institution baseline; selected 16th–18th century cases",
+  "institutions": [
+    {
+      "id": "IN01",
+      "name": "Indigenous corporate communities and local government",
+      "term": "pueblo / república de indios",
+      "source_id": "S-000072",
+      "records": "Land title, litigation, community office, tribute",
+      "limit": "Do not assume corporate legal recognition meant effective autonomy.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN02",
+      "name": "Urban municipal government",
+      "term": "cabildo / ayuntamiento",
+      "source_id": "S-000073",
+      "records": "Council acts, taxation, food prices and services",
+      "limit": "Distinguish Spanish city council from Indigenous local offices.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN03",
+      "name": "Royal judicial administration",
+      "term": "audiencia",
+      "source_id": "S-000069",
+      "records": "Civil, criminal, fiscal and estate cases",
+      "limit": "Litigated disputes are selected evidence, not normal behavior frequency.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN04",
+      "name": "Parish and diocesan organization",
+      "term": "parroquia / curato / obispado",
+      "source_id": "S-000083",
+      "records": "Baptisms, marriages, burials and visitations",
+      "limit": "Sacramental coverage and boundaries vary; categories are recorded classifications.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN05",
+      "name": "Religious brotherhood",
+      "term": "cofradía",
+      "source_id": "S-000077",
+      "records": "Accounts, property, devotions, mutual aid and disputes",
+      "limit": "Do not assume all brotherhoods had identical charitable or devotional functions.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN06",
+      "name": "Mendicant missions and convents",
+      "term": "misión / convento / doctrina",
+      "source_id": "S-000079",
+      "records": "Mission reports, religious instruction, conversions and settlement",
+      "limit": "Mission reach and local religious practice require separate evidence.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN07",
+      "name": "Female religious institutions",
+      "term": "convento femenino / beaterio",
+      "source_id": "S-000079",
+      "records": "Foundations, finances, education and patronage",
+      "limit": "Elite religious institutions are not a proxy for all women's lives.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN08",
+      "name": "Agrarian enterprises",
+      "term": "hacienda / rancho / labor",
+      "source_id": "S-000074",
+      "records": "Land deeds, leases, crop accounts, workforce and markets",
+      "limit": "Do not equate all estates with identical labor systems.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN09",
+      "name": "Mining enterprises",
+      "term": "real de minas / hacienda de beneficio",
+      "source_id": "S-000080",
+      "records": "Production, contracts, supply and ownership",
+      "limit": "Mining-owner case is not a worker population sample.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN10",
+      "name": "Labor allocation and coercion",
+      "term": "repartimiento / servicio personal",
+      "source_id": "S-000076",
+      "records": "Orders, complaints, wages and enforcement",
+      "limit": "Distinguish legal labor allocation, forced service, debt and wage work.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN11",
+      "name": "African-descended slavery and freedom",
+      "term": "esclavitud / manumisión",
+      "source_id": "S-000078",
+      "records": "Notarial transactions, freedom papers, kinship and court cases",
+      "limit": "Do not infer legal status or ancestry from broad labels.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN12",
+      "name": "Frontier administration and military privileges",
+      "term": "Gobierno de Colotlán",
+      "source_id": "S-000071",
+      "records": "Land grants, militia service, privileges, petitions",
+      "limit": "Distinguish local grants and their enforcement across time.",
+      "status": "institutional_research_unit"
+    },
+    {
+      "id": "IN13",
+      "name": "Private notarial and household arrangements",
+      "term": "escribanía / protocolos",
+      "source_id": "S-000081",
+      "records": "Wills, contracts, inventories and marital property",
+      "limit": "Access and original signatures unresolved.",
+      "status": "institutional_research_unit"
+    }
+  ],
+  "cases": [
+    {
+      "id": "IC01",
+      "place": "Sayula",
+      "period": "17th century",
+      "institution_ids": [
+        "IN05",
+        "IN01"
+      ],
+      "source_id": "S-000077",
+      "observation": "A Nahuatl confraternity complaint concerns the protection of property associated with the brotherhood.",
+      "limit": "Indexed article; manuscript uninspected.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC02",
+      "place": "Zalatitán and San Gaspar",
+      "period": "late 17th century",
+      "institution_ids": [
+        "IN05",
+        "IN04"
+      ],
+      "source_id": "S-000070",
+      "observation": "Researchers cross-check death entries in Nahuatl confraternity accounts against Guadalajara parish records; proposed epidemic not confirmed.",
+      "limit": "Abstract inspected; individual entries uninspected.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC03",
+      "place": "Colotlán",
+      "period": "18th century",
+      "institution_ids": [
+        "IN12",
+        "IN01",
+        "IN08"
+      ],
+      "source_id": "S-000071",
+      "observation": "Author links recurring land disputes in part to efforts to remove frontier military privileges.",
+      "limit": "Author interpretation, abstract read; alternative population-pressure explanation acknowledged.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC04",
+      "place": "Guadalajara",
+      "period": "17th century",
+      "institution_ids": [
+        "IN02"
+      ],
+      "source_id": "S-000073",
+      "observation": "Municipal finances included local taxes and alternative revenue arrangements when ordinary income proved insufficient.",
+      "limit": "Abstract read; actual fiscal books uninspected.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC05",
+      "place": "Analco and Mexicaltzingo",
+      "period": "17th century",
+      "institution_ids": [
+        "IN01",
+        "IN03"
+      ],
+      "source_id": "S-000072",
+      "observation": "Study describes a sketch identifying a river boundary between two communities.",
+      "limit": "Indexed passage; map and original file not checked; no geometry imported.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC06",
+      "place": "Guadalajara wheat supply",
+      "period": "17th century",
+      "institution_ids": [
+        "IN08",
+        "IN10",
+        "IN02"
+      ],
+      "source_id": "S-000074",
+      "observation": "Research reports both allocated labor and seasonal paid employment in the regional agricultural system.",
+      "limit": "Indexed passages; distinguish periods, contracts and competing coercion interpretations.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC07",
+      "place": "Colotlán",
+      "period": "17th–18th centuries",
+      "institution_ids": [
+        "IN10",
+        "IN12"
+      ],
+      "source_id": "S-000076",
+      "observation": "Study treats compulsory labor and forced merchandise distribution as distinct practices associated with officials and soldiers.",
+      "limit": "Introduction read; no generalization to all missions or inhabitants.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC08",
+      "place": "Los Altos",
+      "period": "1648–1800",
+      "institution_ids": [
+        "IN04",
+        "IN05"
+      ],
+      "source_id": "S-000075",
+      "observation": "Study tracks locally selected devotions and religious spaces across three parishes.",
+      "limit": "Indexed only; no direct devotional text read.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC09",
+      "place": "Nueva Galicia mining network",
+      "period": "1676–1698",
+      "institution_ids": [
+        "IN09",
+        "IN08"
+      ],
+      "source_id": "S-000080",
+      "observation": "Case study of a Portuguese cleric who acquired agricultural and mining properties.",
+      "limit": "Indexed passages; selected elite biography.",
+      "status": "provisional_secondary_observation"
+    },
+    {
+      "id": "IC10",
+      "place": "Guadalajara",
+      "period": "16th–18th centuries",
+      "institution_ids": [
+        "IN07",
+        "IN06"
+      ],
+      "source_id": "S-000079",
+      "observation": "Study investigates the foundation of women's religious institutions and their uneven development.",
+      "limit": "Indexed passages; original foundations and records unverified.",
+      "status": "provisional_secondary_observation"
+    }
+  ],
+  "archive_inventory": [
+    {
+      "series": "Civil",
+      "start": 1549,
+      "end": 1821,
+      "catalog_records": 7460,
+      "source_id": "S-000069",
+      "unit": "listed catalog records",
+      "individual_items_read": 0
+    },
+    {
+      "series": "Criminal",
+      "start": 1600,
+      "end": 1821,
+      "catalog_records": 2723,
+      "source_id": "S-000069",
+      "unit": "listed catalog records",
+      "individual_items_read": 0
+    },
+    {
+      "series": "Fiscal",
+      "start": 1580,
+      "end": 1847,
+      "catalog_records": 1863,
+      "source_id": "S-000069",
+      "unit": "listed catalog records",
+      "individual_items_read": 0
+    },
+    {
+      "series": "Bienes Difuntos",
+      "start": 1549,
+      "end": 1824,
+      "catalog_records": 3439,
+      "source_id": "S-000069",
+      "unit": "listed catalog records",
+      "individual_items_read": 0
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "Q01",
+      "question": "Household composition and inheritance",
+      "institution_ids": [
+        "IN03",
+        "IN13",
+        "IN04"
+      ],
+      "method": "Link wills, inventories and sacramental records at item level; preserve conflicting ages and relationships.",
+      "status": "research_question"
+    },
+    {
+      "id": "Q02",
+      "question": "Local speech and collective identity",
+      "institution_ids": [
+        "IN01",
+        "IN05"
+      ],
+      "method": "Prioritize original-language petitions; separate scribal formula from actor's voice.",
+      "status": "research_question"
+    },
+    {
+      "id": "Q03",
+      "question": "Devotion and mutual assistance",
+      "institution_ids": [
+        "IN04",
+        "IN05",
+        "IN07"
+      ],
+      "method": "Compare actual accounts and ritual spending with normative statutes.",
+      "status": "research_question"
+    },
+    {
+      "id": "Q04",
+      "question": "Work, coercion and material culture",
+      "institution_ids": [
+        "IN08",
+        "IN09",
+        "IN10",
+        "IN11"
+      ],
+      "method": "Separate wages, compulsion, slavery and independent production; no romanticized single model.",
+      "status": "research_question"
+    },
+    {
+      "id": "Q05",
+      "question": "Authority and conflict",
+      "institution_ids": [
+        "IN01",
+        "IN02",
+        "IN03",
+        "IN12"
+      ],
+      "method": "Contrast formal law, actual enforcement, litigation and local negotiation.",
+      "status": "research_question"
+    },
+    {
+      "id": "Q06",
+      "question": "Missionization and cultural change",
+      "institution_ids": [
+        "IN06",
+        "IN04",
+        "IN05"
+      ],
+      "method": "Seek dated local evidence of practices and adaptation; no presumed conversion of entire worldview.",
+      "status": "research_question"
+    }
+  ]
+}

@@ -87,10 +87,16 @@
       "group": "Global foundations",
       "title": "Colonial institutions",
       "deliverable": "Trace missions, parishes, pueblos, cabildos, haciendas, mining and labor institutions.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01"
-      ]
+      ],
+      "outputs": [
+        "research/foundations/G06/README.md",
+        "research/foundations/G06/baseline.json",
+        "research/foundations/G06/archive-series.csv"
+      ],
+      "completion_scope": "Initial western institutional taxonomy, provisional case leads and archival routes; primary verification and broader regional reconstruction pending."
     },
     {
       "id": "G07",

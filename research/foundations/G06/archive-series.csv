@@ -1,0 +1,5 @@
+series,start,end,catalog_records,source_id,individual_items_read
+Civil,1549,1821,7460,S-000069,0
+Criminal,1600,1821,2723,S-000069,0
+Fiscal,1580,1847,1863,S-000069,0
+Bienes Difuntos,1549,1824,3439,S-000069,0
