@@ -29,3 +29,7 @@ See [claims](claims.json), [coverage](coverage.csv) and [notes](evidence-notes.m
 ## A03.3 — Bridge test
 
 See [counterevidence](counterevidence.md) and [structured checks](counterevidence.json). Five new claim records; no matched origin/destination pair or validated transmission. A03.4 next.
+
+## A03.4 — Bounded dossier complete
+
+See [audited dossier](DOSSIER.md) and [audit](audit.json). Four claim-type labels normalized; evidence unchanged. Process passed, formation and Salamanca bridge not established. A08 next.

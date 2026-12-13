@@ -178,7 +178,7 @@
       "group": "Ancestral population dossiers",
       "title": "Castile and León",
       "deliverable": "Separate relevant subregions, class differences and institutional traditions.",
-      "status": "in_progress",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -190,7 +190,7 @@
         "A03.1": "complete_bounded_access_test",
         "A03.2": "complete_bounded_claim_extraction",
         "A03.3": "complete_bounded_counterevidence",
-        "A03.4": "next"
+        "A03.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A03/plan.json",
@@ -200,8 +200,11 @@
         "research/ancestral/A03/coverage.csv",
         "research/ancestral/A03/evidence-notes.md",
         "research/ancestral/A03/counterevidence.json",
-        "research/ancestral/A03/counterevidence.md"
-      ]
+        "research/ancestral/A03/counterevidence.md",
+        "research/ancestral/A03/DOSSIER.md",
+        "research/ancestral/A03/audit.json"
+      ],
+      "completion_scope": "Bounded ancestral dossier complete; O03 candidate and C-000034 specific Salamanca bridge unverified."
     },
     {
       "id": "A04",
@@ -260,8 +263,10 @@
       "depends_on": [
         "G01",
         "G02",
-        "G09"
-      ]
+        "G09",
+        "R03"
+      ],
+      "execution_plan": "research/ancestral/A08/plan.json"
     },
     {
       "id": "A09",

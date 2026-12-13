@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "campaign": "A08",
+  "candidate": "O08",
+  "scope": {
+    "focus": "Distinct western Indigenous communities; do not collapse ethnonyms, languages, archaeological traditions or living identities",
+    "community_scopes": [
+      {
+        "id": "I01",
+        "label": "Caxcan/Cazcan",
+        "priority": "contact-era settlements, community action, colonial disruption"
+      },
+      {
+        "id": "I02",
+        "label": "Tecuexe",
+        "priority": "contact-era geography, source labels and language evidence"
+      },
+      {
+        "id": "I03",
+        "label": "Coca",
+        "priority": "local historical attestations and community self-identification; no presumed continuity"
+      },
+      {
+        "id": "I05",
+        "label": "Wixárika",
+        "priority": "dated historical accounts, living community voices and distinct linguistic context"
+      },
+      {
+        "id": "I06",
+        "label": "Naayeri",
+        "priority": "dated Nayarit context, living community voices and linguistic context"
+      }
+    ],
+    "note": "Use G05 stable IDs; I04 Purépecha stays A07. Other western groups may be recorded as leads within existing A08, not invented as new campaign IDs. Separate precolonial archaeology, contact-era labels, colonial changes and contemporary self-description. Avoid treating Spanish archival terminology as a self-identification."
+  },
+  "steps": [
+    {
+      "id": "A08.1",
+      "task": "Retrieve readable ethnohistorical studies, primary editions and community-authored or institutional sources for each of the five scopes. Test Baus Czitrom access and seek independent alternatives; document gaps rather than equating names.",
+      "sources": [
+        "S-000002",
+        "S-000003",
+        "S-000057",
+        "S-000058",
+        "S-000059",
+        "S-000060",
+        "S-000061",
+        "S-000070",
+        "S-000071",
+        "S-000072",
+        "S-000076",
+        "S-000077",
+        "S-000129",
+        "S-000133"
+      ],
+      "acceptance": "Explicit search/access log per community, precise locators and genre/rights; no archaeological-to-modern ancestry assignment or claim from metadata."
+    },
+    {
+      "id": "A08.2",
+      "task": "Extract dated observations on settlements, kinship, land, language, ritual, work, community organization and attributed self/outsider accounts. Keep community and historical windows distinct.",
+      "sources": [
+        "S-000058",
+        "S-000059",
+        "S-000060",
+        "S-000061",
+        "S-000071",
+        "S-000076",
+        "S-000077"
+      ],
+      "acceptance": "New claim IDs from C-000087, community-specific coverage, exact source locators, separate recorded labels from self-identification; reuse prior Sayula, Cacoma and Los Altos claims only where contextual relation supported."
+    },
+    {
+      "id": "A08.3",
+      "task": "Compare continuity/disruption, colonial legal reorganization, intercommunity exchange and rival explanations; seek independent primary/edited evidence and living perspectives without backward projection.",
+      "sources": [
+        "S-000072",
+        "S-000085",
+        "S-000129",
+        "S-000132",
+        "S-000133"
+      ],
+      "acceptance": "Explicit identity/continuity tests and failed links, distinct groups preserved; no inferred extinction, ethnicity from artifacts, or transmission from resemblance."
+    },
+    {
+      "id": "A08.4",
+      "task": "Audit separate community profiles and scope gaps; decide candidate status and route future work within existing campaigns.",
+      "sources": [],
+      "acceptance": "Bounded process and formation gates separate; contemporary and historical evidence distinct, no unvalidated graph edge or publication authorization."
+    }
+  ],
+  "stop_rule": "Bounded retrieval for each community; record failure and accessible alternatives, no indefinite retries, purchases, outreach or FamilySearch absent clearance. Respect public-source rights and community-sensitive knowledge; no reproduction of restricted material.",
+  "rights": "G09 applies; use original factual notes, avoid unnecessary sensitive ritual details, no manuscripts."
+}

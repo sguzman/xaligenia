@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "campaign": "A03",
+  "substep": "A03.4",
+  "scope": "Internal audit of persisted claim and access records only; no external sources newly inspected",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "process": [
+    {
+      "id": "dated_scope",
+      "status": "pass_bounded",
+      "note": "Origin-side 1750s, late colonial destination, retrospective bridge context separated; origin sample is later than proposed early migration."
+    },
+    {
+      "id": "source_locators",
+      "status": "pass_bounded",
+      "note": "Persisted page/section locators and failures present; no source reinspection in this audit."
+    },
+    {
+      "id": "rights_review",
+      "status": "pass_bounded",
+      "note": "Source-level factual-use review; no item clearance or commercial reproduction authorization."
+    },
+    {
+      "id": "genre_and_author_context",
+      "status": "pass_bounded",
+      "note": "Four labels normalized to interpretive_synthesis; claims and evidence unchanged. Indirect oral tradition and author interpretations distinguished from direct testimony."
+    },
+    {
+      "id": "coverage_matrix",
+      "status": "pass_bounded",
+      "note": "Three separate matrices; bridge context never counts as verified migration or transmission. Coverage is narrow, not a culture score."
+    },
+    {
+      "id": "counterevidence_search",
+      "status": "pass_bounded",
+      "note": "Six bounded checks and four archival index queries recorded; no matched origin/destination pair. Failed search not evidence of absence."
+    },
+    {
+      "id": "alternative_explanations",
+      "status": "pass_bounded",
+      "note": "Six rivals assessed; institutional, ecological, class and record-selection explanations remain plausible."
+    },
+    {
+      "id": "source_independence_review",
+      "status": "pass_bounded",
+      "note": "Five claim-bearing work clusters; two Salamanca studies share fiscal source system, Fábregas/Tomé one research program, destination studies not matched origin replication."
+    },
+    {
+      "id": "missing_voices_review",
+      "status": "pass_bounded",
+      "note": "Named migrants and matched households, nonelite/Indigenous perspectives and pre-migration customs remain gaps."
+    },
+    {
+      "id": "status_decision",
+      "status": "pass_bounded",
+      "note": "O03 candidate; no Salamanca-to-Los Altos edge promoted."
+    }
+  ],
+  "formation_gate": "not_met",
+  "formation": [
+    {
+      "id": "recurring_practices_in_multiple_contexts",
+      "status": "partial",
+      "note": "Nuclear/simple residence and kinship connections appear in distinct settings; mismatched age/legal categories and dates prevent a shared origin trait claim."
+    },
+    {
+      "id": "independent_evidence_chains",
+      "status": "partial",
+      "note": "Origin and destination authors are distinct, but no linked named people or matched practice series; retrospective Fábregas research not independent corroboration."
+    },
+    {
+      "id": "plausible_documented_transmission_mechanism",
+      "status": "not_met",
+      "note": "Origin-side practice mainly dated after proposed early migration; no inspected original passenger record, arrival record or named matched family."
+    },
+    {
+      "id": "comparison_and_counterexamples",
+      "status": "partial",
+      "note": "Six scoped checks and La Encarnación elite concentration; no matched origin/destination household strata."
+    },
+    {
+      "id": "no_unresolved_material_contradiction_for_claimed_scope",
+      "status": "not_met",
+      "note": "Unresolved migration bridge, confounding economic/class factors, archival selection and reported count discrepancies prevent a supported formation."
+    }
+  ],
+  "decision": {
+    "candidate_id": "O03",
+    "status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "specific_hypothesis": "C-000034 remains candidate",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "counts": {
+    "claims": 18,
+    "documented_reports": 18,
+    "reused_claims": 3,
+    "work_clusters": 5,
+    "numerical_observations": 7,
+    "coverage": {
+      "bounded_observation": 11,
+      "not_searched": 30,
+      "lead_only": 4
+    },
+    "comparison_checks": 6,
+    "bridge_requirements": 5,
+    "matched_pairs": 0,
+    "original_migration_records_inspected": 0,
+    "edited_migrant_letters_inspected": 0
+  },
+  "numerical_internal_check": true,
+  "normalizations": [
+    {
+      "id": "C-000074",
+      "from": "interpretation",
+      "to": "interpretive_synthesis"
+    },
+    {
+      "id": "C-000083",
+      "from": "interpretation",
+      "to": "interpretive_synthesis"
+    },
+    {
+      "id": "C-000085",
+      "from": "interpretation",
+      "to": "interpretive_synthesis"
+    },
+    {
+      "id": "C-000086",
+      "from": "interpretation",
+      "to": "interpretive_synthesis"
+    }
+  ],
+  "interpretation_caveats": [
+    {
+      "ids": [
+        "C-000069",
+        "C-000070",
+        "C-000071"
+      ],
+      "note": "Vecinos are not necessarily household count; age-specific shares not pooled or compared directly with Jalostotitlán. Widowed parenting alone does not establish courtship practice."
+    },
+    {
+      "ids": [
+        "C-000074",
+        "C-000075"
+      ],
+      "note": "Grouped municipal/communal/royal land categories differ from Mexican tenure regimes."
+    },
+    {
+      "ids": [
+        "C-000076",
+        "C-000077",
+        "C-000078",
+        "C-000079"
+      ],
+      "note": "Late European-born residents are not ancestry totals or founding migrants. Guadalajara table 179 vs prose 178 remains unresolved; demographic counts do not measure honor or power."
+    },
+    {
+      "ids": [
+        "C-000082",
+        "C-000083"
+      ],
+      "note": "Same research program and mediated oral tradition; Ávila comparison distinct from Salamanca; no bridge."
+    },
+    {
+      "ids": [
+        "C-000084",
+        "C-000085",
+        "C-000086"
+      ],
+      "note": "All-impediment dispensation requests divided by marriages are not exact endogamy prevalence; kinship subtotals unresolved and rhetoric does not reveal private motives."
+    }
+  ],
+  "missing_voices": [
+    "Named linked origin and destination families",
+    "Matched household age/legal-status strata",
+    "Nonelite and Indigenous marriage strategies and first-person evidence",
+    "Dated records of practice preceding relevant migration"
+  ],
+  "unresolved": [
+    "Independent origin/destination matches",
+    "Pre-migration practice evidence",
+    "Comparable age and class strata",
+    "Original migration and parish records",
+    "Guadalajara 178/179 and Encarnación kinship subtotal discrepancies"
+  ],
+  "followup_routes": [
+    {
+      "campaign": "X01",
+      "topic": "Matched household and marriage comparisons"
+    },
+    {
+      "campaign": "X08",
+      "topic": "Revisit documentary bridge only with new evidence"
+    },
+    {
+      "campaign": "X09",
+      "topic": "Neglected voices, nonelite and Indigenous marriage evidence"
+    }
+  ]
+}

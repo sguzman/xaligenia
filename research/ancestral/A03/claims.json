@@ -263,7 +263,7 @@
     },
     {
       "id": "C-000074",
-      "claim_type": "interpretation",
+      "claim_type": "interpretive_synthesis",
       "statement": "The historian describes predominantly cereal and livestock production, with agricultural specialization stronger in La Armuña, Las Villas and Tierra de Peñaranda.",
       "scope": {
         "scope_id": "A03-O",
@@ -647,7 +647,7 @@
     },
     {
       "id": "C-000083",
-      "claim_type": "interpretation",
+      "claim_type": "interpretive_synthesis",
       "statement": "The authors place historical migration contacts within a wider comparison of productive relations and human-shaped environments rather than treating those contacts as the main explanation.",
       "scope": {
         "scope_id": "A03-M",
@@ -737,7 +737,7 @@
     },
     {
       "id": "C-000085",
-      "claim_type": "interpretation",
+      "claim_type": "interpretive_synthesis",
       "statement": "The author finds kinship dispensations concentrated among a subset of elite Spanish-classified families, rather than a practice common to all residents or all elite families.",
       "scope": {
         "scope_id": "A03-D",
@@ -783,7 +783,7 @@
     },
     {
       "id": "C-000086",
-      "claim_type": "interpretation",
+      "claim_type": "interpretive_synthesis",
       "statement": "The historian warns that grounds offered in requests followed church-approved formulas and cannot reliably reveal the private reasons for choosing a relative as spouse.",
       "scope": {
         "scope_id": "A03-D",
@@ -1545,5 +1545,32 @@
       "S-000126"
     ]
   },
-  "rights": "No third-party expression or files imported; selected factual notes only."
+  "rights": "No third-party expression or files imported; selected factual notes only.",
+  "audit_revision": {
+    "date": "2026-12-13",
+    "substep": "A03.4",
+    "claim_type_normalizations": [
+      {
+        "id": "C-000074",
+        "from": "interpretation",
+        "to": "interpretive_synthesis"
+      },
+      {
+        "id": "C-000083",
+        "from": "interpretation",
+        "to": "interpretive_synthesis"
+      },
+      {
+        "id": "C-000085",
+        "from": "interpretation",
+        "to": "interpretive_synthesis"
+      },
+      {
+        "id": "C-000086",
+        "from": "interpretation",
+        "to": "interpretive_synthesis"
+      }
+    ],
+    "note": "Vocabulary-only repair; no historical statements, numerical values or evidence changed."
+  }
 }
