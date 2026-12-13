@@ -2007,7 +2007,7 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied material",
       "rights_status": "G07_limited_facts_only",
-      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation. Locator: HTML 100–128, pp.26–31 Route: https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
+      "notes": "Abstract and archives list, lines 27–50; distinguishes legal decrees and compliance, cites Audiencia and notarial records. A12.1: SciELO direct failed; alternate selected passages on 1825–1829 measures and later legal text. Legal norms not evidence of actual universal implementation. Locator: HTML 100–128, pp.26–31 Route: https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917 A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
       "claim_extraction_status": "selected_observations"
     },
     {
@@ -2931,8 +2931,8 @@
       "permission_evidence": null,
       "allowed_uses": "Original limited factual notes and links only; no copied text or assets",
       "rights_status": "R01_limited_facts_only",
-      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted. A12.1: Publisher landing failed, direct article PDF accessible. Printed title XVII/XVIII, opening text XVII–XIX, 115 notarial protocols with irregular coverage late XVII to second third XVIII. Calvo figures derivative. Keep catalog title variants, no claim of uniform coverage. Locator: PDF indices 0–1, printed pp.71–72 Route: https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297",
-      "claim_extraction_status": "lead_or_abstract",
+      "notes": "Alternate manifestation of S-000078, journal direct retrieval failed. Notarial evidence lead only; no quantitative claims adopted. A12.1: Publisher landing failed, direct article PDF accessible. Printed title XVII/XVIII, opening text XVII–XIX, 115 notarial protocols with irregular coverage late XVII to second third XVIII. Calvo figures derivative. Keep catalog title variants, no claim of uniform coverage. Locator: PDF indices 0–1, printed pp.71–72 Route: https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297 A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "claim_extraction_status": "selected_observations",
       "work_group": "Fernandez-1991-3346"
     },
     {
@@ -2961,7 +2961,7 @@
       "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
       "access_status": "pdf_selected_pages_image_checked",
       "license": null,
-      "notes": "PDF page index 1, printed p.8 inspected; describes enslaved María and children at Mirandilla in 1655. No primary record or complete article inspected; no population share extracted. A12.1: 1655 María household and 1817 status enumeration; page 11 opens with 1763 but attributes figures to 1783 register; discrepancy preserved, no demographic rate computed. Locator: PDF indices 1 and 4, printed pp.8,11 Route: https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "notes": "PDF page index 1, printed p.8 inspected; describes enslaved María and children at Mirandilla in 1655. No primary record or complete article inspected; no population share extracted. A12.1: 1655 María household and 1817 status enumeration; page 11 opens with 1763 but attributes figures to 1783 register; discrepancy preserved, no demographic rate computed. Locator: PDF indices 1 and 4, printed pp.8,11 Route: https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
       "source_type": "secondary_or_finding_aid",
       "access_date": "2026-12-13",
       "access_basis": "R02.1 targeted retrieval; see access log",
@@ -3659,8 +3659,8 @@
       "license": "Copyright 2023 Informa UK Limited; no reuse clearance",
       "rights_status": "A12_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Printed abstract and introduction checked; challenges post-1640 decline narrative, distinguishes local sale market from baptismal series; Magdalena from Santo Domingo, route unknown. No complete tables or original sale record examined.",
-      "claim_extraction_status": "not_started"
+      "notes": "Printed abstract and introduction checked; challenges post-1640 decline narrative, distinguishes local sale market from baptismal series; Magdalena from Santo Domingo, route unknown. No complete tables or original sale record examined. A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000163",
@@ -3677,8 +3677,8 @@
       "license": "UAA/author copyright notice; no item clearance",
       "rights_status": "A12_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Selected case of María Guadalupe Cid, negotiations and freedom instrument; analytical narrative dates freedom June 7 1773, transcribed instrument June 8; keep discrepancy, original not inspected. Ten case headings identified, not all read. Aguascalientes within historical Nueva Galicia, not present-day Jalisco.",
-      "claim_extraction_status": "not_started"
+      "notes": "Selected case of María Guadalupe Cid, negotiations and freedom instrument; analytical narrative dates freedom June 7 1773, transcribed instrument June 8; keep discrepancy, original not inspected. Ten case headings identified, not all read. Aguascalientes within historical Nueva Galicia, not present-day Jalisco. A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000164",
@@ -3695,8 +3695,8 @@
       "license": "Unverified item terms",
       "rights_status": "A12_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Reports militia obligations, regional companies and artisan occupations; table counts militia members not all Afro-descended residents. No original AGS/AGN file or table image checked.",
-      "claim_extraction_status": "not_started"
+      "notes": "Reports militia obligations, regional companies and artisan occupations; table counts militia members not all Afro-descended residents. No original AGS/AGN file or table image checked. A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000165",
@@ -3714,8 +3714,8 @@
       "license": "Unverified reproduction rights; no copying",
       "rights_status": "A12_limited_facts_only",
       "allowed_uses": "Original limited factual notes and links only",
-      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used.",
-      "claim_extraction_status": "not_started"
+      "notes": "Includes Isabel de los Ángeles (describes parents as chinos), Francisco Martín (described as free Black), Melchora (described as Indigenous) and witnesses. Cross-status household and marriage negotiations; avoid modern ancestry assignment from colonial labels; original record and full printed edition not inspected. Context also for A13; no FamilySearch route used. A12.2 selected passages reinspected; see claims.json for exact locators and limits.",
+      "claim_extraction_status": "selected_observations"
     },
     {
       "id": "S-000166",

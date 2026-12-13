@@ -1,0 +1,3 @@
+# A12.2 — Bounded evidence extraction
+
+12 new claims and seven reused R02 references; 18/60 bounded cells across urban, rural, broader Nueva Galicia and national legal contexts. Source-level review only. Recorded sales are not people or population rates; different archival windows and missingness constrain comparisons. María Josefa's appellate order is conditional, María Guadalupe deed has June 7/8 discrepancy, Becerra 1763/1783 ambiguity excluded. 1817 register did not enumerate ethnicity. No modern ancestry projection. C-000033 remains prior claim, not duplicated. Next A12.3 test local status transitions, rival explanations, provenance and missing voices.

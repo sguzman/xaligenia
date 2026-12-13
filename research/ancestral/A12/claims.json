@@ -1,0 +1,1525 @@
+{
+  "schema_version": 1,
+  "campaign": "A12",
+  "substep": "A12.2",
+  "as_of": "2026-12-13",
+  "scope_definitions": {
+    "A12-U": "Guadalajara urban and market",
+    "A12-R": "Jalostotitlán and rural Los Altos",
+    "A12-N": "Other historical Nueva Galicia local cases, not present-day Jalisco",
+    "A12-L": "National legal context, not local practice"
+  },
+  "sources": {
+    "S-000162": {
+      "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+      "author": "Jorge E. Delgadillo Núñez",
+      "genre": "secondary scholarship from notarial sales",
+      "cluster": "S-000162"
+    },
+    "S-000165": {
+      "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+      "author": "María de la Luz Montejano Hilton (case excerpt as reproduced by genealogical society)",
+      "genre": "web reproduction of edited case extract",
+      "cluster": "S-000165"
+    },
+    "S-000163": {
+      "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+      "author": "Víctor M. González Esparza",
+      "genre": "scholarship and edited historical judicial documents",
+      "cluster": "S-000163"
+    },
+    "S-000164": {
+      "url": "https://www.academia.edu/72247550/Milicias_de_pardos_en_la_regi%C3%B3n_de_Nueva_Galicia_Virreinato_de_Nueva_Espa%C3%B1a_Un_an%C3%A1lisis_de_sus_pr%C3%A1cticas_sociales_y_pol%C3%ADticas_durante_segunda_mitad_del_siglo_XVIII",
+      "author": "José Rojas Galván",
+      "genre": "historical scholarship on free populations and compulsory militia service",
+      "cluster": "S-000164"
+    },
+    "S-000127": {
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "author": "Celina Guadalupe Becerra",
+      "genre": "secondary_or_finding_aid",
+      "cluster": "Becerra-Jalostotitlan-parish"
+    },
+    "S-000084": {
+      "url": "https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
+      "author": "Jaime Olveda Legaspi",
+      "genre": "secondary_or_finding_aid",
+      "cluster": "S-000084"
+    },
+    "S-000125": {
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297",
+      "author": "Rodolfo Fernández",
+      "genre": "secondary_or_finding_aid",
+      "cluster": "Fernandez-1991-3346"
+    }
+  },
+  "claims": [
+    {
+      "id": "C-000100",
+      "claim_type": "observed_practice",
+      "statement": "Delgadillo reports the sale of Magdalena, aged 17, identified in the sale record as born in Santo Domingo, for 470 pesos.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "14 April 1615",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article p.1, PDF index 1, introduction",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "One documented sale, not an independently reconstructed route or origin population; original bill uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000101",
+      "claim_type": "demographic_observation",
+      "statement": "The study reports 1,365 recorded sales in 1615–1700 (310 through 1650 and 1,055 thereafter) and a supplementary 234 purchase records for 1701–1735.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1615–1700; supplementary 1701–1735",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article pp.5–6, PDF indices 5–6, sample description and figure 1",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "89 surviving seventeenth-century books from 18 notaries; major lacunae before 1615 and in 1670s. Intervals unequal; no population rate or unique-person inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000102",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Delgadillo cautions that parish descriptions of household association sometimes fail to distinguish enslaved and free people; declining local baptisms cannot alone establish a decline in slavery.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "seventeenth century",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D14",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article pp.3–4, PDF index 4 (p.4), discussion of baptismal records",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Different record genres sample different events. Earlier baptismal data cited by author not independently checked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000103",
+      "claim_type": "attributed_perception",
+      "statement": "In the reproduced case extract Isabel de los Ángeles alleged that Francisco Martín had promised marriage and payment of 250 pesos for her freedom; she later withdrew her marriage claim subject to litigation costs, and his impediment was lifted.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "13 August–6 September 1653",
+        "actors": "Isabel de los Ángeles, Francisco Martín, witnesses and ecclesiastical authority",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D03",
+        "D08",
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000165",
+          "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+          "locator": "ficha 55, web HTML 74–78, declarations and disposition",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_excerpt",
+          "genre": "web reproduction of edited case extract",
+          "author_or_speaker": "María de la Luz Montejano Hilton (case excerpt as reproduced by genealogical society)",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000165",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Allegations distinguished from final procedural disposition; no verified manumission or marriage completion. Colonial labels are not modern ancestry evidence. Web excerpt not original file."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000104",
+      "claim_type": "observed_practice",
+      "statement": "The edited agreement specifies 145 pesos for freedom of María Josefa and her son, paid at four pesos monthly; the Audiencia reversed the lower ruling and ordered enforcement on 14 August 1786.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1 June 1785–14 August 1786",
+        "actors": "María Josefa and son, Rosa Cueto, Audiencia",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000163",
+          "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+          "locator": "pp.79–80 (f.3f–4f), 118–119 (f.39f–v); HTML 349–352,496–498",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "scholarship and edited historical judicial documents",
+          "author_or_speaker": "Víctor M. González Esparza",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000163",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Conditional freedom agreement and appellate order, not evidence that payments or actual emancipation were completed. Names vary in case text; retain case linkage without assuming all similar names identical."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000105",
+      "claim_type": "observed_practice",
+      "statement": "Rojas reports that some militia officers were guild masters; disputes over procession duties and guild office invoked military jurisdiction, with differing responses over time.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1764–1770",
+        "actors": "José Rojas Galván",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D06",
+        "D07",
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000164",
+          "url": "https://www.academia.edu/72247550/Milicias_de_pardos_en_la_regi%C3%B3n_de_Nueva_Galicia_Virreinato_de_Nueva_Espa%C3%B1a_Un_an%C3%A1lisis_de_sus_pr%C3%A1cticas_sociales_y_pol%C3%ADticas_durante_segunda_mitad_del_siglo_XVIII",
+          "locator": "pp.150–151; HTML 100–106, notes 23–27",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical scholarship on free populations and compulsory militia service",
+          "author_or_speaker": "José Rojas Galván",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000164",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Selected officers and disputes, not representative of all free people. Underlying files uninspected; legal privilege does not equal social equality."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000106",
+      "claim_type": "demographic_observation",
+      "statement": "Becerra reports 32 enslaved residents in the 1817 parish register, all in the town; seven other enslaved single mothers had children recorded as free.",
+      "scope": {
+        "scope_id": "A12-R",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Jalostotitlán parish",
+        "date_range": "1817",
+        "actors": "Celina Guadalupe Becerra",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D01",
+        "D04",
+        "D05"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000127",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+          "locator": "p.11, PDF index 4, note 15",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary_or_finding_aid",
+          "author_or_speaker": "Celina Guadalupe Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-parish",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Register did not record ethnic classification; no total-population denominator here. One three-year-old enslaved child also recorded with mother; no inference of universal free status."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000107",
+      "claim_type": "demographic_observation",
+      "statement": "The author reports a fall in annual average recorded baptisms of enslaved newborns from 12 in the initial five-year period to four in 1805–1809.",
+      "scope": {
+        "scope_id": "A12-R",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Jalostotitlán parish",
+        "date_range": "1770–1821",
+        "actors": "Celina Guadalupe Becerra",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000127",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+          "locator": "p.12, PDF index 5, note 16, APJ Bautismos vols.11–19",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary_or_finding_aid",
+          "author_or_speaker": "Celina Guadalupe Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-parish",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Baptismal events not stocks, birth rates or population shares. Original register and denominator not independently examined."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000108",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Becerra describes a local recording convention assigning the historical label mulato to children of women so classified, regardless of the father's recorded category.",
+      "scope": {
+        "scope_id": "A12-R",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Jalostotitlán parish",
+        "date_range": "second half of eighteenth century",
+        "actors": "Celina Guadalupe Becerra",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D04",
+        "D14"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000127",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+          "locator": "p.11, PDF index 4, discussion of parish classifications",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary_or_finding_aid",
+          "author_or_speaker": "Celina Guadalupe Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-parish",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Author's bounded account of register practice, not genetic classification, universal rule or present self-identification. Individual records not rechecked."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000109",
+      "claim_type": "observed_practice",
+      "statement": "An edited freedom instrument grants María Guadalupe freedom following litigation and agreement that she cover procedural and instrument costs.",
+      "scope": {
+        "scope_id": "A12-N",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Aguascalientes, historical Nueva Galicia",
+        "date_range": "June 1773",
+        "actors": "María Guadalupe and Domingo Antonio de Aguilera",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D08"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000163",
+          "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+          "locator": "pp.29–30 and 65–66; AHEA Protocolos Notariales C.84 E.8 ff.76f–77f; HTML 127–132,291–296",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "scholarship and edited historical judicial documents",
+          "author_or_speaker": "Víctor M. González Esparza",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000163",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Narrative dates June 7; transcribed deed dates June 8. Not cost-free, not direct Guadalajara evidence, original uninspected."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000110",
+      "claim_type": "prescribed_norm",
+      "statement": "The reproduced 1829 decree declares emancipation and provides for owner compensation when public finances permit.",
+      "scope": {
+        "scope_id": "A12-L",
+        "period_ids": [
+          "T04"
+        ],
+        "place": "Independent Mexico; national legal context",
+        "date_range": "15 September 1829",
+        "actors": "Jaime Olveda Legaspi",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D08",
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000084",
+          "url": "https://www.academia.edu/51299341/La_abolici%C3%B3n_de_la_esclavitud_en_M%C3%A9xico_1810_1917",
+          "locator": "pp.28–29; HTML 107–114, reproduced decree articles 1–3",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_legal_text",
+          "genre": "secondary_or_finding_aid",
+          "author_or_speaker": "Jaime Olveda Legaspi",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000084",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Published legal text in scholarly reproduction, not original official copy or verification of local compliance; no claim all people became free at that date."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    },
+    {
+      "id": "C-000111",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Fernández bases a price reconstruction on four merchants' records and a nearby estate valuation; he proposes labor scarcity and import changes as explanations for price movement.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02",
+          "T03"
+        ],
+        "place": "Guadalajara and its hinterland",
+        "date_range": "late seventeenth to eighteenth century",
+        "actors": "Rodolfo Fernández",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000125",
+          "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3346/2901/3297",
+          "locator": "printed p.73, PDF index 2, notes 10–11 and methodological paragraph",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary_or_finding_aid",
+          "author_or_speaker": "Rodolfo Fernández",
+          "original_language": "Spanish",
+          "independence_cluster": "Fernandez-1991-3346",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "alternative_hypotheses": [
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "counterevidence_search": "Pending A12.3",
+      "limitations": [
+        "Selected sample of owners' transactions, not a market census; author explicitly lacks earlier primary data to corroborate sixteenth-century prices. Same work as S-000078."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected passage reinspected 2026-12-13; original archival record not independently examined."
+    }
+  ],
+  "reused_claims": [
+    {
+      "id": "C-000022",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Simple households: 74% of 554 español-headed units and 72% of 172 mulato-headed units.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000023",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Multiple-household shares reported as 7.5% and 14%, respectively, for español and mulato heads.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000028",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Albina's recorded calidad changed from india to mulata between records.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000029",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D03",
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Ten households had enslaved heads; nine comprised a single parental nucleus and children.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000030",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "An enslaved man lived separately from his owner with a free spouse and other residents.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000031",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "source_ids": [
+        "S-000123"
+      ],
+      "statement": "Another enslaved man lived with his free wife and children; her recorded calidad differed between marriage and census.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    },
+    {
+      "id": "C-000033",
+      "scope_id": "A12-R",
+      "dimension_ids": [
+        "D04",
+        "D07"
+      ],
+      "source_ids": [
+        "S-000127"
+      ],
+      "statement": "An enslaved woman and her five locally born children were recorded at a livestock estate.",
+      "note": "Existing R02 observation reused, not a new claim; local archival categories and status only. Prior source access retained; not independently rechecked except Becerra p.8 C-000033."
+    }
+  ],
+  "coverage": [
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000103"
+      ],
+      "core_claim_ids": [
+        "C-000103"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000104"
+      ],
+      "core_claim_ids": [
+        "C-000104"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000105"
+      ],
+      "core_claim_ids": [
+        "C-000105"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000100",
+        "C-000101",
+        "C-000104",
+        "C-000105",
+        "C-000111"
+      ],
+      "core_claim_ids": [
+        "C-000100",
+        "C-000101",
+        "C-000104",
+        "C-000105",
+        "C-000111"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000103",
+        "C-000104",
+        "C-000105"
+      ],
+      "core_claim_ids": [
+        "C-000103",
+        "C-000104",
+        "C-000105"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000103"
+      ],
+      "core_claim_ids": [
+        "C-000103"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000102"
+      ],
+      "core_claim_ids": [
+        "C-000102"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-U",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000102"
+      ],
+      "core_claim_ids": [
+        "C-000102"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000106",
+        "C-000030",
+        "C-000031"
+      ],
+      "core_claim_ids": [
+        "C-000106"
+      ],
+      "reused_claim_ids": [
+        "C-000030",
+        "C-000031"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000029",
+        "C-000030",
+        "C-000031"
+      ],
+      "core_claim_ids": [],
+      "reused_claim_ids": [
+        "C-000029",
+        "C-000030",
+        "C-000031"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000106",
+        "C-000107",
+        "C-000108",
+        "C-000022",
+        "C-000023",
+        "C-000028",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000033"
+      ],
+      "core_claim_ids": [
+        "C-000106",
+        "C-000107",
+        "C-000108"
+      ],
+      "reused_claim_ids": [
+        "C-000022",
+        "C-000023",
+        "C-000028",
+        "C-000029",
+        "C-000030",
+        "C-000031",
+        "C-000033"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000106"
+      ],
+      "core_claim_ids": [
+        "C-000106"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000033"
+      ],
+      "core_claim_ids": [],
+      "reused_claim_ids": [
+        "C-000033"
+      ],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000108"
+      ],
+      "core_claim_ids": [
+        "C-000108"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-R",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000107"
+      ],
+      "core_claim_ids": [
+        "C-000107"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000109"
+      ],
+      "core_claim_ids": [
+        "C-000109"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-N",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D01",
+      "label": "Domestic space and possessions",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D02",
+      "label": "Food and daily rhythms",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D03",
+      "label": "Marriage and courtship",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D04",
+      "label": "Kinship and inheritance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D05",
+      "label": "Childhood and education",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D06",
+      "label": "Religion and ritual",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D07",
+      "label": "Work and economic ethics",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D08",
+      "label": "Authority and honor",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000110"
+      ],
+      "core_claim_ids": [
+        "C-000110"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D09",
+      "label": "Speech and language",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D10",
+      "label": "Aesthetics and recreation",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D11",
+      "label": "Emotion and hospitality",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D12",
+      "label": "Death and remembrance",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D13",
+      "label": "Self-perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D14",
+      "label": "Outsider perception",
+      "status": "not_searched",
+      "claim_ids": [],
+      "core_claim_ids": [],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "No extraction for this scope/dimension; not evidence of absence."
+    },
+    {
+      "scope_id": "A12-L",
+      "dimension_id": "D15",
+      "label": "Transmission and change",
+      "status": "bounded_observation",
+      "claim_ids": [
+        "C-000110"
+      ],
+      "core_claim_ids": [
+        "C-000110"
+      ],
+      "reused_claim_ids": [],
+      "lead_source_ids": [],
+      "limitations": "Bounded dated reports; reused claims distinct from new claims."
+    }
+  ],
+  "numerical_observations": [
+    {
+      "claim_id": "C-000101",
+      "unit": "recorded sales in author's seventeenth-century sample",
+      "early": 310,
+      "late": 1055,
+      "total": 1365,
+      "check": true,
+      "limitation": "Unequal periods and surviving notarial records; no rate or unique person count."
+    },
+    {
+      "claim_id": "C-000104",
+      "unit": "nominal pesos, conditional mother-and-child freedom",
+      "amount": 145,
+      "monthly": 4,
+      "limitation": "No payoff date inferred, no final receipt inspected."
+    },
+    {
+      "claim_id": "C-000106",
+      "unit": "persons marked enslaved in 1817 parish register",
+      "count": 32,
+      "limitation": "No total population denominator or ethnicity recorded."
+    }
+  ],
+  "source_independence_note": "Fernández S-000078/125 one work; Becerra S-000127 and S-000123 share researcher/parish source chain, not independent replication; Delgadillo uses overlapping notarial archive but expanded selected sample. Two cases from same edited book distinct documents, not independent editorial chains. No origin bridge or causal inference.",
+  "primary_manuscripts_inspected": 0,
+  "edited_document_cases_inspected": 3,
+  "edited_legal_texts_inspected": 1,
+  "pdf_page_images_checked": 8,
+  "rights": "Original limited factual notes and links only; no copied pages, tables, data or archival images; item clearance absent.",
+  "access_limits": [
+    "S-000015/081/101 and no original archive items; no SlaveVoyages data or current licensing verified.",
+    "Becerra p.11 opens 1763 but references 1783 register; no counts or rates from ambiguous date series adopted.",
+    "June 7/8 1773 discrepancy retained; 1786 order not final emancipation.",
+    "No direct African-born self-description or verified origin-to-destination route. No current population or ancestry estimates."
+  ]
+}
