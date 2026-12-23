@@ -33,3 +33,5 @@ A07.1–4 complete: 8 bounded claims, 2 claim-bearing works, 8 routes, 7/45 boun
 A09.1–4 complete: 7 bounded claims, 6 source routes, 5/45 bounded cells and 6 comparisons. O09 remains candidate; no matched pairs or edges promoted. 23/51 campaigns complete as bounded work. See research/ancestral/A09/DOSSIER.md and audit.json. Next A10 Maya populations. Next unused claim C-000192.
 
 A10.1–4 complete: 6 claims, 5 routes, 3/45 bounded cells, 6 internal comparisons. O10 candidate; no matched pairs or edges promoted. See research/ancestral/A10/DOSSIER.md and audit.json. 24/51 campaigns complete. Next A11 northern Indigenous populations. Next unused claim C-000198.
+
+A11.1–4 bounded record audit complete: 6 claims, 6 routes, 3/45 bounded cells, 6 comparisons. O11 remains candidate. Coverage is especially limited for Yaqui and other northern communities; further sources remain leads. No edges promoted. See research/ancestral/A11/DOSSIER.md and audit.json. 25/51 campaigns complete as bounded records. Next A14 later migration and diaspora. Next unused claim C-000204.
