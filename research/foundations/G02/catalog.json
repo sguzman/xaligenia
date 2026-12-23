@@ -4546,6 +4546,66 @@
       "rights_status": "item_terms_unverified",
       "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
       "notes": "Census history overview surfaced in search. National overview only; no Navarre-specific extraction. Check for reuse in existing catalog before global registration."
+    },
+    {
+      "id": "S-000211",
+      "citation": "Javier Moreno Lázaro, La otra España. Empresas y empresarios españoles en la ciudad de México durante la revolución (2007)",
+      "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+      "source_type": "scholarship or archival discovery lead",
+      "access_date": "2026-12-23",
+      "access_status": "selected_html_read",
+      "campaigns": [
+        "A05"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Lines 74–96 describe 1913 commercial records and 592 birthplaces located among 780 business figures. Asturias and Cantabria prominent in this selected Mexico City group. No Jalisco estimate."
+    },
+    {
+      "id": "S-000212",
+      "citation": "Un estudio de caso: El Correo Español como medio de información de la colonia asturiana en México (1889–1900)",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S2683-22082021000200072&script=sci_arttext",
+      "source_type": "scholarship or archival discovery lead",
+      "access_date": "2026-12-23",
+      "access_status": "search_abstract_only",
+      "campaigns": [
+        "A05"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Search excerpt discusses press and migrant associations. Full text open failed. Later period, Mexico broadly; not a verified Jalisco link."
+    },
+    {
+      "id": "S-000213",
+      "citation": "Biblioteca Pública del Estado de Jalisco, Archivo de la Real Audiencia, Ramo Civil",
+      "url": "https://virtual.bpej.udg.mx/coleccion/111?page=560",
+      "source_type": "scholarship or archival discovery lead",
+      "access_date": "2026-12-23",
+      "access_status": "catalog_search_lead",
+      "campaigns": [
+        "A05"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Catalog search surfaced late seventeenth-century civil entries. No Galician or Asturian origin established; find named records before extraction."
+    },
+    {
+      "id": "S-000214",
+      "citation": "Consello da Cultura Galega, institutional access lead",
+      "url": "https://consellodacultura.gal/",
+      "source_type": "scholarship or archival discovery lead",
+      "access_date": "2026-12-23",
+      "access_status": "access_blocked",
+      "campaigns": [
+        "A05"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Search access blocked by robots.txt. No specific item or evidence inspected."
     }
   ]
 }

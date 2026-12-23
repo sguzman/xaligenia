@@ -5471,6 +5471,102 @@
         "relicense_third_party_material"
       ],
       "notes": "Census history overview surfaced in search. National overview only; no Navarre-specific extraction. Check for reuse in existing catalog before global registration."
+    },
+    {
+      "source_id": "S-000211",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "selected_html_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Lines 74–96 describe 1913 commercial records and 592 birthplaces located among 780 business figures. Asturias and Cantabria prominent in this selected Mexico City group. No Jalisco estimate."
+    },
+    {
+      "source_id": "S-000212",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "search_abstract_only",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Search excerpt discusses press and migrant associations. Full text open failed. Later period, Mexico broadly; not a verified Jalisco link."
+    },
+    {
+      "source_id": "S-000213",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "catalog_search_lead",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Catalog search surfaced late seventeenth-century civil entries. No Galician or Asturian origin established; find named records before extraction."
+    },
+    {
+      "source_id": "S-000214",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "access_blocked",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check item and edition rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Search access blocked by robots.txt. No specific item or evidence inspected."
     }
   ]
 }

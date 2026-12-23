@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign": "A05",
+  "candidate": "O05",
+  "scope": "Galicia, Asturias and other Iberian origins, with dated migration and Jalisco comparisons",
+  "scopes": [
+    "A05-O origin households and institutions",
+    "A05-M migration and commercial networks",
+    "A05-J Jalisco and separately labeled external comparisons"
+  ],
+  "steps": [
+    {
+      "id": "A05.1",
+      "task": "Bounded source discovery and access tests"
+    },
+    {
+      "id": "A05.2",
+      "task": "Extract dated attributed claims and coverage"
+    },
+    {
+      "id": "A05.3",
+      "task": "Test alternative explanations and linked practices"
+    },
+    {
+      "id": "A05.4",
+      "task": "Audit bounded dossier and update registry"
+    }
+  ],
+  "stop_rule": "No purchases, outreach, restricted imports or indefinite retries.",
+  "rights": "Facts and links only; item-specific clearance unverified."
+}

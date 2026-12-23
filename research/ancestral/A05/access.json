@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "A05",
+  "substep": "A05.1",
+  "as_of": "2026-12-23",
+  "routes": [
+    {
+      "id": "S-000211",
+      "citation": "Javier Moreno Lázaro, La otra España. Empresas y empresarios españoles en la ciudad de México durante la revolución (2007)",
+      "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+      "outcome": "selected_html_read",
+      "note": "Lines 74–96 describe 1913 commercial records and 592 birthplaces located among 780 business figures. Asturias and Cantabria prominent in this selected Mexico City group. No Jalisco estimate."
+    },
+    {
+      "id": "S-000212",
+      "citation": "Un estudio de caso: El Correo Español como medio de información de la colonia asturiana en México (1889–1900)",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S2683-22082021000200072&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt discusses press and migrant associations. Full text open failed. Later period, Mexico broadly; not a verified Jalisco link."
+    },
+    {
+      "id": "S-000213",
+      "citation": "Biblioteca Pública del Estado de Jalisco, Archivo de la Real Audiencia, Ramo Civil",
+      "url": "https://virtual.bpej.udg.mx/coleccion/111?page=560",
+      "outcome": "catalog_search_lead",
+      "note": "Catalog search surfaced late seventeenth-century civil entries. No Galician or Asturian origin established; find named records before extraction."
+    },
+    {
+      "id": "S-000214",
+      "citation": "Consello da Cultura Galega, institutional access lead",
+      "url": "https://consellodacultura.gal/",
+      "outcome": "access_blocked",
+      "note": "Search access blocked by robots.txt. No specific item or evidence inspected."
+    }
+  ],
+  "limitations": [
+    "No original archival items inspected.",
+    "Mexico City business sample is not representative of Galicia, Asturias or Jalisco.",
+    "No matched origin and destination practice established."
+  ]
+}
