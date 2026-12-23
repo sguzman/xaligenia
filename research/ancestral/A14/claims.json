@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "campaign": "A14",
+  "substep": "A14.2",
+  "claims": [
+    {
+      "id": "C-000204",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Hernández Reyes examines the Lebanese community in Jalisco through the Mexican mahŷar.",
+      "scope": {
+        "scope_id": "A14-J",
+        "place": "Jalisco",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000246",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7518/6871/25849",
+          "locator": "p. 1, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000246",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000205",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The article interprets World War I as encouraging new identifications among Ottoman subjects abroad.",
+      "scope": {
+        "scope_id": "A14-J",
+        "place": "Jalisco",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000246",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7518/6871/25849",
+          "locator": "p. 1, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000246",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000206",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes Arabic-Spanish press as a medium of migrant activism in Mexico.",
+      "scope": {
+        "scope_id": "A14-J",
+        "place": "Jalisco",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000246",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7518/6871/25849",
+          "locator": "p. 1, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000246",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000207",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study locates evidence of Guadalajara social activity from 1930 and notes limits on earlier Jalisco evidence.",
+      "scope": {
+        "scope_id": "A14-J",
+        "place": "Jalisco",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000246",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7518/6871/25849",
+          "locator": "p. 1, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000246",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000208",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The UNAM catalog abstract contrasts organized Korean migration with staged Ottoman migration to Yucatán.",
+      "scope": {
+        "scope_id": "A14-Y",
+        "place": "Yucatán",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000247",
+          "url": "https://repositorio.unam.mx/contenidos/ficha/historia-comparada-de-dos-experiencias-migratorias-coreanos-y-subditos-del-imperio-otomano-en-yucatan-1880-1916-58632",
+          "locator": "catalog abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000247",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000209",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The abstract reports four-year hacienda labor contracts for the Korean migrants in that comparison.",
+      "scope": {
+        "scope_id": "A14-Y",
+        "place": "Yucatán",
+        "date_range": "1880–1940 as specified by study",
+        "actors": "Named migrant communities",
+        "comparison_context": "Distinct migration cases"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000247",
+          "url": "https://repositorio.unam.mx/contenidos/ficha/historia-comparada-de-dos-experiencias-migratorias-coreanos-y-subditos-del-imperio-otomano-en-yucatan-1880-1916-58632",
+          "locator": "catalog abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000247",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Different destinations and migration conditions; no universal diaspora pattern inferred."
+      ],
+      "status": "documented"
+    }
+  ]
+}
