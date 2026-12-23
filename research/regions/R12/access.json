@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R12",
+  "routes": [
+    {
+      "id": "S-000290",
+      "citation": "María Dolores Palomo Infante, Cofradías y sistemas de cargos",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction, lines 73–145"
+    },
+    {
+      "id": "S-000291",
+      "citation": "Miguel Lisbona Guillén, Cargueros y santos",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+      "outcome": "search_abstract_only",
+      "note": "Indexed journal abstract"
+    },
+    {
+      "id": "S-000292",
+      "citation": "Mujeres mam, migración y trabajo doméstico en México y Guatemala",
+      "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+      "outcome": "search_excerpt",
+      "note": "Indexed discussion of Soconusco labor history"
+    },
+    {
+      "id": "S-000293",
+      "citation": "Vivir en frontera: Movimientos Socio-religiosos en Chiapas y Guatemala",
+      "url": "https://www.scielo.org.mx/j/liminar/a/349fGrw9Pg6XxrTgbZ5YK7J/?ilang=en&lang=es",
+      "outcome": "search_excerpt",
+      "note": "Indexed discussion of border formation"
+    },
+    {
+      "id": "S-000294",
+      "citation": "La producción social de la frontera Chiapas-Guatemala: estado del arte",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0187-69612021000100117&script=sci_arttext",
+      "outcome": "search_excerpt",
+      "note": "Indexed discussion of migration and settlement"
+    }
+  ]
+}
