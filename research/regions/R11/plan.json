@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R11",
+  "candidate": "F11",
+  "scopes": [
+    {
+      "id": "R11-Y",
+      "label": "Southern Yucatán",
+      "period": "late twentieth-century fieldwork"
+    },
+    {
+      "id": "R11-Q",
+      "label": "Maya communities in Quintana Roo",
+      "period": "late twentieth-century fieldwork"
+    },
+    {
+      "id": "R11-U",
+      "label": "Umán, Yucatán",
+      "period": "1880–1900"
+    }
+  ],
+  "note": "Keep local accounts and historical periods distinct."
+}
