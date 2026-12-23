@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "campaign": "R10",
+  "substep": "R10.3",
+  "checks": [
+    {
+      "id": "CE-R10-01",
+      "source_ids": [
+        "S-000280"
+      ],
+      "claim_ids": [
+        "C-000248"
+      ],
+      "result": "Reciprocal work can carry unequal obligations."
+    },
+    {
+      "id": "CE-R10-02",
+      "source_ids": [
+        "S-000280"
+      ],
+      "claim_ids": [
+        "C-000249"
+      ],
+      "result": "Juchitán wedding details cannot stand for every Isthmus community."
+    },
+    {
+      "id": "CE-R10-03",
+      "source_ids": [
+        "S-000281"
+      ],
+      "claim_ids": [
+        "C-000250"
+      ],
+      "result": "An instrument shared across settings does not establish a single origin."
+    },
+    {
+      "id": "CE-R10-04",
+      "source_ids": [
+        "S-000281"
+      ],
+      "claim_ids": [
+        "C-000251"
+      ],
+      "result": "Public identity claims may reflect recent political processes."
+    },
+    {
+      "id": "CE-R10-05",
+      "source_ids": [
+        "S-000282"
+      ],
+      "claim_ids": [
+        "C-000252"
+      ],
+      "result": "Ritual representations can reproduce stereotypes."
+    },
+    {
+      "id": "CE-R10-06",
+      "source_ids": [
+        "S-000282"
+      ],
+      "claim_ids": [
+        "C-000253"
+      ],
+      "result": "Cross-group care does not imply an absence of tension."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
