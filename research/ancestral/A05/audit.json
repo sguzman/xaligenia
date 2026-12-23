@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "campaign": "A05",
+  "substep": "A05.4",
+  "scope": "Internal persisted-record audit",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "structural_checks": {
+    "unique_claims": true,
+    "coverage_rows": true,
+    "bounded_cells": true,
+    "counterevidence_claims_resolve": true,
+    "evidence_sources_resolve": true,
+    "six_comparisons": true,
+    "counts_reconcile": true
+  },
+  "counts": {
+    "claims": 8,
+    "claim_bearing_works": 1,
+    "new_sources": 4,
+    "coverage_bounded": 1,
+    "coverage_total": 45,
+    "comparisons": 6,
+    "matched_pairs": 0,
+    "originals_inspected": 0
+  },
+  "formation_gate": "not_met",
+  "formation_assessment": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "not_met",
+        "note": "No origin household record inspected."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Regional birthplaces reported for selected Mexico City entrepreneurs; individual Jalisco migration unverified."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Mexico City activities described; no linked Jalisco household."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No dated practice matched across linked households."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "No independent matched comparisons excluding selection and local opportunity."
+      }
+    ]
+  },
+  "decision": {
+    "candidate": "O05",
+    "status": "candidate",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "limitations": [
+    "Mexico City business sample is selective.",
+    "Origin households and Jalisco migration links remain unverified.",
+    "Press and archive leads remain unverified; no original items inspected."
+  ]
+}
