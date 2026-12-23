@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign": "A09",
+  "substep": "A09.4",
+  "scope": "Internal record audit",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 7,
+    "sources": 6,
+    "bounded_cells": 5,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "O09 candidate; no transmission edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Mixtec and Zapotec cases differ in location and period.",
+    "No original archival items inspected."
+  ]
+}
