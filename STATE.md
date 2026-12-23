@@ -29,3 +29,5 @@ A06.4 complete: internal audit passed for 8 bounded claims, 3 claim-bearing work
 A07.1 complete: eight source routes S-000222–229 recorded. Selected HTML reviewed for Pamatácuaro–Guadalajara migration and Michoacán market ethnography; other routes are abstract, metadata or search leads. No original folio images inspected. See research/ancestral/A07/access.json. Next A07.2 bounded extraction beginning C-000177. 21/51 campaigns complete.
 
 A07.1–4 complete: 8 bounded claims, 2 claim-bearing works, 8 routes, 7/45 bounded cells, 6 comparisons. O07 candidate, no matched pairs or promoted edges; historical continuity unverified. 22/51 campaigns complete. See research/ancestral/A07/DOSSIER.md and audit.json. A08 was already bounded and closed. Next A09 Mixtec and Zapotec populations, beginning source discovery. Next unused claim C-000185.
+
+A09.1–4 complete: 7 bounded claims, 6 source routes, 5/45 bounded cells and 6 comparisons. O09 remains candidate; no matched pairs or edges promoted. 23/51 campaigns complete as bounded work. See research/ancestral/A09/DOSSIER.md and audit.json. Next A10 Maya populations. Next unused claim C-000192.
