@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R11",
+  "substep": "R11.2",
+  "claims": [
+    {
+      "id": "C-000254",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The project includes southern Yucatán communities with irrigation organizations and active traditional festivities.",
+      "scope": {
+        "scope_id": "R11-Y",
+        "place": "Southern Yucatán",
+        "date_range": "late twentieth-century fieldwork"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000285",
+          "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+          "locator": "p. 33, lines 54–56",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000285",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000255",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The project treats family ties and intermediate organizations as distinct levels of social organization.",
+      "scope": {
+        "scope_id": "R11-Y",
+        "place": "Southern Yucatán",
+        "date_range": "late twentieth-century fieldwork"
+      },
+      "dimension_ids": [
+        "D05"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000285",
+          "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+          "locator": "pp. 32–33, lines 23–39",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000285",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000256",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The project describes companies organizing guards and patronal fiestas in selected cruzoob communities.",
+      "scope": {
+        "scope_id": "R11-Q",
+        "place": "Maya communities in Quintana Roo",
+        "date_range": "late twentieth-century fieldwork"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000285",
+          "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+          "locator": "p. 33, lines 51–53",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000285",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000257",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The researchers selected four communities in Quintana Roo associated with descendants of the cruzoob.",
+      "scope": {
+        "scope_id": "R11-Q",
+        "place": "Maya communities in Quintana Roo",
+        "date_range": "late twentieth-century fieldwork"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000285",
+          "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+          "locator": "p. 33, line 52",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000285",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000258",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Peniche examines marriage records from Umán for 1880–1900.",
+      "scope": {
+        "scope_id": "R11-U",
+        "place": "Umán, Yucatán",
+        "date_range": "1880–1900"
+      },
+      "dimension_ids": [
+        "D05"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000286",
+          "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+          "locator": "methodology, line 10",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000286",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000259",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Peniche interprets advance debts as a mechanism for retaining labor on henequen haciendas.",
+      "scope": {
+        "scope_id": "R11-U",
+        "place": "Umán, Yucatán",
+        "date_range": "1880–1900"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000286",
+          "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+          "locator": "introduction, lines 3–6",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000286",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
