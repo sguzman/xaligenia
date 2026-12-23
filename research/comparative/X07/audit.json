@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "campaign": "X07",
+  "comparisons": 3,
+  "distinct_claims": 7,
+  "all_claims_resolve": true,
+  "edges_promoted": 0,
+  "publication_ready": false,
+  "limitations": [
+    "Directed statements are not reciprocal pairs. No population-wide attitudes inferred."
+  ]
+}
