@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "campaign": "R06",
+  "routes": [
+    {
+      "id": "S-000260",
+      "citation": "G. Toris Guevara, Oferta alimenticia y estrategias del habitar en las calles de la ciudad de México, 1790–1856",
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+      "outcome": "selected_pdf_text_read",
+      "note": "Opening and abstract reviewed; CC BY-NC."
+    },
+    {
+      "id": "S-000261",
+      "citation": "No sólo en jacales: formas de habitar de las comunidades indias de la ciudad de México (1790–1813)",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/77779",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract; direct article access failed."
+    },
+    {
+      "id": "S-000262",
+      "citation": "Los mercados de la Ciudad de México entre 1840 y 1910",
+      "url": "https://www.revistaoficio.ugto.mx/index.php/ROI/article/view/372",
+      "outcome": "search_abstract_only",
+      "note": "Journal abstract search excerpt."
+    },
+    {
+      "id": "S-000263",
+      "citation": "Agua que sobra, agua que falta. Las fuentes públicas y la sociabilidad del agua en la ciudad de México, 1770–1818",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S2448-65312021000400755&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt on 1818 water survey."
+    },
+    {
+      "id": "S-000264",
+      "citation": "Rodrigo Martínez Baracs, review of Testaments of Toluca (2009)",
+      "url": "https://revistas.inah.gob.mx/index.php/dimension/article/view/1491",
+      "outcome": "abstract",
+      "note": "Review metadata only; original edited testaments not inspected."
+    },
+    {
+      "id": "S-000211",
+      "citation": "Javier Moreno Lázaro, La otra España. Empresas y empresarios españoles en la ciudad de México durante la revolución (2007)",
+      "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+      "outcome": "reused_selected_html",
+      "note": "See A05; selected business records, 1913–1915."
+    }
+  ]
+}
