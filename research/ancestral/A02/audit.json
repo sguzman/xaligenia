@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "campaign": "A02",
+  "substep": "A02.4",
+  "scope": "Internal persisted-record audit; no new external inspection",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "structural_checks": {
+    "unique_claims": true,
+    "coverage_rows": true,
+    "bounded_cells": true,
+    "core_references_resolve": true,
+    "counterevidence_claims_resolve": true,
+    "evidence_sources_resolve": true,
+    "six_comparisons": true,
+    "bridge_unestablished": true,
+    "counts_reconcile": true,
+    "originals_uninspected": true
+  },
+  "counts": {
+    "claims": 14,
+    "comparison_only_reuses": 5,
+    "claim_bearing_works": 6,
+    "new_sources": 9,
+    "coverage_bounded": 8,
+    "coverage_total": 45,
+    "comparisons": 6,
+    "numerical_notes": 7,
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "originals_inspected": 0,
+    "pdf_page_images_checked": 1
+  },
+  "formation_gate": "not_met",
+  "formation_assessment": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "candidate_name_matches": 1,
+    "requirements": [
+      {
+        "id": "B1",
+        "label": "Dated origin-side practice",
+        "status": "partial",
+        "note": "Brozas later household sample, not Pérez family origin household."
+      },
+      {
+        "id": "B2",
+        "label": "Named origin and migration route",
+        "status": "partial",
+        "note": "UNM cited Badajoz origin and conflicting arrival dates, no voyage record inspected."
+      },
+      {
+        "id": "B3",
+        "label": "Linked local residence",
+        "status": "partial",
+        "note": "Multiple documentary references to Guadalajara residence and later kin, compiled and edited rather than original folios."
+      },
+      {
+        "id": "B4",
+        "label": "Same dated practice observed on both sides",
+        "status": "not_met"
+      },
+      {
+        "id": "B5",
+        "label": "Independent matched comparisons addressing alternatives",
+        "status": "not_met"
+      }
+    ],
+    "edge_promoted": false
+  },
+  "source_dependence": "Six claim-bearing works in six study clusters, not six independent replications of a single hypothesis. Altman uses Otte and local sources; Sánchez Rubio and Tovar use overlapping passenger catalogues; UDG synthesis linked to earlier institutional accounts. Five reused claims comparison-only.",
+  "decision": {
+    "candidate": "O02",
+    "status": "candidate",
+    "campaign_completion": "bounded_ancestral_dossier_complete_not_formation_validated",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "limitations": [
+    "Brozas household enumerations differ in date and selection; no matched Pérez origin household.",
+    "Trujillo parsed 60% conflicts with 193/281; original table image unverified.",
+    "Guadalajara appointment and declared destinations do not establish arrival; Pérez residence evidence is compiled.",
+    "No linked dated practice pair or original historical manuscript inspected; no reproduction clearance."
+  ],
+  "followup_routes": [
+    "X01 household definitions and life cycle",
+    "X03 contracts and occupational selection",
+    "X05 legal testimony and institutional selection",
+    "X08 Pérez origin and residence linkage",
+    "X09 missing migrant and household voices"
+  ]
+}
