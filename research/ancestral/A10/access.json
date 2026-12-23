@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "A10",
+  "routes": [
+    {
+      "id": "S-000236",
+      "citation": "Eduardo García-Frapolli, Víctor M. Toledo and Joan Martínez-Alier, Apropiación de la Naturaleza por una Comunidad Maya Yucateca",
+      "url": "https://redibec.org/ojs/index.php/revibec/article/download/288/163/1090",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and opening reviewed."
+    },
+    {
+      "id": "S-000237",
+      "citation": "Hilario Chi Canul, El renacimiento del maya yucateco en un hogar urbano (2023)",
+      "url": "https://revistas.unal.edu.co/index.php/formayfuncion/article/view/101023",
+      "outcome": "abstract",
+      "note": "Journal abstract reviewed; one family in Felipe Carrillo Puerto."
+    },
+    {
+      "id": "S-000238",
+      "citation": "Return to Ixil, Christensen and Restall",
+      "url": "https://upcolorado.com/university-press-of-colorado/return-to-ixil",
+      "outcome": "metadata",
+      "note": "Publisher description of colonial wills; no testament text inspected."
+    },
+    {
+      "id": "S-000239",
+      "citation": "Migración e influencia urbana en el consumo de alimentos en dos comunidades Mayas de Yucatán",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0188-45572017000200005&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt; direct text unverified."
+    },
+    {
+      "id": "S-000240",
+      "citation": "Aportación de la milpa y traspatio a la autosuficiencia alimentaria en comunidades mayas de Yucatán",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0188-45572016000100182&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt reports 400 families; direct text unverified."
+    }
+  ]
+}
