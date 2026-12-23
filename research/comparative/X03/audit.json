@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "campaign": "X03",
+  "comparisons": 3,
+  "distinct_claims": 12,
+  "all_claims_resolve": true,
+  "edges_promoted": 0,
+  "publication_ready": false,
+  "limitations": [
+    "Evidence mixes historical interpretation, reported observations and a conference report."
+  ]
+}
