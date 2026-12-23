@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R05",
+  "substep": "R05.2",
+  "claims": [
+    {
+      "id": "C-000218",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Dietz distinguishes the Zacapu, lake and plateau contexts in his regional historical discussion.",
+      "scope": {
+        "scope_id": "R05-L",
+        "place": "Pátzcuaro lake region",
+        "date_range": "Historical and contemporary contexts distinguished in study"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000257",
+          "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+          "locator": "lines 448–456",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000257",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000219",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes lakeshore fishing as complementary to farming or craft work in some communities.",
+      "scope": {
+        "scope_id": "R05-L",
+        "place": "Pátzcuaro lake region",
+        "date_range": "Historical and contemporary contexts distinguished in study"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000257",
+          "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+          "locator": "Pesca, PDF p. 65",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000257",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000220",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The account describes family fishing and community regulation of access in lakeside settlements.",
+      "scope": {
+        "scope_id": "R05-L",
+        "place": "Pátzcuaro lake region",
+        "date_range": "Historical and contemporary contexts distinguished in study"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000257",
+          "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+          "locator": "Pesca, PDF p. 65",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000257",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000221",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Pérez Ortiz examines the founding and reform of settlements within the Tierra Caliente hydro-agricultural project.",
+      "scope": {
+        "scope_id": "R05-T",
+        "place": "Tierra Caliente, Michoacán",
+        "date_range": "1947–1961"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000258",
+          "url": "https://www.scielo.org.mx/pdf/axxii/v15n29/2594-083X-axxii-15-29-71.pdf",
+          "locator": "p. 71, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000258",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000222",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The article uses historical cartography to study planning institutions and spatial change.",
+      "scope": {
+        "scope_id": "R05-T",
+        "place": "Tierra Caliente, Michoacán",
+        "date_range": "1947–1961"
+      },
+      "dimension_ids": [
+        "D01"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000258",
+          "url": "https://www.scielo.org.mx/pdf/axxii/v15n29/2594-083X-axxii-15-29-71.pdf",
+          "locator": "p. 71, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000258",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000223",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author discusses adaptation of garden-city planning ideas to agricultural towns.",
+      "scope": {
+        "scope_id": "R05-T",
+        "place": "Tierra Caliente, Michoacán",
+        "date_range": "1947–1961"
+      },
+      "dimension_ids": [
+        "D01"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000258",
+          "url": "https://www.scielo.org.mx/pdf/axxii/v15n29/2594-083X-axxii-15-29-71.pdf",
+          "locator": "p. 71, resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000258",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original archival items inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
