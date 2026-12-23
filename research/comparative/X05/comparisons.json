@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "campaign": "X05",
+  "topic": "Honor, authority and conflict",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X05-CE01",
+      "label": "Petitions and authority",
+      "evidence": [
+        {
+          "claim_id": "C-000003",
+          "campaign": "R01",
+          "statement": "Petitioners invoke a familial relationship to the governor and employ deferential religious language in seeking aid.",
+          "scope": {
+            "place": "Sayula",
+            "date_range": "early 17th century (editor dating)",
+            "actors": "petitioners addressing governor",
+            "comparison_context": "R03 contextual comparator, not Atemajac core"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000077",
+              "locator": "manuscript lines 4–6, 14–18",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+              "access_level": "edited_primary_transcription"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000047",
+          "campaign": "R03",
+          "statement": "Applicants used an Indigenous self-designation when asserting claims to ejidal land.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "Amatitán and Tequila",
+            "date_range": "postrevolutionary agrarian petitions",
+            "actors": "land applicants",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000090",
+              "locator": "p.58",
+              "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000055",
+          "campaign": "R03",
+          "statement": "A land dispute involved competing interpretations of the smaller entitlement and Indigenous priority in purchasing additional land.",
+          "scope": {
+            "scope_id": "R03-S",
+            "place": "Teocuitatlán",
+            "date_range": "1761",
+            "actors": "estate owner and Indigenous legal defender",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000132",
+              "locator": "alternate HTML lines 126–127; AIPJ Tierras y aguas 2nd collection vol.238 exp.9",
+              "url": "https://www.academia.edu/39751420/Normatividad_y_conflicto_La_propiedad_de_la_tierra_en_los_pueblos_de_indios_de_la_Alcald%C3%ADa_Mayor_de_Sayula_a_fines_del_siglo_XVIII",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000067",
+          "campaign": "R03",
+          "statement": "The land petition invoked an Indigenous corporate identity and earlier legal entitlement in requesting restitution.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "Tequila",
+            "date_range": "1915 agrarian claim",
+            "actors": "Luciano Hernández and claimant community",
+            "comparison_context": "bounded locality or technology comparison"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000089",
+              "locator": "HTML lines 138–143,183",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-88322019000200183&script=sci_arttext",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Sayula and later Jalisco land petitioners invoke authority through different institutional channels.",
+      "alternative_explanation": "Legal rhetoric may be strategic rather than a transparent statement of belief.",
+      "evidence_needed": "Compare petitions with decisions and responses."
+    },
+    {
+      "id": "X05-CE02",
+      "label": "Coercion and legal position",
+      "evidence": [
+        {
+          "claim_id": "C-000019",
+          "campaign": "R01",
+          "statement": "In 1792 the director Cayetana de Silva reportedly requested a police roundup of women to replace ill workers in the institution.",
+          "scope": {
+            "place": "Guadalajara, Casa de Recogidas",
+            "date_range": "1792",
+            "actors": "institutional directors, confined women and officials",
+            "comparison_context": "urban institutional counterexample; not ordinary household sample"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000119",
+              "locator": "Section El juez protector y otros actores intermedios, note 41",
+              "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000103",
+          "campaign": "A12",
+          "statement": "In the reproduced case extract Isabel de los Ángeles alleged that Francisco Martín had promised marriage and payment of 250 pesos for her freedom; she later withdrew her marriage claim subject to litigation costs, and his impediment was lifted.",
+          "scope": {
+            "scope_id": "A12-U",
+            "period_ids": [
+              "T02"
+            ],
+            "place": "Guadalajara",
+            "date_range": "13 August–6 September 1653",
+            "actors": "Isabel de los Ángeles, Francisco Martín, witnesses and ecclesiastical authority",
+            "comparison_context": "dated bounded observation; no ancestry equivalence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000165",
+              "locator": "ficha 55, web HTML 74–78, declarations and disposition",
+              "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000259",
+          "campaign": "R11",
+          "statement": "Peniche interprets advance debts as a mechanism for retaining labor on henequen haciendas.",
+          "scope": {
+            "scope_id": "R11-U",
+            "place": "Umán, Yucatán",
+            "date_range": "1880–1900"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000286",
+              "locator": "introduction, lines 3–6",
+              "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "The Guadalajara confinement request, marriage litigation and hacienda debt illustrate distinct constraints on personal agency.",
+      "alternative_explanation": "Institutional records disproportionately capture conflict.",
+      "evidence_needed": "Examine outcomes and testimony from people subject to these decisions."
+    },
+    {
+      "id": "X05-CE03",
+      "label": "Local access rules",
+      "evidence": [
+        {
+          "claim_id": "C-000220",
+          "campaign": "R05",
+          "statement": "The account describes family fishing and community regulation of access in lakeside settlements.",
+          "scope": {
+            "scope_id": "R05-L",
+            "place": "Pátzcuaro lake region",
+            "date_range": "Historical and contemporary contexts distinguished in study"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000257",
+              "locator": "Pesca, PDF p. 65",
+              "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000241",
+          "campaign": "R08",
+          "statement": "Basurto argues that Comcaac fishers could have incentives to admit outsiders as well as to restrict access to fishing areas.",
+          "scope": {
+            "scope_id": "R08-C",
+            "place": "Comcaac, Sonora",
+            "date_range": "2000–2001 fieldwork"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000271",
+              "locator": "Resultados and Discusión",
+              "url": "https://www.imipas.gob.mx/portal/Publicaciones/Memorias/2002-I-Foro-Cientifico-de-Pesca-Riberena-en-Guaymas.pdf?download=#page=52",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000260",
+          "campaign": "R12",
+          "statement": "Palomo Infante examines the hypothesis that civic-religious hierarchies developed through transformation of colonial confraternities.",
+          "scope": {
+            "scope_id": "R12-A",
+            "place": "Tsotsil and Tseltal communities, Altos de Chiapas",
+            "date_range": "colonial to nineteenth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000290",
+              "locator": "lines 94–114",
+              "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000261",
+          "campaign": "R12",
+          "statement": "The author emphasizes that cargo systems had different local histories and asks how Chamula and Zinacantán differ.",
+          "scope": {
+            "scope_id": "R12-A",
+            "place": "Tsotsil and Tseltal communities, Altos de Chiapas",
+            "date_range": "colonial to nineteenth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000290",
+              "locator": "lines 135–145",
+              "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Lakeside and Comcaac access practices and Chiapas cargo histories require locally specified rules.",
+      "alternative_explanation": "Formal rules may differ from enforcement.",
+      "evidence_needed": "Compare documented disputes with participant accounts."
+    }
+  ],
+  "limitations": [
+    "No general honor code can be inferred from these cases."
+  ]
+}
