@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "campaign": "A06",
+  "substep": "A06.1",
+  "as_of": "2026-12-23",
+  "routes": [
+    {
+      "id": "S-000215",
+      "citation": "Rosa H. Yáñez Rosales, El náhuatl del sur de Jalisco, Colima y Michoacán. Rasgos que se entretejen",
+      "url": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/21566/23281/45661",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and opening reviewed. Author argues for pre-Hispanic presence and later dialect leveling; further passages require checking. No manuscripts inspected."
+    },
+    {
+      "id": "S-000216",
+      "citation": "Rosa H. Yáñez Rosales, Language shift, language reclamation: The case of Nahuatl in Tuxpan, Jalisco, Mexico (2020)",
+      "url": "https://interamerica.de/wp-content/uploads/2020/04/yanez.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Opening reviewed. Tuxpan testimony and reclamation framework; local memory does not measure current fluency."
+    },
+    {
+      "id": "S-000217",
+      "citation": "Susana Melissa Niño Santana, La raíz y el pulso del náhuatl: resignificaciones y resistencia lingüística de los nahuas urbanos de Guadalajara y Puerto Vallarta, Jalisco (2023)",
+      "url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/1594/1/TE%20N.S.%202023%20Susana%20Melissa%20Ni%C3%B1o%20Santana.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Title and abstract reviewed. Hidalgo–Guadalajara and Guerrero–Bahía de Banderas cases; distinguish modern migration from historical local communities."
+    },
+    {
+      "id": "S-000218",
+      "citation": "Leopoldo Valiñas C., El náhuatl actual en Jalisco (1982, UNAM catalog date)",
+      "url": "https://ru.filologicas.unam.mx/handle/123456789/3760",
+      "outcome": "catalog_and_search_excerpt",
+      "note": "Catalog describes Tuxpan and Xalitla speech comparison. Search excerpt found at https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/download/53/53 ; full text not inspected."
+    },
+    {
+      "id": "S-000219",
+      "citation": "Catharine Good Eshelman, Formas de organización familiar náhuatl y sus implicaciones teóricas",
+      "url": "https://www.scielo.org.mx/j/laven/a/dvBRKJ4CMRmrWfPTXYF7SHB/",
+      "outcome": "search_abstract_only",
+      "note": "Search text identifies Ameyaltepec and San Agustín Oapan, Guerrero. Direct open failed. Comparative ethnography, local categories of work and reciprocity."
+    },
+    {
+      "id": "S-000220",
+      "citation": "Robert Haskett, Los testamentos de don Juan Ximénez, su hija, doña María Ximénez, don Toribio Cortés y Juan Bautista, todos de Cuernavaca colonial (2018)",
+      "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/view/77855",
+      "outcome": "search_abstract_only",
+      "note": "Journal metadata and abstract describe four wills. Direct open failed; no testament text inspected. Cuernavaca comparison."
+    },
+    {
+      "id": "S-000221",
+      "citation": "Carta de los indios naturales de Tochpan al rey",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0071-16752022000200193&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt describes mid-sixteenth-century Nahua administrative rhetoric and elite litigation. Direct open failed. Verify Tochpan identification before any Jalisco attribution."
+    }
+  ],
+  "limitations": [
+    "No original archival items or PDF page images inspected.",
+    "Selected text and abstract leads do not establish a shared practice across communities.",
+    "Distinguish historical southern Jalisco, Guerrero and central Mexico, and recent urban migration."
+  ]
+}
