@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R10",
+  "substep": "R10.2",
+  "claims": [
+    {
+      "id": "C-000248",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Isthmus account describes guna contributions and guendalizaa work in supporting festivities.",
+      "scope": {
+        "scope_id": "R10-I",
+        "place": "Zapotec Isthmus, including Juchitán",
+        "date_range": "as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000280",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+          "locator": "lines 5–8",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000280",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000249",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The account describes mayordomos and guzanas in the organization of velas.",
+      "scope": {
+        "scope_id": "R10-I",
+        "place": "Zapotec Isthmus, including Juchitán",
+        "date_range": "as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000280",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+          "locator": "lines 9–10",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000280",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000250",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Vargas García discusses the quijada in the Danza de diablos and son jarocho.",
+      "scope": {
+        "scope_id": "R10-A",
+        "place": "Afro-Mexican Costa Chica",
+        "date_range": "as reported"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000281",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000281",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000251",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Vargas García relates the Costa Chica dance's public identification with Afro-Mexican identity to activist and scholarly discourse.",
+      "scope": {
+        "scope_id": "R10-A",
+        "place": "Afro-Mexican Costa Chica",
+        "date_range": "as reported"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000281",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+          "locator": "discussion of Danza de diablos",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000281",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000252",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The indexed study describes tejorones as a context in which Mixtec participants represent Afrodescendants.",
+      "scope": {
+        "scope_id": "R10-M",
+        "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000282",
+          "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+          "locator": "indexed discussion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000282",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000253",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The indexed study reports reciprocal use of traditional healers across group boundaries.",
+      "scope": {
+        "scope_id": "R10-M",
+        "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000282",
+          "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+          "locator": "indexed conclusion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000282",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
