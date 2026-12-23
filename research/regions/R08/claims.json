@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R08",
+  "substep": "R08.2",
+  "claims": [
+    {
+      "id": "C-000236",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Olmos compares Mayo accounts linking divine figures to the creation of string instruments and fiestas.",
+      "scope": {
+        "scope_id": "R08-M",
+        "place": "Mayo/Yoreme, northern Sinaloa",
+        "date_range": "twentieth-century recording and published interpretation"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000270",
+          "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+          "locator": "p. 150, table 5",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000270",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000237",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Olmos identifies a 1983 recording of dances of the Indigenous Mayos of northern Sinaloa as the source for his transcription.",
+      "scope": {
+        "scope_id": "R08-M",
+        "place": "Mayo/Yoreme, northern Sinaloa",
+        "date_range": "twentieth-century recording and published interpretation"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000270",
+          "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+          "locator": "p. 151, footnote 7",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000270",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000238",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Olmos distinguishes Christian and possibly pre-Hispanic figures in his interpretation of Yaqui musical origins.",
+      "scope": {
+        "scope_id": "R08-Y",
+        "place": "Yaqui/Yoeme, Sonora",
+        "date_range": "published ethnographic interpretation"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000270",
+          "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+          "locator": "p. 149",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000270",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000239",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Olmos reports distinct origin attributions for string instruments and for flute and drum in the Yaqui accounts he discusses.",
+      "scope": {
+        "scope_id": "R08-Y",
+        "place": "Yaqui/Yoeme, Sonora",
+        "date_range": "published ethnographic interpretation"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000270",
+          "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+          "locator": "p. 149",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000270",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000240",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Basurto reports participatory research and interviews with community and outside fishers between June 2000 and June 2001.",
+      "scope": {
+        "scope_id": "R08-C",
+        "place": "Comcaac, Sonora",
+        "date_range": "2000–2001 fieldwork"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000271",
+          "url": "https://www.imipas.gob.mx/portal/Publicaciones/Memorias/2002-I-Foro-Cientifico-de-Pesca-Riberena-en-Guaymas.pdf?download=#page=52",
+          "locator": "Material y métodos",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000271",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000241",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Basurto argues that Comcaac fishers could have incentives to admit outsiders as well as to restrict access to fishing areas.",
+      "scope": {
+        "scope_id": "R08-C",
+        "place": "Comcaac, Sonora",
+        "date_range": "2000–2001 fieldwork"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000271",
+          "url": "https://www.imipas.gob.mx/portal/Publicaciones/Memorias/2002-I-Foro-Cientifico-de-Pesca-Riberena-en-Guaymas.pdf?download=#page=52",
+          "locator": "Resultados and Discusión",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000271",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original recordings or field notes inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
