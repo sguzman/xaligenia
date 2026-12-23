@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "campaign": "X06",
+  "comparisons": 3,
+  "distinct_claims": 11,
+  "all_claims_resolve": true,
+  "edges_promoted": 0,
+  "publication_ready": false,
+  "limitations": [
+    "Grief, humor and private emotional experience remain especially thinly documented."
+  ]
+}
