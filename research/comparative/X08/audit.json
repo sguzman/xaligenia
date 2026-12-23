@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "campaign": "X08",
+  "comparisons": 3,
+  "distinct_claims": 9,
+  "all_claims_resolve": true,
+  "edges_promoted": 0,
+  "publication_ready": false,
+  "limitations": [
+    "No practice-transmission edge meets chronology, carrier and matched-practice requirements."
+  ]
+}
