@@ -23,3 +23,5 @@ A06.1 complete: seven source routes S-000215–221, three selected PDF text rout
 A06.2 complete: 8 attributed observations C-000169–176 from 3 selected works, 45 coverage cells with 3 bounded cells. Yáñez Rosales studies may share evidence; urban migration is distinct from local historical continuity. No original records inspected or transmission established. Next A06.3 counterevidence and bridge tests. 20/51 campaigns complete.
 
 A06.3 complete: six bounded counterevidence tests. Historical continuity, symbolic memory and modern migration remain distinct. No matched practice pair or edge established. Next A06.4 internal audit. 20/51 campaigns complete.
+
+A06.4 complete: internal audit passed for 8 bounded claims, 3 claim-bearing works, 7 source routes, 3/45 bounded cells and 6 comparisons. O06 remains candidate. No matched pairs, originals inspected or promoted edges. Formation and publication gates unmet. 21/51 campaigns complete as bounded work. See research/ancestral/A06/DOSSIER.md and audit.json. Next A07 Purépecha populations, starting bounded source discovery. Next unused claim C-000177.
