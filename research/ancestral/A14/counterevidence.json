@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "campaign": "A14",
+  "substep": "A14.3",
+  "checks": [
+    {
+      "id": "CE-A14-01",
+      "claim_ids": [
+        "C-000204",
+        "C-000205",
+        "C-000206",
+        "C-000207"
+      ],
+      "source_ids": [
+        "S-000246"
+      ],
+      "result": "The Jalisco press evidence is selective and may privilege literate organizers."
+    },
+    {
+      "id": "CE-A14-02",
+      "claim_ids": [
+        "C-000204",
+        "C-000205",
+        "C-000206",
+        "C-000207"
+      ],
+      "source_ids": [
+        "S-000246"
+      ],
+      "result": "Wartime identifications may reflect political mobilization rather than stable ancestry."
+    },
+    {
+      "id": "CE-A14-03",
+      "claim_ids": [
+        "C-000204",
+        "C-000205",
+        "C-000206",
+        "C-000207"
+      ],
+      "source_ids": [
+        "S-000246"
+      ],
+      "result": "Bilingual press publication does not establish everyday household language."
+    },
+    {
+      "id": "CE-A14-04",
+      "claim_ids": [
+        "C-000204",
+        "C-000205",
+        "C-000206",
+        "C-000207"
+      ],
+      "source_ids": [
+        "S-000246"
+      ],
+      "result": "The author notes limited evidence for earlier Jalisco activity."
+    },
+    {
+      "id": "CE-A14-05",
+      "claim_ids": [
+        "C-000208",
+        "C-000209"
+      ],
+      "source_ids": [
+        "S-000247"
+      ],
+      "result": "The Yucatán comparison involves different recruitment conditions."
+    },
+    {
+      "id": "CE-A14-06",
+      "claim_ids": [
+        "C-000208",
+        "C-000209"
+      ],
+      "source_ids": [
+        "S-000247"
+      ],
+      "result": "Japanese migration review and Korean search leads remain unverified; no shared transmission mechanism established."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
