@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "campaign": "A11",
+  "substep": "A11.3",
+  "checks": [
+    {
+      "id": "CE-A11-01",
+      "claim_ids": [
+        "C-000198",
+        "C-000199",
+        "C-000200",
+        "C-000201"
+      ],
+      "source_ids": [
+        "S-000241"
+      ],
+      "result": "Mural images reflect public representation and artist choices."
+    },
+    {
+      "id": "CE-A11-02",
+      "claim_ids": [
+        "C-000198",
+        "C-000199",
+        "C-000200",
+        "C-000201"
+      ],
+      "source_ids": [
+        "S-000241"
+      ],
+      "result": "Seven image categories do not measure community self-identification."
+    },
+    {
+      "id": "CE-A11-03",
+      "claim_ids": [
+        "C-000198",
+        "C-000199",
+        "C-000200",
+        "C-000201"
+      ],
+      "source_ids": [
+        "S-000241"
+      ],
+      "result": "Chihuahua city murals cannot establish rural household practice."
+    },
+    {
+      "id": "CE-A11-04",
+      "claim_ids": [
+        "C-000202",
+        "C-000203"
+      ],
+      "source_ids": [
+        "S-000242",
+        "S-000243"
+      ],
+      "result": "Fishery access rules concern a particular resource and locality."
+    },
+    {
+      "id": "CE-A11-05",
+      "claim_ids": [
+        "C-000202",
+        "C-000203"
+      ],
+      "source_ids": [
+        "S-000242",
+        "S-000243"
+      ],
+      "result": "The abstract cannot establish independent causal effects of each fishing practice."
+    },
+    {
+      "id": "CE-A11-06",
+      "claim_ids": [
+        "C-000202",
+        "C-000203"
+      ],
+      "source_ids": [
+        "S-000242",
+        "S-000243"
+      ],
+      "result": "Yaqui and other Rarámuri studies remain leads; their histories cannot be merged with Comcáac cases."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
