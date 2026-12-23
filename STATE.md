@@ -15,3 +15,5 @@ A05.1 complete: four new routes S-000211–214, one selected full-text study, on
 A05.2 complete: 8 attributed claims C-000161–168 from S-000211, 45 coverage cells with 1 bounded observation. Mexico City comparison only; Galicia, Asturias origin households and Jalisco links remain unverified.
 
 A05.3 complete: six internal counterevidence checks recorded in research/ancestral/A05/counterevidence.json. No matched origin–destination practice or Jalisco link established; no edge promoted. Next A05.4 internal audit and bounded closure. 19/51 campaigns complete.
+
+A05.4 complete: internal audit passed for 8 bounded claims, 1 claim-bearing work, 4 source routes, 1/45 bounded cells and 6 comparisons. O05 remains candidate; zero matched pairs, original items inspected or promoted edges. Formation and publication gates unmet. 20/51 campaigns complete as bounded work. See research/ancestral/A05/DOSSIER.md and audit.json. Next A06 Nahua populations, starting bounded source discovery. Next unused claim C-000169.
