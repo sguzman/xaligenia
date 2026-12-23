@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "campaign": "R04",
+  "candidate": "F04",
+  "scope": {
+    "focus": "Bajío as a changing regional comparison",
+    "locality_scopes": [
+      {
+        "id": "R04-L",
+        "label": "Las Cruces rural microregion",
+        "period": "1985–2015 with historical context"
+      },
+      {
+        "id": "R04-G",
+        "label": "Guanajuato mining city",
+        "period": "1700–1750"
+      },
+      {
+        "id": "R04-O",
+        "label": "Guanajuato–Querétaro Otomí settlement zone",
+        "period": "colonial period"
+      }
+    ],
+    "note": "Boundaries and periods differ. No homogeneous Bajío formation presumed."
+  },
+  "steps": [
+    "R04.1 source access",
+    "R04.2 bounded claims and coverage",
+    "R04.3 counterevidence",
+    "R04.4 audit"
+  ]
+}
