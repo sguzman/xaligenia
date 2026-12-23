@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "campaign": "R04",
+  "substep": "R04.2",
+  "claims": [
+    {
+      "id": "C-000210",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Rodríguez Herrera studies family work in the Las Cruces rural microregion over 1985–2015.",
+      "scope": {
+        "scope_id": "R04-L",
+        "place": "Las Cruces rural microregion",
+        "date_range": "1985–2015 with historical context"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000251",
+          "url": "https://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/275/1/Rodr%C3%ADguezHerreraJorgeAlberto2017Tesis.pdf",
+          "locator": "title and introduction, lines 425–431",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000251",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000211",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The thesis organizes regional work history around haciendas, agrarian reform, agroindustry and diversified income.",
+      "scope": {
+        "scope_id": "R04-L",
+        "place": "Las Cruces rural microregion",
+        "date_range": "1985–2015 with historical context"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000251",
+          "url": "https://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/275/1/Rodr%C3%ADguezHerreraJorgeAlberto2017Tesis.pdf",
+          "locator": "introduction, lines 429–430",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000251",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000212",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author examines how family members negotiate and reorganize productive and reproductive work.",
+      "scope": {
+        "scope_id": "R04-L",
+        "place": "Las Cruces rural microregion",
+        "date_range": "1985–2015 with historical context"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000251",
+          "url": "https://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/275/1/Rodr%C3%ADguezHerreraJorgeAlberto2017Tesis.pdf",
+          "locator": "introduction, lines 420–429",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000251",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000213",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Caño Ortigosa examines notarized sales of enslaved women in Guanajuato during 1700–1750.",
+      "scope": {
+        "scope_id": "R04-G",
+        "place": "Guanajuato mining city",
+        "date_range": "1700–1750"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000252",
+          "url": "https://institucional.us.es/revistas/americanistas/49/14.pdf",
+          "locator": "p. 308, resumen",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000252",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000214",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author reports that women were prominent sellers of enslaved women in the examined records.",
+      "scope": {
+        "scope_id": "R04-G",
+        "place": "Guanajuato mining city",
+        "date_range": "1700–1750"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000252",
+          "url": "https://institucional.us.es/revistas/americanistas/49/14.pdf",
+          "locator": "p. 308, resumen",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000252",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000215",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study considers recorded prices in relation to age and skin-color categories.",
+      "scope": {
+        "scope_id": "R04-G",
+        "place": "Guanajuato mining city",
+        "date_range": "1700–1750"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000252",
+          "url": "https://institucional.us.es/revistas/americanistas/49/14.pdf",
+          "locator": "p. 308, resumen",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000252",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000216",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Otomí settlement study focuses on a strip north of the middle Lerma between the Turbio and San Juan rivers.",
+      "scope": {
+        "scope_id": "R04-O",
+        "place": "Guanajuato–Querétaro Otomí settlement zone",
+        "date_range": "colonial period"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000253",
+          "url": "https://www.estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_24_87-108.pdf",
+          "locator": "opening, lines 23–34",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000253",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000217",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The authors describe a colonial settlement process extending into the eighteenth century in Sierra Gorda.",
+      "scope": {
+        "scope_id": "R04-O",
+        "place": "Guanajuato–Querétaro Otomí settlement zone",
+        "date_range": "colonial period"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000253",
+          "url": "https://www.estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_24_87-108.pdf",
+          "locator": "opening, lines 35–42",
+          "access_level": "secondary_passage",
+          "item_rights_id": null,
+          "independence_cluster": "S-000253",
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published text; no original records inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
