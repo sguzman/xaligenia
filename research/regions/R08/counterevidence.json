@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "campaign": "R08",
+  "substep": "R08.3",
+  "checks": [
+    {
+      "id": "CE-R08-01",
+      "source_ids": [
+        "S-000270"
+      ],
+      "claim_ids": [
+        "C-000236",
+        "C-000237"
+      ],
+      "result": "A recording and a myth interpretation cannot represent all Mayo communities."
+    },
+    {
+      "id": "CE-R08-02",
+      "source_ids": [
+        "S-000270"
+      ],
+      "claim_ids": [
+        "C-000237"
+      ],
+      "result": "The transcription is mediated by the author and a historical recording."
+    },
+    {
+      "id": "CE-R08-03",
+      "source_ids": [
+        "S-000270"
+      ],
+      "claim_ids": [
+        "C-000238",
+        "C-000239"
+      ],
+      "result": "Origin attributions are the author's synthesis, with variation across accounts."
+    },
+    {
+      "id": "CE-R08-04",
+      "source_ids": [
+        "S-000270"
+      ],
+      "claim_ids": [
+        "C-000238"
+      ],
+      "result": "Shared terms do not establish a direction of transmission."
+    },
+    {
+      "id": "CE-R08-05",
+      "source_ids": [
+        "S-000271"
+      ],
+      "claim_ids": [
+        "C-000240"
+      ],
+      "result": "Interviews concern one fishery and a defined fieldwork period."
+    },
+    {
+      "id": "CE-R08-06",
+      "source_ids": [
+        "S-000271"
+      ],
+      "claim_ids": [
+        "C-000241"
+      ],
+      "result": "Outside access alone does not establish overexploitation."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
