@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "campaign": "A09",
+  "substep": "A09.1",
+  "routes": [
+    {
+      "id": "S-000230",
+      "citation": "Diana Patricia García Tello, Redes sociales translocales. El caso de los mixtecos asentados en las áreas metropolitanas de Guadalajara y Monterrey (2018)",
+      "url": "https://nuevantropologia.org.mx/index.php/revista/article/download/Mixtecos_PatriciaGarcia_vol_31_num_89_2018/leer/2796",
+      "outcome": "selected_pdf_text_read",
+      "note": "Selected text on Silacayoápam migration and survey design."
+    },
+    {
+      "id": "S-000231",
+      "citation": "Saynes-Vásquez et al., Cultural change and loss of ethnoecological knowledge among the Isthmus Zapotecs of Mexico (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3707844/",
+      "outcome": "selected_html_read",
+      "note": "Methods and study communities reviewed."
+    },
+    {
+      "id": "S-000232",
+      "citation": "Indigenous Communities, Migrant Organizations, and the Ephemeral Nature of Translocality",
+      "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/indigenous-communities-migrant-organizations-and-the-ephemeral-nature-of-translocality/924861C0418C14D9E897F3EF7804A98D",
+      "outcome": "selected_html_read",
+      "note": "Sierra Norte case comparison; distinct from Mixtec settlements."
+    },
+    {
+      "id": "S-000233",
+      "citation": "Marcus and Flannery, Cultural Evolution in Oaxaca: The Origins of the Zapotec and Mixtec Civilizations",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-native-peoples-of-the-americas/cultural-evolution-in-oaxaca-the-origins-of-the-zapotec-and-mixtec-civilizations/7A48F78E7F9B561B96ABC27F1F240934",
+      "outcome": "abstract",
+      "note": "Regional prehistory lead."
+    },
+    {
+      "id": "S-000234",
+      "citation": "Ñiviñuun, gente del pueblo. La autoidentificación de un poblado mixteco en la costa de Oaxaca",
+      "url": "https://www.scielo.org.mx/j/ins/a/hngQpXQYdFKhF3zykPnRGCv/?lang=es",
+      "outcome": "search_abstract_only",
+      "note": "Direct access not confirmed."
+    },
+    {
+      "id": "S-000235",
+      "citation": "Working with People in the Present to Study People in the Past: Community-Centered Archaeology in the Sierra Sur and Isthmus of Tehuantepec, Oaxaca",
+      "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/working-with-people-in-the-present-to-study-people-in-the-past-communitycentered-archaeology-in-the-sierra-sur-and-isthmus-of-tehuantepec-oaxaca/F55CCFD257B968AC950DCC87D0887F0D",
+      "outcome": "search_excerpt",
+      "note": "Community archaeology lead."
+    }
+  ]
+}
