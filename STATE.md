@@ -75,3 +75,5 @@ X06 bounded comparative review complete: 3 comparisons, 11 existing claims. No e
 X07 bounded comparative review complete: 3 comparisons, 7 existing claims. No edges promoted. See research/comparative/X07/DOSSIER.md and audit.json. 43/51 campaigns complete as bounded records. Next X08. Next unused claim C-000266.
 
 X08 bounded comparative review complete: 3 comparisons, 9 existing claims. No edges promoted. See research/comparative/X08/DOSSIER.md and audit.json. 44/51 campaigns complete as bounded records. Next X09. Next unused claim C-000266.
+
+X09 bounded comparative review complete: 4 comparisons, 17 existing claims. No edges promoted. See research/comparative/X09/DOSSIER.md and audit.json. 45/51 campaigns complete as bounded records. Next B01 evidence gate review. Next unused claim C-000266.
