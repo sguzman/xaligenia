@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign": "R04",
+  "substep": "R04.4",
+  "scope": "Internal record audit",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 8,
+    "sources": 6,
+    "bounded_cells": 4,
+    "total_cells": 45,
+    "comparisons": 6,
+    "originals_inspected": 0
+  },
+  "decision": "F04 candidate; no transmission or perception edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Selected introductions and summaries dominate the evidence.",
+    "Three different periods and localities cannot establish a shared regional formation.",
+    "No original notarial or community records inspected."
+  ]
+}
