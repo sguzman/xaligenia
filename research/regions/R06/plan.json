@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R06",
+  "candidate": "F06",
+  "scopes": [
+    {
+      "id": "R06-C",
+      "label": "Mexico City streets",
+      "period": "1790–1856"
+    },
+    {
+      "id": "R06-U",
+      "label": "Mexico City Indigenous neighborhoods",
+      "period": "1790–1813"
+    },
+    {
+      "id": "R06-T",
+      "label": "Toluca Valley",
+      "period": "Colonial, lead only"
+    }
+  ],
+  "note": "Urban and valley communities require distinct evidence; urban food history does not establish household continuity."
+}
