@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "campaign": "R05",
+  "substep": "R05.3",
+  "checks": [
+    {
+      "id": "CE-R05-01",
+      "result": "Lake fishing and highland woodworking involve different environments and work resources.",
+      "source_ids": [
+        "S-000257"
+      ]
+    },
+    {
+      "id": "CE-R05-02",
+      "result": "Community access rules described at the lake cannot establish identical Sierra institutions.",
+      "source_ids": [
+        "S-000257"
+      ]
+    },
+    {
+      "id": "CE-R05-03",
+      "result": "Pamatácuaro return rituals reflect selected migrant networks.",
+      "source_ids": [
+        "S-000222"
+      ]
+    },
+    {
+      "id": "CE-R05-04",
+      "result": "Tierra Caliente planning interventions are institutional changes with distinct dates.",
+      "source_ids": [
+        "S-000258"
+      ]
+    },
+    {
+      "id": "CE-R05-05",
+      "result": "Morelia land-use research remains a lead; it cannot establish household practice.",
+      "source_ids": [
+        "S-000259"
+      ]
+    },
+    {
+      "id": "CE-R05-06",
+      "result": "Shared state boundaries and language labels cannot demonstrate historical transmission.",
+      "source_ids": [
+        "S-000257",
+        "S-000223"
+      ]
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
