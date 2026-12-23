@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "campaign": "A10",
+  "substep": "A10.2",
+  "claims": [
+    {
+      "id": "C-000192",
+      "claim_type": "interpretive_synthesis",
+      "statement": "García-Frapolli and colleagues report 63 household interviews.",
+      "scope": {
+        "scope_id": "A10-Y",
+        "place": "Northeastern Yucatán Peninsula",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000236",
+          "url": "https://redibec.org/ojs/index.php/revibec/article/download/288/163/1090",
+          "locator": "resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000236",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000193",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study identifies milpas, home gardens, secondary forest, mature forest and aquatic systems as landscape units used by sampled households.",
+      "scope": {
+        "scope_id": "A10-Y",
+        "place": "Northeastern Yucatán Peninsula",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000236",
+          "url": "https://redibec.org/ojs/index.php/revibec/article/download/288/163/1090",
+          "locator": "resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000236",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000194",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The authors discuss ecotourism replacing some traditional activities in their study setting.",
+      "scope": {
+        "scope_id": "A10-Y",
+        "place": "Northeastern Yucatán Peninsula",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000236",
+          "url": "https://redibec.org/ojs/index.php/revibec/article/download/288/163/1090",
+          "locator": "resumen",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000236",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000195",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Chi Canul examines language revitalization in one extended bilingual migrant family in Felipe Carrillo Puerto.",
+      "scope": {
+        "scope_id": "A10-Q",
+        "place": "Felipe Carrillo Puerto, Quintana Roo",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000237",
+          "url": "https://revistas.unal.edu.co/index.php/formayfuncion/article/view/101023",
+          "locator": "abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000237",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000196",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes an eleven-year process of family language socialization.",
+      "scope": {
+        "scope_id": "A10-Q",
+        "place": "Felipe Carrillo Puerto, Quintana Roo",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000237",
+          "url": "https://revistas.unal.edu.co/index.php/formayfuncion/article/view/101023",
+          "locator": "abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000237",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000197",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The article attributes renewed household Maya use to family language policies.",
+      "scope": {
+        "scope_id": "A10-Q",
+        "place": "Felipe Carrillo Puerto, Quintana Roo",
+        "date_range": "Study period as reported",
+        "actors": "Study households",
+        "comparison_context": "Bounded case"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000237",
+          "url": "https://revistas.unal.edu.co/index.php/formayfuncion/article/view/101023",
+          "locator": "abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000237",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected study scope; no Jalisco linkage verified."
+      ],
+      "status": "documented"
+    }
+  ]
+}
