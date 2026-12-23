@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "campaign": "A10",
+  "substep": "A10.3",
+  "checks": [
+    {
+      "id": "CE-A10-01",
+      "claim_ids": [
+        "C-000192",
+        "C-000193",
+        "C-000194"
+      ],
+      "source_ids": [
+        "S-000236"
+      ],
+      "result": "Household interviews cover a selected setting and cannot estimate all Maya livelihoods."
+    },
+    {
+      "id": "CE-A10-02",
+      "claim_ids": [
+        "C-000192",
+        "C-000193",
+        "C-000194"
+      ],
+      "source_ids": [
+        "S-000236"
+      ],
+      "result": "Landscape use reflects local ecology and access to land."
+    },
+    {
+      "id": "CE-A10-03",
+      "claim_ids": [
+        "C-000192",
+        "C-000193",
+        "C-000194"
+      ],
+      "source_ids": [
+        "S-000236"
+      ],
+      "result": "Tourism may change work opportunities; the study does not isolate its causal effect."
+    },
+    {
+      "id": "CE-A10-04",
+      "claim_ids": [
+        "C-000195",
+        "C-000196",
+        "C-000197"
+      ],
+      "source_ids": [
+        "S-000237",
+        "S-000238"
+      ],
+      "result": "One family cannot establish population-wide language transmission."
+    },
+    {
+      "id": "CE-A10-05",
+      "claim_ids": [
+        "C-000195",
+        "C-000196",
+        "C-000197"
+      ],
+      "source_ids": [
+        "S-000237",
+        "S-000238"
+      ],
+      "result": "The reported eleven-year process concerns one household network."
+    },
+    {
+      "id": "CE-A10-06",
+      "claim_ids": [
+        "C-000195",
+        "C-000196",
+        "C-000197"
+      ],
+      "source_ids": [
+        "S-000237",
+        "S-000238"
+      ],
+      "result": "Colonial wills and modern interviews have different purposes and cannot establish an uninterrupted chain."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
