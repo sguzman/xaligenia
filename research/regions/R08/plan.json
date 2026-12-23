@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R08",
+  "candidate": "F08",
+  "scopes": [
+    {
+      "id": "R08-M",
+      "label": "Mayo/Yoreme, northern Sinaloa",
+      "period": "twentieth-century recording and published interpretation"
+    },
+    {
+      "id": "R08-Y",
+      "label": "Yaqui/Yoeme, Sonora",
+      "period": "published ethnographic interpretation"
+    },
+    {
+      "id": "R08-C",
+      "label": "Comcaac, Sonora",
+      "period": "2000–2001 fieldwork"
+    }
+  ],
+  "note": "Separate communities and periods; shared terms do not establish transmission."
+}
