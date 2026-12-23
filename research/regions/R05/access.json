@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R05",
+  "routes": [
+    {
+      "id": "S-000257",
+      "citation": "Gunther Dietz, ¿Hacia una nación purhépecha? (2017)",
+      "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Selected text on regional history and lakeshore fishing."
+    },
+    {
+      "id": "S-000258",
+      "citation": "Luis Alejandro Pérez Ortiz, Cultivar pueblos y ciudades en la Tierra Caliente de Michoacán, 1947–1961 (2024)",
+      "url": "https://www.scielo.org.mx/pdf/axxii/v15n29/2594-083X-axxii-15-29-71.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and opening reviewed."
+    },
+    {
+      "id": "S-000259",
+      "citation": "Gerardo Alberto Hernández Cendejas et al., El legado de los paisajes: el caso del suroeste de Morelia Michoacán, México (1924 a 2020)",
+      "url": "https://revistarelaciones.colmich.edu.mx/index.php/relaciones/article/view/997",
+      "outcome": "search_abstract_only",
+      "note": "Journal description; full text not reviewed."
+    },
+    {
+      "id": "S-000222",
+      "citation": "Eugenia Bayona Escat, La migración en Pamatácuaro",
+      "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+      "outcome": "reused_selected_html",
+      "note": "See A07 for selected passages."
+    },
+    {
+      "id": "S-000223",
+      "citation": "Farfán-Heredia et al., Ethnoecology of the interchange of wild and weedy plants and mushrooms in Phurépecha markets of Mexico",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769434/",
+      "outcome": "reused_selected_html",
+      "note": "See A07 for methods and results."
+    }
+  ]
+}
