@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "campaign": "A09",
+  "substep": "A09.2",
+  "claims": [
+    {
+      "id": "C-000185",
+      "claim_type": "interpretive_synthesis",
+      "statement": "García Tello examines migrants from Silacayoápam in Guadalajara and Monterrey.",
+      "scope": {
+        "scope_id": "A09-M",
+        "place": "Silacayoápam, Guadalajara and Monterrey",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000230",
+          "url": "https://nuevantropologia.org.mx/index.php/revista/article/download/Mixtecos_PatriciaGarcia_vol_31_num_89_2018/leer/2796",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000230",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000186",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study reports fieldwork in 2008–2010 and 2011–2013, including a 2010 visit for the origin community's patronal festival.",
+      "scope": {
+        "scope_id": "A09-M",
+        "place": "Silacayoápam, Guadalajara and Monterrey",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D06"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000230",
+          "url": "https://nuevantropologia.org.mx/index.php/revista/article/download/Mixtecos_PatriciaGarcia_vol_31_num_89_2018/leer/2796",
+          "locator": "methods, p. 68",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000230",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000187",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author reports 41 questionnaires, 21 in Guadalajara and 20 in Monterrey.",
+      "scope": {
+        "scope_id": "A09-M",
+        "place": "Silacayoápam, Guadalajara and Monterrey",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000230",
+          "url": "https://nuevantropologia.org.mx/index.php/revista/article/download/Mixtecos_PatriciaGarcia_vol_31_num_89_2018/leer/2796",
+          "locator": "methods",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000230",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000188",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes kinship and compadrazgo among the relationships maintained through translocal networks.",
+      "scope": {
+        "scope_id": "A09-M",
+        "place": "Silacayoápam, Guadalajara and Monterrey",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000230",
+          "url": "https://nuevantropologia.org.mx/index.php/revista/article/download/Mixtecos_PatriciaGarcia_vol_31_num_89_2018/leer/2796",
+          "locator": "conclusions",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000230",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000189",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Saynes-Vásquez and colleagues collected data in Juchitán, San Blas Atempa and Santa María Xadani.",
+      "scope": {
+        "scope_id": "A09-Z",
+        "place": "Oaxaca, named study communities",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000231",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3707844/",
+          "locator": "Methods, study area",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000231",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000190",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study included age, occupation, schooling and language proficiency in its cultural-change index.",
+      "scope": {
+        "scope_id": "A09-Z",
+        "place": "Oaxaca, named study communities",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000231",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3707844/",
+          "locator": "Methods, PCA",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000231",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000191",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Sierra Norte study compares two communities and cautions against broader generalization.",
+      "scope": {
+        "scope_id": "A09-Z",
+        "place": "Oaxaca, named study communities",
+        "date_range": "As specified in study",
+        "actors": "Study participants",
+        "comparison_context": "Distinct local cases"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000232",
+          "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/indigenous-communities-migrant-organizations-and-the-ephemeral-nature-of-translocality/924861C0418C14D9E897F3EF7804A98D",
+          "locator": "conclusion, line 507",
+          "access_level": "secondary_passage",
+          "document_basis": "published_research",
+          "item_rights_id": null,
+          "independence_cluster": "S-000232",
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Selected case studies; no generalization to all Mixtec or Zapotec communities."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    }
+  ]
+}
