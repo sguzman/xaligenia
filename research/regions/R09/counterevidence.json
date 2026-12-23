@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "campaign": "R09",
+  "substep": "R09.3",
+  "checks": [
+    {
+      "id": "CE-R09-01",
+      "source_ids": [
+        "S-000275"
+      ],
+      "claim_ids": [
+        "C-000242",
+        "C-000243"
+      ],
+      "result": "Competing origin accounts cannot establish a single route of transmission."
+    },
+    {
+      "id": "CE-R09-02",
+      "source_ids": [
+        "S-000275"
+      ],
+      "claim_ids": [
+        "C-000242"
+      ],
+      "result": "Revitalization can change settings and practice."
+    },
+    {
+      "id": "CE-R09-03",
+      "source_ids": [
+        "S-000276"
+      ],
+      "claim_ids": [
+        "C-000244",
+        "C-000245"
+      ],
+      "result": "The Papantla account cannot stand for all Totonac communities."
+    },
+    {
+      "id": "CE-R09-04",
+      "source_ids": [
+        "S-000276"
+      ],
+      "claim_ids": [
+        "C-000244"
+      ],
+      "result": "The tree ceremony and aerial dance involve distinct roles."
+    },
+    {
+      "id": "CE-R09-05",
+      "source_ids": [
+        "S-000277"
+      ],
+      "claim_ids": [
+        "C-000246"
+      ],
+      "result": "A lecture report cannot establish individual motives for migration."
+    },
+    {
+      "id": "CE-R09-06",
+      "source_ids": [
+        "S-000277"
+      ],
+      "claim_ids": [
+        "C-000247"
+      ],
+      "result": "A register may omit informal work and its categories require review."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
