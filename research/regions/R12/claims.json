@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R12",
+  "substep": "R12.2",
+  "claims": [
+    {
+      "id": "C-000260",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Palomo Infante examines the hypothesis that civic-religious hierarchies developed through transformation of colonial confraternities.",
+      "scope": {
+        "scope_id": "R12-A",
+        "place": "Tsotsil and Tseltal communities, Altos de Chiapas",
+        "date_range": "colonial to nineteenth century"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000290",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+          "locator": "lines 94–114",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000290",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000261",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author emphasizes that cargo systems had different local histories and asks how Chamula and Zinacantán differ.",
+      "scope": {
+        "scope_id": "R12-A",
+        "place": "Tsotsil and Tseltal communities, Altos de Chiapas",
+        "date_range": "colonial to nineteenth century"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000290",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+          "locator": "lines 135–145",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000290",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000262",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Lisbona Guillén describes exchanges of sacred images between Tapilula and Rayón through commitments among cargueros.",
+      "scope": {
+        "scope_id": "R12-T",
+        "place": "Tapilula and Rayón, Chiapas",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000291",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+          "locator": "indexed abstract",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000291",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000263",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study notes participation by Indigenous people who have moved beyond farming.",
+      "scope": {
+        "scope_id": "R12-T",
+        "place": "Tapilula and Rayón, Chiapas",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000291",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+          "locator": "indexed abstract",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000291",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000264",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The indexed study links temporary labor migration to the establishment of Soconusco coffee estates around the 1870s.",
+      "scope": {
+        "scope_id": "R12-S",
+        "place": "Soconusco and Mam cross-border labor",
+        "date_range": "late nineteenth century onward"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000292",
+          "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+          "locator": "indexed historical discussion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000292",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000265",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study describes movement from the Chiapas highlands and Central America, including Mam workers, to agricultural estates.",
+      "scope": {
+        "scope_id": "R12-S",
+        "place": "Soconusco and Mam cross-border labor",
+        "date_range": "late nineteenth century onward"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000292",
+          "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+          "locator": "indexed historical discussion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000292",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
