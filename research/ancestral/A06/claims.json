@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "campaign": "A06",
+  "substep": "A06.2",
+  "as_of": "2026-12-23",
+  "claims": [
+    {
+      "id": "C-000169",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Yáñez Rosales argues that western Nahuatl has pre-Hispanic roots based on her reading of early manuscript evidence.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "western Mexico",
+        "date_range": "pre-Hispanic and colonial",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000215",
+          "url": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/21566/23281/45661",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000215",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000170",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author proposes that contact among variants after the conquest contributed to leveling, with northern and southern subvariants in her classification.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "southern Jalisco, Colima, Michoacán",
+        "date_range": "colonial and later",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000215",
+          "url": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/21566/23281/45661",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000215",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000171",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The article lists a Tlajomulco 1717 example in its comparison of diminutive forms.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "Tlajomulco",
+        "date_range": "1717",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000215",
+          "url": "https://revistas.inah.gob.mx/index.php/diariodecampo/article/download/21566/23281/45661",
+          "locator": "table 10, p. 111",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000215",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000172",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Yáñez Rosales reports interviewing approximately 150 people in Tuxpan between 1988 and 1996 and attending local festivities.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "Tuxpan",
+        "date_range": "1988–1996",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000216",
+          "url": "https://interamerica.de/wp-content/uploads/2020/04/yanez.pdf",
+          "locator": "p. 10, lines 267–272",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "English",
+          "independence_cluster": "S-000216",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000173",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Tuxpan study distinguishes generations and migrants who arrived before 1960 in its interview design.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "Tuxpan",
+        "date_range": "twentieth century",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D09"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000216",
+          "url": "https://interamerica.de/wp-content/uploads/2020/04/yanez.pdf",
+          "locator": "pp. 9–10, lines 155–164 and 268–280",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "English",
+          "independence_cluster": "S-000216",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000174",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes local memory of Nahuatl as sustaining symbolic possibilities for language reclamation.",
+      "scope": {
+        "scope_id": "A06-S",
+        "place": "Tuxpan",
+        "date_range": "study published 2020",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D13"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000216",
+          "url": "https://interamerica.de/wp-content/uploads/2020/04/yanez.pdf",
+          "locator": "p. 8, abstract",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Rosa H. Yáñez Rosales",
+          "original_language": "English",
+          "independence_cluster": "S-000216",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000175",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Niño Santana frames modern Nahua migration to Jalisco as beginning around 1970 in her account.",
+      "scope": {
+        "scope_id": "A06-U",
+        "place": "urban Jalisco",
+        "date_range": "1970 onward",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000217",
+          "url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/1594/1/TE%20N.S.%202023%20Susana%20Melissa%20Ni%C3%B1o%20Santana.pdf",
+          "locator": "resumen",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Susana Melissa Niño Santana",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000217",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    },
+    {
+      "id": "C-000176",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The dissertation distinguishes migration from Hidalgo to metropolitan Guadalajara and from Guerrero to metropolitan Bahía de Banderas.",
+      "scope": {
+        "scope_id": "A06-U",
+        "place": "Guadalajara and Bahía de Banderas",
+        "date_range": "modern migration",
+        "actors": "Communities and participants described by the author",
+        "comparison_context": "Bounded linguistic research"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000217",
+          "url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/1594/1/TE%20N.S.%202023%20Susana%20Melissa%20Ni%C3%B1o%20Santana.pdf",
+          "locator": "resumen",
+          "access_level": "secondary_passage",
+          "document_basis": "published_scholarship",
+          "genre": "linguistic or ethnographic research",
+          "author_or_speaker": "Susana Melissa Niño Santana",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000217",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original manuscripts inspected. Findings apply to the named study and period."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Attribution retained to the reviewed passage."
+    }
+  ]
+}
