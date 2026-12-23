@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R10",
+  "candidate": "F10",
+  "scopes": [
+    {
+      "id": "R10-I",
+      "label": "Zapotec Isthmus, including Juchitán",
+      "period": "as reported"
+    },
+    {
+      "id": "R10-A",
+      "label": "Afro-Mexican Costa Chica",
+      "period": "as reported"
+    },
+    {
+      "id": "R10-M",
+      "label": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+      "period": "contemporary fieldwork as reported"
+    }
+  ],
+  "note": "Keep local accounts and historical periods distinct."
+}
