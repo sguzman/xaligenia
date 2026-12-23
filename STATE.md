@@ -7,3 +7,5 @@ A04.1 complete: eight source routes S-000203–210 recorded, with selected Jalis
 A04.2 complete: 9 bounded attributed claims C-000152–160 from two selected secondary works; 45 coverage rows, 4 bounded. No originals inspected or transmission established. Next A04.3 counterevidence and bridge tests. 18/51 campaigns complete; A04 in progress.
 
 A04.3 complete: six bounded counterevidence checks; no verified matched practice pairs or promoted edges. See research/ancestral/A04/counterevidence.json. Next A04.4 internal audit. 18/51 campaigns complete.
+
+A04.4 complete: 9 bounded claims, 2 claim-bearing works, 8 new source routes, 4/45 bounded cells and 6 comparative checks. O04 remains candidate; no matched practice pairs, promoted edges or publication clearance. 19/51 campaigns complete as bounded work. Next A05, starting bounded source discovery. See research/ancestral/A04/DOSSIER.md and audit.json.

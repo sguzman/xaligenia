@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "campaign": "A04",
+  "substep": "A04.4",
+  "scope": "Internal persisted-record audit",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "structural_checks": {
+    "unique_claims": true,
+    "coverage_rows": true,
+    "bounded_cells": true,
+    "counterevidence_claims_resolve": true,
+    "evidence_sources_resolve": true,
+    "six_comparisons": true,
+    "counts_reconcile": true
+  },
+  "counts": {
+    "claims": 9,
+    "claim_bearing_works": 2,
+    "new_sources": 8,
+    "coverage_bounded": 4,
+    "coverage_total": 45,
+    "comparisons": 6,
+    "matched_pairs": 0,
+    "originals_inspected": 0
+  },
+  "formation_gate": "not_met",
+  "formation_assessment": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "partial",
+        "note": "Navarre household and testament evidence is selective; no matched origin household."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Named migration leads exist; Jaso abstract does not establish Jalisco residence."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Guadalajara patronage documented through secondary account; individual origin records unverified."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No same dated practice in linked origin and destination households."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "No independent matched comparisons excluding institutional and class explanations."
+      }
+    ],
+    "edge_promoted": false
+  },
+  "decision": {
+    "candidate": "O04",
+    "status": "candidate",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "limitations": [
+    "Elite patronage and property cases are not population samples.",
+    "Navarre and migration leads include abstract-only access.",
+    "No matched origin and destination practice or original archival item inspected."
+  ]
+}

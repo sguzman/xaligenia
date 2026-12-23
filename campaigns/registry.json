@@ -249,7 +249,7 @@
       "group": "Ancestral population dossiers",
       "title": "Basque Country and Navarre",
       "deliverable": "Kinship, commercial networks, regional variation and migration chronology.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -259,7 +259,8 @@
       "substep_status": {
         "A04.1": "complete_bounded_access_test",
         "A04.2": "complete_bounded_claim_extraction",
-        "A04.3": "complete_bounded_counterevidence"
+        "A04.3": "complete_bounded_counterevidence",
+        "A04.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A04/plan.json",
@@ -268,8 +269,11 @@
         "research/ancestral/A04/coverage.csv",
         "research/ancestral/A04/evidence-notes.md",
         "research/ancestral/A04/counterevidence.json",
-        "research/ancestral/A04/counterevidence.md"
-      ]
+        "research/ancestral/A04/counterevidence.md",
+        "research/ancestral/A04/DOSSIER.md",
+        "research/ancestral/A04/audit.json"
+      ],
+      "completion_scope": "Bounded dossier complete; O04 remains candidate, no matched practice pairs or promoted edges."
     },
     {
       "id": "A05",
