@@ -37,3 +37,5 @@ A10.1–4 complete: 6 claims, 5 routes, 3/45 bounded cells, 6 internal compariso
 A11.1–4 bounded record audit complete: 6 claims, 6 routes, 3/45 bounded cells, 6 comparisons. O11 remains candidate. Coverage is especially limited for Yaqui and other northern communities; further sources remain leads. No edges promoted. See research/ancestral/A11/DOSSIER.md and audit.json. 25/51 campaigns complete as bounded records. Next A14 later migration and diaspora. Next unused claim C-000204.
 
 A14.1–4 bounded record audit complete: 6 claims, 5 routes, 5/45 bounded cells and 6 comparisons. O14 remains candidate. No edges promoted. See research/ancestral/A14/DOSSIER.md and audit.json. 26/51 campaigns complete as bounded records. Next inspect phase gates and R01–R03 pilot status before regional work. Next unused claim C-000210.
+
+Regional entry review: research/regions/JALISCO-PILOT.md and R01–R03 dossiers document completed bounded pilot audits. Phase 3 process gate permits bounded regional research; formation and publication gates remain unmet. Next R04 Bajío, beginning source discovery. Next unused claim C-000210.
