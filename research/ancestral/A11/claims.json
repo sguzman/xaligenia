@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "campaign": "A11",
+  "substep": "A11.2",
+  "claims": [
+    {
+      "id": "C-000198",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The mural study catalogs seven recognizable representations of Rarámuri human figures.",
+      "scope": {
+        "scope_id": "A11-R",
+        "place": "Chihuahua city",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000241",
+          "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000241",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000199",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes a historiographic and iconographic method with photographic field documentation.",
+      "scope": {
+        "scope_id": "A11-R",
+        "place": "Chihuahua city",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000241",
+          "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000241",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000200",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study examines portrayals in past and present contexts in Chihuahua city.",
+      "scope": {
+        "scope_id": "A11-R",
+        "place": "Chihuahua city",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D14"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000241",
+          "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000241",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000201",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author discusses visual representations as one perspective on the public portrayal of an Indigenous community.",
+      "scope": {
+        "scope_id": "A11-R",
+        "place": "Chihuahua city",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D14"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000241",
+          "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000241",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000202",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Comcáac fishery study describes community controls over access to pen shell fishing.",
+      "scope": {
+        "scope_id": "A11-C",
+        "place": "Sonora coast",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000242",
+          "url": "https://dlc.dlib.indiana.edu/dlc/items/0e9c67ff-3797-4cd7-bc79-9cdcb231cbb3",
+          "locator": "repository abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000242",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000203",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study identifies rotation of fishing grounds and no-take areas among practices relevant to its conservation analysis.",
+      "scope": {
+        "scope_id": "A11-C",
+        "place": "Sonora coast",
+        "date_range": "Study period as reported",
+        "actors": "Study subjects",
+        "comparison_context": "Distinct community cases"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000242",
+          "url": "https://dlc.dlib.indiana.edu/dlc/items/0e9c67ff-3797-4cd7-bc79-9cdcb231cbb3",
+          "locator": "repository abstract",
+          "access_level": "abstract",
+          "independence_cluster": "S-000242",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published account or abstract; no broader population inference."
+      ],
+      "status": "documented"
+    }
+  ]
+}
