@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "A14",
+  "routes": [
+    {
+      "id": "S-000246",
+      "citation": "José Francisco Hernández Reyes, El mahŷar mexicano en Jalisco: agentes locales en un espacio transnacional, 1900–1940 (2025)",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7518/6871/25849",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and opening reviewed; CC BY-NC 4.0 at journal."
+    },
+    {
+      "id": "S-000247",
+      "citation": "Historia comparada de dos experiencias migratorias: coreanos y súbditos del Imperio Otomano en Yucatán (1880–1916)",
+      "url": "https://repositorio.unam.mx/contenidos/ficha/historia-comparada-de-dos-experiencias-migratorias-coreanos-y-subditos-del-imperio-otomano-en-yucatan-1880-1916-58632",
+      "outcome": "abstract",
+      "note": "UNAM catalog abstract; Yucatán comparison."
+    },
+    {
+      "id": "S-000248",
+      "citation": "Presencia japonesa en Jalisco, coordinated by Melba Falck, review in Contemporánea",
+      "url": "https://revistas.inah.gob.mx/index.php/contemporanea/article/download/17538/18863?inline=1",
+      "outcome": "search_excerpt",
+      "note": "Review indexed; book and underlying census not inspected."
+    },
+    {
+      "id": "S-000249",
+      "citation": "Libaneses y coreanos en Yucatán, UNAM collection",
+      "url": "https://www.cephcis.unam.mx/wp-content/uploads/2020/04/18-libaneses-y-coreanos.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction excerpt reviewed; bibliography and source-access limitations."
+    },
+    {
+      "id": "S-000250",
+      "citation": "La migración coreana en Yucatán. Procesos de integración y movilidad social y geográfica",
+      "url": "https://www.lakis.or.kr/upload/userFile/2016/1/27/07-La_migraci%C3%B3n_coreana_en_Yucat%C3%A1n._Procesos_de_integraci%C3%B3n_y_movilidad_social_y_geogr%C3%A1fica_.pdf",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract, full text unverified."
+    }
+  ]
+}
