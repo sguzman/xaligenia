@@ -55,3 +55,5 @@ R09.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 c
 R10.1–4 bounded audit complete: 6 claims, 5 routes, 3/45 bounded cells and 6 comparisons. F10 candidate; no edges promoted. See research/regions/R10/DOSSIER.md and audit.json. 33/51 campaigns complete as bounded records. Next R11 Yucatán peninsula. Next unused claim C-000254.
 
 R11.1–4 bounded audit complete: 6 claims, 5 routes, 6/45 bounded cells and 6 comparisons. F11 candidate; no edges promoted. See research/regions/R11/DOSSIER.md and audit.json. 34/51 campaigns complete as bounded records. Next R12 Chiapas and southern borderlands. Next unused claim C-000260.
+
+R12.1–4 bounded audit complete: 6 claims, 5 routes, 5/45 bounded cells and 6 comparisons. F12 candidate; no edges promoted. See research/regions/R12/DOSSIER.md and audit.json. 35/51 campaigns complete as bounded records. Next R13 regional gaps and boundary revision. Next unused claim C-000266.
