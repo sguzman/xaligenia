@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign": "R11",
+  "substep": "R11.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 5,
+    "bounded_cells": 6,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "F11 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Two routes are abstract or excerpt only. Original parish registers and field notes were not inspected."
+  ]
+}
