@@ -185,7 +185,7 @@
       "group": "Ancestral population dossiers",
       "title": "Extremadura",
       "deliverable": "Rural, urban, occupational and family networks across migration waves.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -195,7 +195,8 @@
       "substep_status": {
         "A02.1": "complete_bounded_access_test",
         "A02.2": "complete_bounded_claim_extraction",
-        "A02.3": "complete_bounded_counterevidence"
+        "A02.3": "complete_bounded_counterevidence",
+        "A02.4": "complete_bounded_audit"
       },
       "outputs": [
         "research/ancestral/A02/plan.json",
@@ -204,8 +205,11 @@
         "research/ancestral/A02/coverage.csv",
         "research/ancestral/A02/evidence-notes.md",
         "research/ancestral/A02/counterevidence.json",
-        "research/ancestral/A02/counterevidence.md"
-      ]
+        "research/ancestral/A02/counterevidence.md",
+        "research/ancestral/A02/audit.json",
+        "research/ancestral/A02/DOSSIER.md"
+      ],
+      "completion_scope": "Bounded ancestral dossier; formation gate not met."
     },
     {
       "id": "A03",
