@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "campaign": "X01",
+  "topic": "Households and kinship",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X01-CE01",
+      "label": "Household classification",
+      "evidence": [
+        {
+          "claim_id": "C-000022",
+          "campaign": "R02",
+          "statement": "Simple households: 74% of 554 español-headed units and 72% of 172 mulato-headed units.",
+          "scope": {
+            "place": "Jalostotitlán parish",
+            "date_range": "1783",
+            "actors": "heads classified español or mulato",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 64, note 6",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000024",
+          "campaign": "R02",
+          "statement": "Three generations co-resided in 67 of 1,086 domestic units.",
+          "scope": {
+            "place": "Jalostotitlán parish",
+            "date_range": "1783",
+            "actors": "enumerated domestic units",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 68",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000025",
+          "campaign": "R02",
+          "statement": "Three older widows shared a dwelling; kinship between them is unknown.",
+          "scope": {
+            "place": "Teocaltitán",
+            "date_range": "1784",
+            "actors": "widows and other residents",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 63–64",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000032",
+          "campaign": "R02",
+          "statement": "Of 20 units classified solitary, only ten contained one resident.",
+          "scope": {
+            "place": "Jalostotitlán parish",
+            "date_range": "1783",
+            "actors": "units classified solitary",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 68",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "The Los Altos study reports both a predominance of simple units and cases where solitary classification masks co-residence.",
+      "alternative_explanation": "A census unit may not correspond to a kin group.",
+      "evidence_needed": "Check original household definitions and linked parish records."
+    },
+    {
+      "id": "X01-CE02",
+      "label": "Marriage and coercion",
+      "evidence": [
+        {
+          "claim_id": "C-000103",
+          "campaign": "A12",
+          "statement": "In the reproduced case extract Isabel de los Ángeles alleged that Francisco Martín had promised marriage and payment of 250 pesos for her freedom; she later withdrew her marriage claim subject to litigation costs, and his impediment was lifted.",
+          "scope": {
+            "scope_id": "A12-U",
+            "period_ids": [
+              "T02"
+            ],
+            "place": "Guadalajara",
+            "date_range": "13 August–6 September 1653",
+            "actors": "Isabel de los Ángeles, Francisco Martín, witnesses and ecclesiastical authority",
+            "comparison_context": "dated bounded observation; no ancestry equivalence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000165",
+              "locator": "ficha 55, web HTML 74–78, declarations and disposition",
+              "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000258",
+          "campaign": "R11",
+          "statement": "Peniche examines marriage records from Umán for 1880–1900.",
+          "scope": {
+            "scope_id": "R11-U",
+            "place": "Umán, Yucatán",
+            "date_range": "1880–1900"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000286",
+              "locator": "methodology, line 10",
+              "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000259",
+          "campaign": "R11",
+          "statement": "Peniche interprets advance debts as a mechanism for retaining labor on henequen haciendas.",
+          "scope": {
+            "scope_id": "R11-U",
+            "place": "Umán, Yucatán",
+            "date_range": "1880–1900"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000286",
+              "locator": "introduction, lines 3–6",
+              "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "A Guadalajara marriage dispute and Umán hacienda marriage research both illuminate constraints on marriage, with different legal and labor settings.",
+      "alternative_explanation": "A litigated allegation is unusually visible and cannot establish prevalence.",
+      "evidence_needed": "Compare dated marriage registers with litigation and post-marital residence evidence."
+    },
+    {
+      "id": "X01-CE03",
+      "label": "Inheritance and childhood",
+      "evidence": [
+        {
+          "claim_id": "C-000049",
+          "campaign": "R03",
+          "statement": "The study describes division of estate holdings among heirs after the owner's death and later sales and debt arrangements.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "El Cabezón and associated estates",
+            "date_range": "1886 onward",
+            "actors": "Cañedo family",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000131",
+              "locator": "HTML lines 51–56, section La concentración y desconcentración de la tierra",
+              "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000232",
+          "campaign": "R07",
+          "statement": "The Coahuila article uses the case of María Gertrudis Sánchez Navarro to examine frontier child-rearing.",
+          "scope": {
+            "scope_id": "R07-C",
+            "place": "Northern Coahuila",
+            "date_range": "late eighteenth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000266",
+              "locator": "title and abstract",
+              "url": "https://revistas.uadec.mx/CienciaCierta/article/download/906/680",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Estate division and one frontier childhood case supply distinct evidence about transmission within families.",
+      "alternative_explanation": "Neither case establishes a general inheritance or upbringing rule.",
+      "evidence_needed": "Find comparable wills and household records for the same places and dates."
+    }
+  ],
+  "limitations": [
+    "Household figures are reported by prior studies; differing units and dates prevent direct rate comparison."
+  ]
+}
