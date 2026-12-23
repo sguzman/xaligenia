@@ -61,3 +61,5 @@ R12.1–4 bounded audit complete: 6 claims, 5 routes, 5/45 bounded cells and 6 c
 R13 complete as internal boundary review: 12 regional audits and 9 gap leads reviewed, 6 open and 3 partially scoped. Taxonomy v0.2 records separate analytical scopes; no validated folkway splits or promoted edges. See research/regions/R13/DOSSIER.md and taxonomy-revision.json. 36/51 campaigns complete as bounded records. Next inspect Phase 4 gates and X01. Next unused claim C-000266.
 
 X01 bounded comparative review complete: 3 comparisons, 9 existing claims. No edges promoted. See research/comparative/X01/DOSSIER.md and audit.json. 37/51 campaigns complete as bounded records. Next X02. Next unused claim C-000266.
+
+X02 bounded comparative review complete: 3 comparisons, 12 existing claims. No edges promoted. See research/comparative/X02/DOSSIER.md and audit.json. 38/51 campaigns complete as bounded records. Next X03. Next unused claim C-000266.
