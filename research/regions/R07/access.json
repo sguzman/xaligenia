@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R07",
+  "routes": [
+    {
+      "id": "S-000265",
+      "citation": "Patricia Osante, Estrategia colonizadora en el Nuevo Santander, siglo XVIII",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3610/3163",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction and conclusion reviewed."
+    },
+    {
+      "id": "S-000266",
+      "citation": "Anarika Freyssinier y Dávila and Carlos Manuel Valdés Dávila, Crecer en la frontera",
+      "url": "https://revistas.uadec.mx/CienciaCierta/article/download/906/680",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and case opening reviewed."
+    },
+    {
+      "id": "S-000267",
+      "citation": "Haydée Patricia Cantú Elizondo and Moisés Alberto Saldaña Martínez, Entre la regla y la praxis: mujeres y trabajo en el Nuevo León del siglo XIX (2025)",
+      "url": "https://sillares.uanl.mx/index.php/s/article/download/149/118/1005",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and selected table text reviewed."
+    },
+    {
+      "id": "S-000268",
+      "citation": "Auge y ocaso de la resistencia nativa: análisis comparativo de su decurso en el centro-sur y norte de Nuevo Santander, 1780–1796",
+      "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/view/77727",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract; full text unverified."
+    },
+    {
+      "id": "S-000269",
+      "citation": "Los indios en Nuevo León. Textos para su historia",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/17618",
+      "outcome": "search_abstract_only",
+      "note": "Journal description only."
+    }
+  ]
+}
