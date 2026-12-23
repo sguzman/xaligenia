@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "campaign": "R06",
+  "substep": "R06.2",
+  "claims": [
+    {
+      "id": "C-000224",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Toris Guevara examines food provision in Mexico City streets and plazas between 1790 and 1856.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1790–1856"
+      },
+      "dimension_ids": [
+        "D02"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "abstract, p. 2",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000225",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author treats material settings for preparing, selling and consuming food as part of street life.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1790–1856"
+      },
+      "dimension_ids": [
+        "D01"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "abstract, p. 2",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000226",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study frames the period around the reforms of the second count of Revillagigedo and construction of the Iturbide market.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1790–1856"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "abstract, p. 2",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
