@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "campaign": "A07",
+  "substep": "A07.4",
+  "as_of": "2026-12-23",
+  "scope": "Internal persisted-record audit",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "structural_checks": {
+    "unique_claims": true,
+    "coverage_rows": true,
+    "claim_sources_resolve": true,
+    "counterevidence_resolves": true,
+    "six_comparisons": true
+  },
+  "counts": {
+    "claims": 8,
+    "claim_bearing_works": 2,
+    "new_sources": 8,
+    "coverage_bounded": 7,
+    "coverage_total": 45,
+    "comparisons": 6,
+    "matched_pairs": 0,
+    "originals_inspected": 0
+  },
+  "formation_gate": "not_met",
+  "formation_assessment": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "partial",
+        "note": "Pamatácuaro household descriptions are contemporary."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Ethnography reports migration to Guadalajara; no individual records linked."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Return ritual participation described; destination household evidence limited."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No matched dated practice pair across generations verified."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "Independent comparisons controlling for resources and institutions absent."
+      }
+    ]
+  },
+  "decision": {
+    "candidate": "O07",
+    "status": "candidate",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "limitations": [
+    "Selected contemporary ethnographies; historical continuity unverified.",
+    "No original manuscript inspected."
+  ]
+}
