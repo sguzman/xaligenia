@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "campaign": "A07",
+  "substep": "A07.2",
+  "as_of": "2026-12-23",
+  "claims": [
+    {
+      "id": "C-000177",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Bayona Escat describes Pamatácuaro migrants returning from Guadalajara for community rituals.",
+      "scope": {
+        "scope_id": "A07-U",
+        "place": "Pamatácuaro and Guadalajara",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000222",
+          "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+          "locator": "opening and ritual section, lines 46–49",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Eugenia Bayona Escat",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000222",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000178",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author interprets patronal festivities as occasions for migrants and residents to reaffirm membership while negotiating social positions.",
+      "scope": {
+        "scope_id": "A07-U",
+        "place": "Pamatácuaro and Guadalajara",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D06"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000222",
+          "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+          "locator": "lines 46–55",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Eugenia Bayona Escat",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000222",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000179",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study describes domestic woodworking in Pamatácuaro, with techniques taught to children and grandchildren.",
+      "scope": {
+        "scope_id": "A07-S",
+        "place": "Pamatácuaro",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000222",
+          "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+          "locator": "line 68",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Eugenia Bayona Escat",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000222",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000180",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Bayona Escat describes wooden trojes used for sleeping, cooking or grain storage within residential plots.",
+      "scope": {
+        "scope_id": "A07-S",
+        "place": "Pamatácuaro",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D01"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000222",
+          "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+          "locator": "lines 83–85",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Eugenia Bayona Escat",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000222",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000181",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author reports changes in shared residence as younger people migrate, alongside continuing residence with husbands' parents in the community.",
+      "scope": {
+        "scope_id": "A07-S",
+        "place": "Pamatácuaro",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000222",
+          "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+          "locator": "lines 88–89",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Eugenia Bayona Escat",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000222",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000182",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Farfán-Heredia and colleagues studied three markets with 140 visits and 60 semi-structured seller interviews.",
+      "scope": {
+        "scope_id": "A07-M",
+        "place": "Purépecha markets, Michoacán",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000223",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769434/",
+          "locator": "Methods, line 76",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Farfán-Heredia et al.",
+          "original_language": "English",
+          "independence_cluster": "S-000223",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000183",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The researchers recorded 38 wild or weedy plant species and 15 mushroom species in exchange.",
+      "scope": {
+        "scope_id": "A07-M",
+        "place": "Purépecha markets, Michoacán",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D02"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000223",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769434/",
+          "locator": "Results, line 80",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Farfán-Heredia et al.",
+          "original_language": "English",
+          "independence_cluster": "S-000223",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    },
+    {
+      "id": "C-000184",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The authors identify women as central participants connecting household resource management to market exchange.",
+      "scope": {
+        "scope_id": "A07-M",
+        "place": "Purépecha markets, Michoacán",
+        "date_range": "Contemporary fieldwork as reported in study",
+        "actors": "Participants described by study",
+        "comparison_context": "Local ethnographic account"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000223",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769434/",
+          "locator": "Results, line 81",
+          "access_level": "secondary_passage",
+          "document_basis": "published_ethnography",
+          "genre": "ethnographic research",
+          "author_or_speaker": "Farfán-Heredia et al.",
+          "original_language": "English",
+          "independence_cluster": "S-000223",
+          "item_rights_id": null,
+          "role": "supports attributed observation"
+        }
+      ],
+      "limitations": [
+        "Bounded fieldwork; no population-wide or historical continuity inference."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected published passages reviewed."
+    }
+  ]
+}
