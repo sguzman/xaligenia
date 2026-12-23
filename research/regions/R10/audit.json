@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign": "R10",
+  "substep": "R10.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 5,
+    "bounded_cells": 3,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "F10 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Mixtec evidence is search-excerpt only. Original testimony and records were not inspected."
+  ]
+}
