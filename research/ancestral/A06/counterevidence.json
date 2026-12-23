@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "campaign": "A06",
+  "substep": "A06.3",
+  "checks": [
+    {
+      "id": "CE-A06-01",
+      "claim_ids": [
+        "C-000169",
+        "C-000170",
+        "C-000171"
+      ],
+      "source_ids": [
+        "S-000215"
+      ],
+      "test": "Historical linguistic continuity",
+      "result": "The author's pre-Hispanic interpretation and post-conquest leveling hypothesis address different periods. A Tlajomulco example dated 1717 cannot by itself establish pre-conquest local continuity.",
+      "decision": "No transmission edge promoted."
+    },
+    {
+      "id": "CE-A06-02",
+      "claim_ids": [
+        "C-000172",
+        "C-000173"
+      ],
+      "source_ids": [
+        "S-000216"
+      ],
+      "test": "Interview selection",
+      "result": "The 1988–1996 interviews use generational and immigrant categories. Retrospective testimony can illuminate change while remaining distinct from a population census.",
+      "decision": "No transmission edge promoted."
+    },
+    {
+      "id": "CE-A06-03",
+      "claim_ids": [
+        "C-000174"
+      ],
+      "source_ids": [
+        "S-000216"
+      ],
+      "test": "Memory and fluency",
+      "result": "The study distinguishes symbolic memory and reclamation from continued everyday speech. Memory alone does not measure proficiency.",
+      "decision": "No transmission edge promoted."
+    },
+    {
+      "id": "CE-A06-04",
+      "claim_ids": [
+        "C-000175",
+        "C-000176"
+      ],
+      "source_ids": [
+        "S-000217"
+      ],
+      "test": "Urban migration and local continuity",
+      "result": "The dissertation abstract describes recent migration to metropolitan destinations. These routes do not establish descent from historical Tuxpan communities.",
+      "decision": "No transmission edge promoted."
+    },
+    {
+      "id": "CE-A06-05",
+      "claim_ids": [
+        "C-000170",
+        "C-000174"
+      ],
+      "source_ids": [
+        "S-000215",
+        "S-000216"
+      ],
+      "test": "Source independence",
+      "result": "Both studies are by Yáñez Rosales. Shared authorship and potentially overlapping fieldwork limit independent corroboration.",
+      "decision": "No transmission edge promoted."
+    },
+    {
+      "id": "CE-A06-06",
+      "claim_ids": [
+        "C-000176"
+      ],
+      "source_ids": [
+        "S-000219",
+        "S-000220",
+        "S-000221"
+      ],
+      "test": "Geographic comparability",
+      "result": "Guerrero, Cuernavaca and the unconfirmed Tochpan identification provide leads only. Their evidence cannot establish Jalisco household practices without location and period checks.",
+      "decision": "No transmission edge promoted."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}

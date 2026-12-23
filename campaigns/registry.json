@@ -309,6 +309,17 @@
         "G01",
         "G02",
         "G09"
+      ],
+      "substep_status": {
+        "A06.1": "complete_bounded_access_test",
+        "A06.2": "complete_bounded_claim_extraction",
+        "A06.3": "complete_bounded_counterevidence"
+      },
+      "outputs": [
+        "research/ancestral/A06/access.json",
+        "research/ancestral/A06/claims.json",
+        "research/ancestral/A06/counterevidence.json",
+        "research/ancestral/A06/counterevidence.md"
       ]
     },
     {
