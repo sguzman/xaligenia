@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "campaign": "A11",
+  "routes": [
+    {
+      "id": "S-000241",
+      "citation": "Representaciones de la etnia rarámuri en el muralismo de la ciudad de Chihuahua",
+      "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+      "outcome": "selected_pdf_text_read"
+    },
+    {
+      "id": "S-000242",
+      "citation": "Community-Based Conservation of the Callo de Hacha Fishery by the Comcáac Indians, Sonora, Mexico",
+      "url": "https://dlc.dlib.indiana.edu/dlc/items/0e9c67ff-3797-4cd7-bc79-9cdcb231cbb3",
+      "outcome": "abstract"
+    },
+    {
+      "id": "S-000243",
+      "citation": "INPI, Etnografía del pueblo yaqui de Sonora",
+      "url": "https://www.gob.mx/inpi/articulos/etnografia-del-pueblo-yaqui-de-sonora",
+      "outcome": "search_excerpt"
+    },
+    {
+      "id": "S-000244",
+      "citation": "La recuperación de la memoria de la mujer yaqui",
+      "url": "https://www.scielo.org.mx/j/alte/a/jDKvLJkpVK6DrZW9LL99yxh/?lang=es",
+      "outcome": "search_abstract_only"
+    },
+    {
+      "id": "S-000245",
+      "citation": "Resignificación cultural: adaptación de las mujeres rarámuris a la ciudad de Chihuahua",
+      "url": "https://www.scielo.org.mx/scielo.php?lng=en&nrm=iso&pid=S1870-39252022000100112&script=sci_arttext&tlng=es",
+      "outcome": "search_abstract_only"
+    },
+    {
+      "id": "S-000246",
+      "citation": "Parentesco, movilidad y marginalidad rarámuri en Ciudad Cuauhtémoc, Chihuahua",
+      "url": "https://www.scielo.org.mx/j/rpfd/a/N7rDVxyMYjQbXQ3L8wvGz9B/?lang=es",
+      "outcome": "search_abstract_only"
+    }
+  ]
+}
