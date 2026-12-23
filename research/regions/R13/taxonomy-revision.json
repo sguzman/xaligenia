@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "revision": "v0.2",
+  "base": "research/foundations/G01/taxonomy.json",
+  "status": "proposed analytical scope revision",
+  "policy": "Retain F01–F12 as candidate umbrellas. Local scopes are comparison units, not validated folkways or population types.",
+  "scope_crosswalk": [
+    {
+      "candidate": "F01",
+      "campaign": "R01",
+      "scope_reference": "research/regions/R01/DOSSIER.md",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F02",
+      "campaign": "R02",
+      "scope_reference": "research/regions/R02/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F03",
+      "campaign": "R03",
+      "scope_reference": "research/regions/R03/plan.json",
+      "decision": "Retain umbrella with separate Valles, south and coast scopes"
+    },
+    {
+      "candidate": "F04",
+      "campaign": "R04",
+      "scope_reference": "research/regions/R04/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F05",
+      "campaign": "R05",
+      "scope_reference": "research/regions/R05/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F06",
+      "campaign": "R06",
+      "scope_reference": "research/regions/R06/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F07",
+      "campaign": "R07",
+      "scope_reference": "research/regions/R07/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F08",
+      "campaign": "R08",
+      "scope_reference": "research/regions/R08/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F09",
+      "campaign": "R09",
+      "scope_reference": "research/regions/R09/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F10",
+      "campaign": "R10",
+      "scope_reference": "research/regions/R10/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F11",
+      "campaign": "R11",
+      "scope_reference": "research/regions/R11/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    },
+    {
+      "candidate": "F12",
+      "campaign": "R12",
+      "scope_reference": "research/regions/R12/plan.json",
+      "decision": "Retain umbrella; keep local and period scopes separate"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "H01",
+      "label": "Puebla-Tlaxcala and eastern highlands",
+      "route": "R06",
+      "status": "review_required",
+      "review_route": "R06",
+      "review_status": "Open",
+      "finding": "Toluca and Indigenous city neighborhoods remain leads. Puebla and Tlaxcala lack a bounded local dossier.",
+      "priority": "Separate eastern highland localities and dates; obtain parish or municipal records."
+    },
+    {
+      "id": "H02",
+      "label": "Huasteca and Totonac regions across current boundaries",
+      "route": "R09",
+      "status": "review_required",
+      "review_route": "R09",
+      "review_status": "Partially scoped",
+      "finding": "Papantla ritual material is excerpt-only. Huasteca is not covered by the Sotavento study.",
+      "priority": "Separate Huasteca and Totonac coast and sierra; verify local sources."
+    },
+    {
+      "id": "H03",
+      "label": "Guerrero and Balsas interior beyond Costa Chica",
+      "route": "R13",
+      "status": "review_required",
+      "review_route": "R10",
+      "review_status": "Open",
+      "finding": "Costa Chica comparisons do not cover Guerrero and Balsas interior.",
+      "priority": "Find inland community studies and dated records independently."
+    },
+    {
+      "id": "H04",
+      "label": "Baja California peninsula and desert/maritime communities",
+      "route": "R13",
+      "status": "review_required",
+      "review_route": "R13",
+      "review_status": "Open",
+      "finding": "No dedicated Baja California peninsula dossier in R01–R12.",
+      "priority": "Identify distinct peninsula communities and historic coastal and desert networks."
+    },
+    {
+      "id": "H05",
+      "label": "Durango, Zacatecas and interior mining corridors",
+      "route": "R13",
+      "status": "review_required",
+      "review_route": "R07",
+      "review_status": "Open",
+      "finding": "Northern frontier cases do not cover Durango and Zacatecas mining corridors.",
+      "priority": "Compare mining settlements and rural labor with period-specific records."
+    },
+    {
+      "id": "H06",
+      "label": "Tabasco and Gulf lowlands",
+      "route": "R09",
+      "status": "review_required",
+      "review_route": "R09",
+      "review_status": "Open",
+      "finding": "Veracruz sources do not establish Tabasco lowland practices.",
+      "priority": "Seek Tabasco-specific household and riverine records."
+    },
+    {
+      "id": "H07",
+      "label": "Nayarit, Colima and western cross-border communities",
+      "route": "R03",
+      "status": "review_required",
+      "review_route": "R03",
+      "review_status": "Partially scoped",
+      "finding": "Coastal Nayarit is a comparator and Colima remains outside the bounded pilot.",
+      "priority": "Separate Nayarit, Colima and cross-border networks."
+    },
+    {
+      "id": "H08",
+      "label": "Otomí, Mazahua, Totonac, Tének and other underrepresented communities",
+      "route": "R13",
+      "status": "review_required",
+      "review_route": "R13",
+      "review_status": "Open",
+      "finding": "Individual cases do not cover Otomí, Mazahua, Totonac and Tének communities across regions.",
+      "priority": "Keep distinct language, locality and period scopes; seek community-authored sources."
+    },
+    {
+      "id": "H09",
+      "label": "Transregional mobile, urban, labor and diaspora networks",
+      "route": "A14",
+      "status": "review_required",
+      "review_route": "A14",
+      "review_status": "Partially scoped",
+      "finding": "Later diaspora is bounded in A14; no matched origin–destination pairs established.",
+      "priority": "Test dated routes and occupational networks using linked records."
+    }
+  ]
+}
