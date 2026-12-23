@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "campaign": "A06",
+  "substep": "A06.4",
+  "scope": "Internal persisted-record audit",
+  "process_gate": "pass_bounded_with_explicit_limitations",
+  "structural_checks": {
+    "unique_claims": true,
+    "coverage_rows": true,
+    "bounded_cells": true,
+    "claim_sources_resolve": true,
+    "counterevidence_resolves": true,
+    "six_comparisons": true
+  },
+  "counts": {
+    "claims": 8,
+    "claim_bearing_works": 3,
+    "new_sources": 7,
+    "coverage_bounded": 3,
+    "coverage_total": 45,
+    "comparisons": 6,
+    "matched_pairs": 0,
+    "originals_inspected": 0
+  },
+  "formation_gate": "not_met",
+  "decision": {
+    "candidate": "O06",
+    "status": "candidate",
+    "publication_ready": false,
+    "transmission_edges_promoted": 0,
+    "perception_edges_promoted": 0
+  },
+  "limitations": [
+    "Two works share an author and potentially overlapping fieldwork.",
+    "Historical language evidence, present-day memory and recent migration have distinct scopes.",
+    "No original archival items inspected; other routes remain leads."
+  ]
+}
