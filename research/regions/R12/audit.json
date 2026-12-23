@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign": "R12",
+  "substep": "R12.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 5,
+    "bounded_cells": 5,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "F12 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Only Palomo Infante's selected PDF passages were opened. Other routes remain indexed excerpts or abstracts; no original records inspected."
+  ]
+}
