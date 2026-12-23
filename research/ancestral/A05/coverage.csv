@@ -20,7 +20,7 @@ scope_id,dimension_id,status,claim_ids,core_claim_ids,reused_claim_ids,compariso
 "A05-M","D04","not_searched","","","","","","No core extraction; not evidence of absence"
 "A05-M","D05","not_searched","","","","","","No core extraction; not evidence of absence"
 "A05-M","D06","not_searched","","","","","","No core extraction; not evidence of absence"
-"A05-M","D07","bounded_observation","C-000161;C-000162;C-000163;C-000164;C-000165","C-000161;C-000162;C-000163;C-000164;C-000165","","","","Selected secondary reports only"
+"A05-M","D07","bounded_observation","C-000161;C-000162;C-000163;C-000164;C-000165;C-000166;C-000167;C-000168","C-000161;C-000162;C-000163;C-000164;C-000165;C-000166;C-000167;C-000168","","","","Selected secondary reports only"
 "A05-M","D08","not_searched","","","","","","No core extraction; not evidence of absence"
 "A05-M","D09","not_searched","","","","","","No core extraction; not evidence of absence"
 "A05-M","D10","not_searched","","","","","","No core extraction; not evidence of absence"
