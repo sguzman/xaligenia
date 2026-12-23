@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign": "R06",
+  "substep": "R06.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 6,
+    "bounded_cells": 4,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "F06 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Core evidence concentrates on urban food infrastructure.",
+    "Toluca and Indigenous neighborhoods remain leads.",
+    "Visual source described through scholar's text; no image independently inspected."
+  ]
+}
