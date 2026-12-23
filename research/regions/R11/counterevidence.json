@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "campaign": "R11",
+  "substep": "R11.3",
+  "checks": [
+    {
+      "id": "CE-R11-01",
+      "source_ids": [
+        "S-000285"
+      ],
+      "claim_ids": [
+        "C-000254"
+      ],
+      "result": "Irrigated and rain-fed communities differ."
+    },
+    {
+      "id": "CE-R11-02",
+      "source_ids": [
+        "S-000285"
+      ],
+      "claim_ids": [
+        "C-000255"
+      ],
+      "result": "Family and community organization vary across sites."
+    },
+    {
+      "id": "CE-R11-03",
+      "source_ids": [
+        "S-000285"
+      ],
+      "claim_ids": [
+        "C-000256"
+      ],
+      "result": "Cruzoob organization cannot be generalized to all peninsula communities."
+    },
+    {
+      "id": "CE-R11-04",
+      "source_ids": [
+        "S-000285"
+      ],
+      "claim_ids": [
+        "C-000257"
+      ],
+      "result": "Four selected sites are not a representative census."
+    },
+    {
+      "id": "CE-R11-05",
+      "source_ids": [
+        "S-000286"
+      ],
+      "claim_ids": [
+        "C-000258"
+      ],
+      "result": "Marriage registers do not record post-marital residence."
+    },
+    {
+      "id": "CE-R11-06",
+      "source_ids": [
+        "S-000286"
+      ],
+      "claim_ids": [
+        "C-000259"
+      ],
+      "result": "Oral testimony and written records require separate evaluation."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
