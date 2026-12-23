@@ -63,3 +63,5 @@ R13 complete as internal boundary review: 12 regional audits and 9 gap leads rev
 X01 bounded comparative review complete: 3 comparisons, 9 existing claims. No edges promoted. See research/comparative/X01/DOSSIER.md and audit.json. 37/51 campaigns complete as bounded records. Next X02. Next unused claim C-000266.
 
 X02 bounded comparative review complete: 3 comparisons, 12 existing claims. No edges promoted. See research/comparative/X02/DOSSIER.md and audit.json. 38/51 campaigns complete as bounded records. Next X03. Next unused claim C-000266.
+
+X03 bounded comparative review complete: 3 comparisons, 12 existing claims. No edges promoted. See research/comparative/X03/DOSSIER.md and audit.json. 39/51 campaigns complete as bounded records. Next X04. Next unused claim C-000266.
