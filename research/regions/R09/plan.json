@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R09",
+  "candidate": "F09",
+  "scopes": [
+    {
+      "id": "R09-S",
+      "label": "Sotavento jarocho",
+      "period": "twentieth century"
+    },
+    {
+      "id": "R09-P",
+      "label": "Papantla, Totonac region",
+      "period": "fieldwork as reported"
+    },
+    {
+      "id": "R09-V",
+      "label": "Port of Veracruz",
+      "period": "eighteenth and nineteenth centuries"
+    }
+  ],
+  "note": "Distinguish local ritual, urban labor and later revitalization."
+}
