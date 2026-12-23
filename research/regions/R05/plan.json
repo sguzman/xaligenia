@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign": "R05",
+  "candidate": "F05",
+  "scopes": [
+    {
+      "id": "R05-L",
+      "label": "Pátzcuaro lakeshore",
+      "period": "Dated published historical and contemporary accounts"
+    },
+    {
+      "id": "R05-S",
+      "label": "Sierra / Pamatácuaro",
+      "period": "Contemporary ethnography"
+    },
+    {
+      "id": "R05-T",
+      "label": "Tierra Caliente",
+      "period": "1947–1961"
+    },
+    {
+      "id": "R05-M",
+      "label": "Morelia periphery",
+      "period": "1924–2020, lead only"
+    }
+  ],
+  "note": "Distinct subregions; do not infer common ethnic identity or continuity."
+}
