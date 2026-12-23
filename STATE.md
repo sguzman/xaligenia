@@ -12,4 +12,6 @@ A04.4 complete: 9 bounded claims, 2 claim-bearing works, 8 new source routes, 4/
 
 A05.1 complete: four new routes S-000211–214, one selected full-text study, one search excerpt, one catalog lead and one blocked institutional route. No verified Jalisco origin linkage or original item inspected. Next A05.2 bounded extraction, beginning C-000161. 19/51 campaigns complete.
 
-A05.2 complete: 5 attributed claims C-000161–165 from S-000211, 45 coverage cells with 1 bounded observation. Mexico City comparison only; Galicia, Asturias origin households and Jalisco links remain unverified. Next A05.3 counterevidence and bridge tests. 19/51 campaigns complete.
+A05.2 complete: 8 attributed claims C-000161–168 from S-000211, 45 coverage cells with 1 bounded observation. Mexico City comparison only; Galicia, Asturias origin households and Jalisco links remain unverified.
+
+A05.3 complete: six internal counterevidence checks recorded in research/ancestral/A05/counterevidence.json. No matched origin–destination practice or Jalisco link established; no edge promoted. Next A05.4 internal audit and bounded closure. 19/51 campaigns complete.
