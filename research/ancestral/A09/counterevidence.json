@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "campaign": "A09",
+  "substep": "A09.3",
+  "checks": [
+    {
+      "id": "CE-A09-01",
+      "claim_ids": [
+        "C-000185",
+        "C-000187",
+        "C-000188"
+      ],
+      "source_ids": [
+        "S-000230"
+      ],
+      "result": "Migration links concern selected Silacayoápam networks; other Mixtec communities may follow different routes.",
+      "decision": "No generalized transmission edge promoted."
+    },
+    {
+      "id": "CE-A09-02",
+      "claim_ids": [
+        "C-000185",
+        "C-000187",
+        "C-000188"
+      ],
+      "source_ids": [
+        "S-000230"
+      ],
+      "result": "Questionnaire participants were selected by residence and self-identification. Counts cannot estimate all migrants.",
+      "decision": "No generalized transmission edge promoted."
+    },
+    {
+      "id": "CE-A09-03",
+      "claim_ids": [
+        "C-000185",
+        "C-000187",
+        "C-000188"
+      ],
+      "source_ids": [
+        "S-000230"
+      ],
+      "result": "Compadrazgo may reflect religious and kinship institutions shared across populations. No exclusive origin mechanism established.",
+      "decision": "No generalized transmission edge promoted."
+    },
+    {
+      "id": "CE-A09-04",
+      "claim_ids": [
+        "C-000189",
+        "C-000190",
+        "C-000191"
+      ],
+      "source_ids": [
+        "S-000231",
+        "S-000232"
+      ],
+      "result": "Isthmus communities have distinct local histories; knowledge scores depend on the study's chosen plants and questions.",
+      "decision": "No generalized transmission edge promoted."
+    },
+    {
+      "id": "CE-A09-05",
+      "claim_ids": [
+        "C-000189",
+        "C-000190",
+        "C-000191"
+      ],
+      "source_ids": [
+        "S-000231",
+        "S-000232"
+      ],
+      "result": "Schooling, occupation and language are jointly represented in the index. Associations cannot isolate a single cause of change.",
+      "decision": "No generalized transmission edge promoted."
+    },
+    {
+      "id": "CE-A09-06",
+      "claim_ids": [
+        "C-000189",
+        "C-000190",
+        "C-000191"
+      ],
+      "source_ids": [
+        "S-000231",
+        "S-000232"
+      ],
+      "result": "Two Sierra Norte cases cannot establish patterns for all Zapotec communities or historical continuity with the Isthmus.",
+      "decision": "No generalized transmission edge promoted."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
