@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R10",
+  "routes": [
+    {
+      "id": "S-000280",
+      "citation": "Fiestas en el Istmo",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+      "outcome": "selected_pdf_text_read",
+      "note": "Lines 5–16"
+    },
+    {
+      "id": "S-000281",
+      "citation": "Andrea Berenice Vargas García, El burro que ríe y canta",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction and discussion of Danza de diablos"
+    },
+    {
+      "id": "S-000282",
+      "citation": "De los otros al nosotros. Procesos interculturales entre mixtecos y afromexicanos de la Costa Chica de Oaxaca",
+      "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+      "outcome": "search_excerpt",
+      "note": "Indexed discussion and conclusions; full text not opened"
+    },
+    {
+      "id": "S-000283",
+      "citation": "En pos de África: el ensamble instrumental del fandango de artesa de la Costa Chica",
+      "url": "https://www.scielo.org.mx/j/cuicui/a/RkYkGRs87GjFBx3Tb4scfCw/?lang=es",
+      "outcome": "search_excerpt",
+      "note": "Indexed description of oral testimony"
+    },
+    {
+      "id": "S-000284",
+      "citation": "El documental como testigo: memorias danzarias en la Costa Chica (parte 1)",
+      "url": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S2594-29992025000200121&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Indexed excerpt; full text unverified"
+    }
+  ]
+}
