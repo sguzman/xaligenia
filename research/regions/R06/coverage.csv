@@ -1,6 +1,6 @@
 scope_id,dimension_id,status,claim_ids,core_claim_ids,reused_claim_ids,comparison_only_claim_ids,lead_source_ids,limitations
 "R06-C","D01","bounded_observation","C-000225","C-000225","","","","Selected passage"
-"R06-C","D02","bounded_observation","C-000224","C-000224","","","","Selected passage"
+"R06-C","D02","bounded_observation","C-000224;C-000227;C-000229","C-000224;C-000227;C-000229","","","","Selected published discussion; image not independently inspected"
 "R06-C","D03","not_searched","","","","","","No core extraction"
 "R06-C","D04","not_searched","","","","","","No core extraction"
 "R06-C","D05","not_searched","","","","","","No core extraction"
@@ -8,7 +8,7 @@ scope_id,dimension_id,status,claim_ids,core_claim_ids,reused_claim_ids,compariso
 "R06-C","D07","not_searched","","","","","","No core extraction"
 "R06-C","D08","not_searched","","","","","","No core extraction"
 "R06-C","D09","not_searched","","","","","","No core extraction"
-"R06-C","D10","not_searched","","","","","","No core extraction"
+"R06-C","D10","bounded_observation","C-000228","C-000228","","","","Image publication date as reported by author"
 "R06-C","D11","not_searched","","","","","","No core extraction"
 "R06-C","D12","not_searched","","","","","","No core extraction"
 "R06-C","D13","not_searched","","","","","","No core extraction"
