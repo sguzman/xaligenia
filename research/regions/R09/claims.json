@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R09",
+  "substep": "R09.2",
+  "claims": [
+    {
+      "id": "C-000242",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Velazquez Mabarak Sonderegger describes the Movimiento Jaranero as a collective concerned with research and revitalization emerging in the 1980s.",
+      "scope": {
+        "scope_id": "R09-S",
+        "place": "Sotavento jarocho",
+        "date_range": "twentieth century"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000275",
+          "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+          "locator": "abstract, lines 17–18",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000275",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000243",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author treats the origins of the term fandango as disputed and notes regional variation in its meanings.",
+      "scope": {
+        "scope_id": "R09-S",
+        "place": "Sotavento jarocho",
+        "date_range": "twentieth century"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000275",
+          "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+          "locator": "section 1, lines 47–49",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000275",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000244",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Enríquez Andrade distinguishes the Pilato's role in the tree-cutting ceremony from participation in the aerial dance.",
+      "scope": {
+        "scope_id": "R09-P",
+        "place": "Papantla, Totonac region",
+        "date_range": "fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000276",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+          "locator": "search excerpt, discussion of ritual del palo",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000276",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000245",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study explicitly limits its account to Papantla and compares it with literature on the northern Sierra de Puebla.",
+      "scope": {
+        "scope_id": "R09-P",
+        "place": "Papantla, Totonac region",
+        "date_range": "fieldwork as reported"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000276",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+          "locator": "search excerpt, final scope note",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000276",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000246",
+      "claim_type": "interpretive_synthesis",
+      "statement": "A university report of Adriana Gil Maroño's lecture links late eighteenth-century migration to Veracruz with crop failures and commercial growth.",
+      "scope": {
+        "scope_id": "R09-V",
+        "place": "Port of Veracruz",
+        "date_range": "eighteenth and nineteenth centuries"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000277",
+          "url": "https://www.uv.mx/prensa/general/analizan-en-la-uv-migracion-femenina-en-los-siglos-xviii-y-xix/",
+          "locator": "lines 20–25",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000277",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000247",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The report attributes to Gil a finding from the 1864 register that migrant women worked in domestic service, laundry and other occupations.",
+      "scope": {
+        "scope_id": "R09-V",
+        "place": "Port of Veracruz",
+        "date_range": "eighteenth and nineteenth centuries"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000277",
+          "url": "https://www.uv.mx/prensa/general/analizan-en-la-uv-migracion-femenina-en-los-siglos-xviii-y-xix/",
+          "locator": "lines 30–32",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000277",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
