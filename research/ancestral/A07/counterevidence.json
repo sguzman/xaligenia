@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "campaign": "A07",
+  "substep": "A07.3",
+  "as_of": "2026-12-23",
+  "scope": "Internal comparison of selected published accounts",
+  "checks": [
+    {
+      "id": "CE-A07-01",
+      "claim_ids": [
+        "C-000177",
+        "C-000178"
+      ],
+      "source_ids": [
+        "S-000222"
+      ],
+      "result": "Return visits and ritual participation show a studied connection. The author also describes changing prestige and conflict, so participation cannot imply equal standing.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    },
+    {
+      "id": "CE-A07-02",
+      "claim_ids": [
+        "C-000179",
+        "C-000180"
+      ],
+      "source_ids": [
+        "S-000222"
+      ],
+      "result": "Woodworking and housing are described for Pamatácuaro. Local timber access and household production offer alternatives to a general ethnic explanation.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    },
+    {
+      "id": "CE-A07-03",
+      "claim_ids": [
+        "C-000181"
+      ],
+      "source_ids": [
+        "S-000222"
+      ],
+      "result": "Residence patterns are reported alongside migration-related household fragmentation. Gendered obligations vary with household composition and economic resources.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    },
+    {
+      "id": "CE-A07-04",
+      "claim_ids": [
+        "C-000182",
+        "C-000183"
+      ],
+      "source_ids": [
+        "S-000223"
+      ],
+      "result": "Market visits and seller interviews describe selected venues and products. Species counts cannot estimate all household consumption or regional prevalence.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    },
+    {
+      "id": "CE-A07-05",
+      "claim_ids": [
+        "C-000184"
+      ],
+      "source_ids": [
+        "S-000223"
+      ],
+      "result": "Women's market roles reflect the study's observed exchange networks. Other occupations and venues may organize work differently.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    },
+    {
+      "id": "CE-A07-06",
+      "claim_ids": [
+        "C-000177",
+        "C-000184"
+      ],
+      "source_ids": [
+        "S-000222",
+        "S-000223",
+        "S-000224",
+        "S-000225"
+      ],
+      "result": "Contemporary migration and markets do not establish continuity from the preconquest empire. The imperial chapter abstract and manuscript catalog remain contextual leads.",
+      "decision": "Retain bounded observations; no historical transmission edge."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "partial",
+        "note": "Pamatácuaro household descriptions are contemporary."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Ethnography reports migration to Guadalajara; no individual records linked."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Return ritual participation described; destination household evidence limited."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No matched dated practice pair across generations verified."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "Independent comparisons controlling for resources and institutions absent."
+      }
+    ]
+  },
+  "missing_voices": [
+    "Nonmigrants and migrants outside ritual networks",
+    "Households outside sampled markets",
+    "Original historical records and community perspectives across distinct subregions"
+  ]
+}
