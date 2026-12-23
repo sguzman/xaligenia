@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R07",
+  "candidate": "F07",
+  "scopes": [
+    {
+      "id": "R07-S",
+      "label": "Nuevo Santander",
+      "period": "mid-eighteenth century"
+    },
+    {
+      "id": "R07-C",
+      "label": "Northern Coahuila",
+      "period": "late eighteenth century"
+    },
+    {
+      "id": "R07-N",
+      "label": "Nuevo León",
+      "period": "nineteenth century"
+    }
+  ],
+  "note": "Historical jurisdictions differ from present states. Indigenous and settler experiences require distinct sources."
+}
