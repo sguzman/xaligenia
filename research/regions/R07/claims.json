@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "campaign": "R07",
+  "substep": "R07.2",
+  "claims": [
+    {
+      "id": "C-000230",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Osante dates the founding project of Nuevo Santander to 1748.",
+      "scope": {
+        "scope_id": "R07-S",
+        "place": "Nuevo Santander",
+        "date_range": "mid-eighteenth century"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000265",
+          "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3610/3163",
+          "locator": "conclusion, line 323",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000265",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000231",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes persuasion and coercion in recruiting settler families for the first 14 Spanish settlements.",
+      "scope": {
+        "scope_id": "R07-S",
+        "place": "Nuevo Santander",
+        "date_range": "mid-eighteenth century"
+      },
+      "dimension_ids": [
+        "D15"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000265",
+          "url": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3610/3163",
+          "locator": "conclusion, line 323",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000265",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000232",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The Coahuila article uses the case of María Gertrudis Sánchez Navarro to examine frontier child-rearing.",
+      "scope": {
+        "scope_id": "R07-C",
+        "place": "Northern Coahuila",
+        "date_range": "late eighteenth century"
+      },
+      "dimension_ids": [
+        "D05"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000266",
+          "url": "https://revistas.uadec.mx/CienciaCierta/article/download/906/680",
+          "locator": "title and abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000266",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000233",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The authors situate the case within unequal Apache and Hispano-Creole relations.",
+      "scope": {
+        "scope_id": "R07-C",
+        "place": "Northern Coahuila",
+        "date_range": "late eighteenth century"
+      },
+      "dimension_ids": [
+        "D04"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000266",
+          "url": "https://revistas.uadec.mx/CienciaCierta/article/download/906/680",
+          "locator": "abstract and section 1",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000266",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000234",
+      "claim_type": "interpretive_synthesis",
+      "statement": "Cantú Elizondo and Saldaña Martínez discuss women's work in production and provisioning in Nuevo León.",
+      "scope": {
+        "scope_id": "R07-N",
+        "place": "Nuevo León",
+        "date_range": "nineteenth century"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000267",
+          "url": "https://sillares.uanl.mx/index.php/s/article/download/149/118/1005",
+          "locator": "p. 68, abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000267",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000235",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The study reports women owning piloncillo-producing establishments in several Nuevo León localities.",
+      "scope": {
+        "scope_id": "R07-N",
+        "place": "Nuevo León",
+        "date_range": "nineteenth century"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000267",
+          "url": "https://sillares.uanl.mx/index.php/s/article/download/149/118/1005",
+          "locator": "pp. 96–98, table and discussion, lines 866–898",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000267",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passages; no original records inspected."
+      ],
+      "status": "documented"
+    }
+  ]
+}
