@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "campaign": "A04",
+  "substep": "A04.2",
+  "as_of": "2026-12-23",
+  "claims": [
+    {
+      "id": "C-000152",
+      "claim_type": "attributed_historical_report",
+      "statement": "Hernández Díaz dates the promotion of the Guadalajara Aránzazu chapel to 1749 and its completion to 1752.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 32–34",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000153",
+      "claim_type": "attributed_historical_report",
+      "statement": "The study identifies merchant and landholder Tomás Basauri as the chapel's sponsor and relates its dedication to his Basque origin.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D03"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 19–34",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000154",
+      "claim_type": "attributed_historical_report",
+      "statement": "The author reports scattered convent account references to debts of Basauri descendants for chapel maintenance and religious acts.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D11"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 233–238",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000155",
+      "claim_type": "attributed_historical_report",
+      "statement": "The study reports a November 1791 confraternity complaint concerning masses, preserved with a copy of founding acts.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 239–240",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000156",
+      "claim_type": "attributed_historical_report",
+      "statement": "Hernández Díaz reports that Francisco Xavier Vizcarra held a mining licence in Guadalajara and that he and some children married there.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D03"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 266–270",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000157",
+      "claim_type": "attributed_historical_report",
+      "statement": "The study attributes Vizcarra's purchases of Toluquilla and Estipac in 1769 and Santa Cruz and La Sauceda in 1781 to mining profits.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D03"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 269–272",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000158",
+      "claim_type": "attributed_historical_report",
+      "statement": "The author compares the Guadalajara and El Rosario altarpieces and considers different workshops probable despite shared design features.",
+      "scope": {
+        "scope_id": "A04-J",
+        "place": "Guadalajara and regional comparisons",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000205",
+          "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+          "locator": "lines 249–261",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Anales del Instituto de Investigaciones Estéticas",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Diaz-2026-access",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000159",
+      "claim_type": "attributed_historical_report",
+      "statement": "Rosain Unda describes a chain of property administration and marriage involving Orrantia, Jugo and Urkidi in Nueva Vizcaya.",
+      "scope": {
+        "scope_id": "A04-M",
+        "place": "Nueva Vizcaya / Chihuahua",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D03"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000208",
+          "url": "https://www.eusko-ikaskuntza.eus/eu/solasaldiak/los-vascos-en-el-occidente-y-noroeste-de-mxico/ea-0212015002C/",
+          "locator": "lines 52–53",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Gorka Rosain Unda",
+          "original_language": "Spanish",
+          "independence_cluster": "Rosain-Unda",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    },
+    {
+      "id": "C-000160",
+      "claim_type": "attributed_historical_report",
+      "statement": "The essay reports that the eighteenth-century Jugo Urkidi family controlled or owned nearly one million hectares in present-day Chihuahua.",
+      "scope": {
+        "scope_id": "A04-M",
+        "place": "Nueva Vizcaya / Chihuahua",
+        "date_range": "Colonial period; see statement",
+        "actors": "Named historical actors",
+        "comparison_context": "Bounded attributed observation"
+      },
+      "dimension_ids": [
+        "D03"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000208",
+          "url": "https://www.eusko-ikaskuntza.eus/eu/solasaldiak/los-vascos-en-el-occidente-y-noroeste-de-mxico/ea-0212015002C/",
+          "locator": "line 54",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "historical scholarship",
+          "author_or_speaker": "Gorka Rosain Unda",
+          "original_language": "Spanish",
+          "independence_cluster": "Rosain-Unda",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Secondary account; underlying archival items not inspected. No origin-to-destination practice linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passage reviewed; attribution retained."
+    }
+  ]
+}

@@ -5279,6 +5279,198 @@
         "relicense_third_party_material"
       ],
       "notes": "Repeats 63 founding members, six Extremadurans; explicitly distinguishes heads of families from inhabitants, lists Pérez among named founders. Later reconstruction, table flattened in HTML, not newly verified enumeration or independent corroboration. Discusses Urquidi family reorganization model as alternative to transplanted intact households. No original records or PDF images examined."
+    },
+    {
+      "source_id": "S-000203",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "abstract_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Chihuahua, eighteenth century. Abstract describes municipal and archiepiscopal records; destination is Chihuahua. PDF landing page reached, full text not inspected."
+    },
+    {
+      "source_id": "S-000204",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "abstract_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Juan de Jaso, 1523, Lower Navarre to New Spain. Hidalguía litigation used by author; original proceedings uninspected. No Jalisco link established from abstract."
+    },
+    {
+      "source_id": "S-000205",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "selected_fulltext_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Lines 261–278 discuss Aránzazu Guadalajara, Vizcarra and Basauri networks and retablos. Author proposes artistic linkage. Distinguish stylistic inference and documented marriage; cited scholarship reused."
+    },
+    {
+      "source_id": "S-000206",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "selected_pdf_text_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Pages 55 onward discuss Pedro de Echeberría of Pueyo and a 1624 testament; author cites Archivo Diocesano de Pamplona C/550 N.9. New Granada and Seville context, not Jalisco. PDF image and original uninspected."
+    },
+    {
+      "source_id": "S-000207",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "abstract_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Navarre 1726 apeo de fuegos; abstract distinguishes vecino, morador, propietario and habitante. Categories need full-text verification before numerical use."
+    },
+    {
+      "source_id": "S-000208",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "selected_fulltext_read",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Lines 71–94 describe Jugo Urkidi and merchant kin recruitment. Interpretive essay with broad regional character claims; avoid adopting essentialist explanations. Northern Mexico comparison."
+    },
+    {
+      "source_id": "S-000209",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "inaccessible_abstract_lead",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Search result describes ten nominal registers of Alcayaga and Zalain, Lesaca, 1824–1894. Open failed. Later period; no numeric extraction."
+    },
+    {
+      "source_id": "S-000210",
+      "policy_id": null,
+      "reviewed_on": "2026-12-23",
+      "review_level": "source_metadata_triage",
+      "status": "item_terms_unverified",
+      "access_status": "search_metadata_lead",
+      "license": null,
+      "clearance": "none_item_specific",
+      "allowed_now": [
+        "public_link",
+        "original_bibliographic_metadata",
+        "limited_independently_recorded_factual_observations"
+      ],
+      "conditional_next": "Check edition and item rights before reproduction.",
+      "prohibited_pending_review": [
+        "third_party_file_import",
+        "bulk_extraction",
+        "public_reproduction",
+        "commercial_reproduction",
+        "relicense_third_party_material"
+      ],
+      "notes": "Census history overview surfaced in search. National overview only; no Navarre-specific extraction. Check for reuse in existing catalog before global registration."
     }
   ]
 }

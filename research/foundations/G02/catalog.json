@@ -4426,6 +4426,126 @@
       "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
       "notes": "Repeats 63 founding members, six Extremadurans; explicitly distinguishes heads of families from inhabitants, lists Pérez among named founders. Later reconstruction, table flattened in HTML, not newly verified enumeration or independent corroboration. Discusses Urquidi family reorganization model as alternative to transplanted intact households. No original records or PDF images examined.",
       "claim_extraction_status": "comparative_context"
+    },
+    {
+      "id": "S-000203",
+      "citation": "Hugo Mendoza-Flores",
+      "url": "https://revista-hsj-historia.unavarra.es/en/article/view/2695",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "abstract_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Chihuahua, eighteenth century. Abstract describes municipal and archiepiscopal records; destination is Chihuahua. PDF landing page reached, full text not inspected."
+    },
+    {
+      "id": "S-000204",
+      "citation": "Ana Zabalza Seguin",
+      "url": "https://e-revista.unioeste.br/index.php/onomastica/en/article/view/24157",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "abstract_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Juan de Jaso, 1523, Lower Navarre to New Spain. Hidalguía litigation used by author; original proceedings uninspected. No Jalisco link established from abstract."
+    },
+    {
+      "id": "S-000205",
+      "citation": "Anales del Instituto de Investigaciones Estéticas",
+      "url": "https://www.analesiie.unam.mx/index.php/analesiie/article/download/2214/2755?inline=1",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "selected_fulltext_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Lines 261–278 discuss Aránzazu Guadalajara, Vizcarra and Basauri networks and retablos. Author proposes artistic linkage. Distinguish stylistic inference and documented marriage; cited scholarship reused."
+    },
+    {
+      "id": "S-000206",
+      "citation": "Amanda Scott",
+      "url": "https://asphs.net/wp-content/uploads/2023/12/BSPHS48_Death_in_the-Indies.pdf",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "selected_pdf_text_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Pages 55 onward discuss Pedro de Echeberría of Pueyo and a 1624 testament; author cites Archivo Diocesano de Pamplona C/550 N.9. New Granada and Seville context, not Jalisco. PDF image and original uninspected."
+    },
+    {
+      "id": "S-000207",
+      "citation": "Juan Madariaga Orbea and Javier Serralvo Gómez",
+      "url": "https://revista-hsj-historia.unavarra.es/es/article/view/3488",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "abstract_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Navarre 1726 apeo de fuegos; abstract distinguishes vecino, morador, propietario and habitante. Categories need full-text verification before numerical use."
+    },
+    {
+      "id": "S-000208",
+      "citation": "Gorka Rosain Unda",
+      "url": "https://www.eusko-ikaskuntza.eus/eu/solasaldiak/los-vascos-en-el-occidente-y-noroeste-de-mxico/ea-0212015002C/",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "selected_fulltext_read",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Lines 71–94 describe Jugo Urkidi and merchant kin recruitment. Interpretive essay with broad regional character claims; avoid adopting essentialist explanations. Northern Mexico comparison."
+    },
+    {
+      "id": "S-000209",
+      "citation": "Hispania, CSIC",
+      "url": "https://hispania.revistas.csic.es/index.php/hispania/article/view/238",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "inaccessible_abstract_lead",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Search result describes ten nominal registers of Alcayaga and Zalain, Lesaca, 1824–1894. Open failed. Later period; no numeric extraction."
+    },
+    {
+      "id": "S-000210",
+      "citation": "Instituto Nacional de Estadística",
+      "url": "https://www.ine.es/explica/censos/index.html",
+      "source_type": "historical scholarship or institutional lead",
+      "access_date": "2026-12-23",
+      "access_status": "search_metadata_lead",
+      "campaigns": [
+        "A04"
+      ],
+      "license": null,
+      "rights_status": "item_terms_unverified",
+      "allowed_uses": "Original bibliographic metadata, limited factual notes and links only",
+      "notes": "Census history overview surfaced in search. National overview only; no Navarre-specific extraction. Check for reuse in existing catalog before global registration."
     }
   ]
 }
