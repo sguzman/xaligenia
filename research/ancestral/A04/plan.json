@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "campaign": "A04",
+  "candidate": "O04",
+  "scope": {
+    "focus": "Basque provinces and Navarre kinship, commerce and migration to New Spain with dated Jalisco comparisons.",
+    "scopes": [
+      {
+        "id": "A04-O",
+        "label": "Origin households and institutions",
+        "note": "Separate provinces, Navarre and Lower Navarre, rural/urban, class and period."
+      },
+      {
+        "id": "A04-M",
+        "label": "Migration and networks",
+        "note": "Distinguish licences, actual travel, return, kin and commercial ties."
+      },
+      {
+        "id": "A04-J",
+        "label": "Jalisco and New Spain",
+        "note": "Separate documented Guadalajara cases from Chihuahua and other comparisons."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "A04.1",
+      "task": "Bounded source discovery and access testing",
+      "acceptance": "Record locators, access, rights and limitations.",
+      "sources": [
+        "S-000203",
+        "S-000204",
+        "S-000205",
+        "S-000206",
+        "S-000207",
+        "S-000208",
+        "S-000209",
+        "S-000210"
+      ]
+    },
+    {
+      "id": "A04.2",
+      "task": "Extract dated bounded claims and coverage",
+      "acceptance": "Separate origin, migration and destination; allocate stable claim IDs."
+    },
+    {
+      "id": "A04.3",
+      "task": "Test competing explanations and transmission bridges",
+      "acceptance": "Document counterevidence and avoid unsupported links."
+    },
+    {
+      "id": "A04.4",
+      "task": "Audit dossier and update registry",
+      "acceptance": "Distinguish process completion from formation and publication gates."
+    }
+  ],
+  "stop_rule": "Bounded searches; no purchases, outreach, restricted imports or indefinite retries.",
+  "rights": "Factual notes and links only; item-specific clearance required."
+}
