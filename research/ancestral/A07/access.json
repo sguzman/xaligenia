@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "campaign": "A07",
+  "substep": "A07.1",
+  "as_of": "2026-12-23",
+  "routes": [
+    {
+      "id": "S-000222",
+      "citation": "Eugenia Bayona Escat, La migración en Pamatácuaro. La participación e inversión de los 'hijos ausentes'",
+      "url": "https://www.ugr.es/~pwlac/G27_34Eugenia_Bayona_Escat.html",
+      "outcome": "selected_html_read",
+      "note": "Opening reviewed. Direct Pamatácuaro–Guadalajara migration and ritual participation study; no linked individual records inspected."
+    },
+    {
+      "id": "S-000223",
+      "citation": "Farfán-Heredia et al., Ethnoecology of the interchange of wild and weedy plants and mushrooms in Phurépecha markets of Mexico (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769434/",
+      "outcome": "selected_html_read",
+      "note": "Methods and results reviewed. Three Michoacán markets; women and resource exchange. Contemporary study."
+    },
+    {
+      "id": "S-000224",
+      "citation": "Anna S. Cohen and Christopher Fisher, The Tarascan (Purépecha) Empire",
+      "url": "https://academic.oup.com/edited-volume/34663/chapter-abstract/295350018",
+      "outcome": "abstract",
+      "note": "Chapter abstract contrasts archaeological and ethnohistorical models. Full chapter unavailable."
+    },
+    {
+      "id": "S-000225",
+      "citation": "Relación de Michoacán, Real Biblioteca del Monasterio de El Escorial, c-IV-5",
+      "url": "https://rbme.patrimonionacional.es/s/rbme/item/13166",
+      "outcome": "metadata",
+      "note": "Catalog description of 1539–1540 manuscript. No folio image inspected; colonial mediation and authorship require review."
+    },
+    {
+      "id": "S-000226",
+      "citation": "Contracción y desintegración de la comunidad lingüística p’urhépecha en el siglo XXI: el caso de la región lacustre de Pátzcuaro",
+      "url": "https://revistarelaciones.colmich.edu.mx/index.php/relaciones/article/view/51",
+      "outcome": "abstract",
+      "note": "Journal page and search excerpts describe language shift; full text not reviewed."
+    },
+    {
+      "id": "S-000227",
+      "citation": "La visión de las comunidades indígenas de la Sierra P’urhépecha en torno a los títulos primordiales (2024)",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S1870-719X2024000100275&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpts mention Comachuen and Nahuatzen lienzos and contemporary territorial claims. Direct full text unverified."
+    },
+    {
+      "id": "S-000228",
+      "citation": "Potting communities and conservatism in the Purépecha empire at Angamuco, Michoacán, Mexico",
+      "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/potting-communities-and-conservatism-in-the-purepecha-empire-at-angamuco-michoacan-mexico/C2CE1B5AA0A9F59B09E79C4B3FDFE956",
+      "outcome": "abstract",
+      "note": "Archaeological study of Angamuco; abstract and indexed text only."
+    },
+    {
+      "id": "S-000229",
+      "citation": "P´urhépecha. Pueblos Indígenas de México en el Siglo XXI, CDI",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/189198/cdi-monografia-purhepecha.pdf",
+      "outcome": "search_excerpt",
+      "note": "Indexed passage discusses limitations of reliance on Relación de Michoacán. PDF not reviewed directly."
+    }
+  ],
+  "limitations": [
+    "No original folio images or archival items inspected.",
+    "Lake, highland and urban migrant contexts require separate treatment.",
+    "Historical imperial territory does not establish modern ethnic identity or continuity."
+  ]
+}
