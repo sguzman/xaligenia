@@ -49,3 +49,5 @@ R06.1–4 bounded audit complete: 6 claims, 6 routes, 4/45 bounded cells and six
 R07.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 comparisons. F07 remains candidate; no edges promoted. See research/regions/R07/DOSSIER.md and audit.json. 30/51 campaigns complete as bounded records. Next R08 Sonora/Sinaloa northwest. Next unused claim C-000236.
 
 R08.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 comparisons. F08 remains candidate; no edges promoted. Two selected PDFs and three search-only routes. See research/regions/R08/DOSSIER.md and audit.json. 31/51 campaigns complete as bounded records. Next R09 Veracruz/Gulf. Next unused claim C-000242.
+
+R09.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 comparisons. F09 remains candidate; no edges promoted. Papantla is search-excerpt only and port work is a conference report. See research/regions/R09/DOSSIER.md and audit.json. 32/51 campaigns complete as bounded records. Next R10. Next unused claim C-000248.
