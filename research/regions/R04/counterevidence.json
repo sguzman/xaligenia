@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "campaign": "R04",
+  "substep": "R04.3",
+  "checks": [
+    {
+      "id": "CE-R04-01",
+      "claim_ids": [
+        "C-000210",
+        "C-000211",
+        "C-000212"
+      ],
+      "source_ids": [
+        "S-000251"
+      ],
+      "result": "The Las Cruces study concerns one rural microregion; other Bajío localities may differ."
+    },
+    {
+      "id": "CE-R04-02",
+      "claim_ids": [
+        "C-000210",
+        "C-000211",
+        "C-000212"
+      ],
+      "source_ids": [
+        "S-000251"
+      ],
+      "result": "Hacienda, reform and income diversification represent different labor settings."
+    },
+    {
+      "id": "CE-R04-03",
+      "claim_ids": [
+        "C-000210",
+        "C-000211",
+        "C-000212"
+      ],
+      "source_ids": [
+        "S-000251"
+      ],
+      "result": "Household work negotiation varies with resources and life stage."
+    },
+    {
+      "id": "CE-R04-04",
+      "claim_ids": [
+        "C-000213",
+        "C-000214",
+        "C-000215"
+      ],
+      "source_ids": [
+        "S-000252"
+      ],
+      "result": "Notarial sales document coercive ownership transactions and select legally recorded cases."
+    },
+    {
+      "id": "CE-R04-05",
+      "claim_ids": [
+        "C-000213",
+        "C-000214",
+        "C-000215"
+      ],
+      "source_ids": [
+        "S-000252"
+      ],
+      "result": "Recorded prices reflect imposed classifications and circumstances, with incomplete coverage of lived experience."
+    },
+    {
+      "id": "CE-R04-06",
+      "claim_ids": [
+        "C-000216",
+        "C-000217"
+      ],
+      "source_ids": [
+        "S-000253"
+      ],
+      "result": "Otomí settlement accounts span different centuries and jurisdictions. They cannot establish continuous identity or a shared regional practice."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
