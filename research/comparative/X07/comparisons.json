@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "campaign": "X07",
+  "topic": "Mutual perceptions",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X07-CE01",
+      "label": "Local judgments",
+      "evidence": [
+        {
+          "claim_id": "C-000040",
+          "campaign": "R02",
+          "statement": "A local interviewee negatively generalized about migrant workers' drinking; the author contrasts such judgments with the social treatment of local youth.",
+          "scope": {
+            "place": "Arandas",
+            "date_range": "2010",
+            "actors": "one local interviewee commenting on migrants",
+            "comparison_context": "modern context only; no backward projection"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000098",
+              "locator": "printed p./pp. 82, left column and interview dated 2010",
+              "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000252",
+          "campaign": "R10",
+          "statement": "The indexed study describes tejorones as a context in which Mixtec participants represent Afrodescendants.",
+          "scope": {
+            "scope_id": "R10-M",
+            "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+            "date_range": "contemporary fieldwork as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000282",
+              "locator": "indexed discussion",
+              "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+              "access_level": "search_excerpt"
+            }
+          ]
+        }
+      ],
+      "interpretation": "An Arandas interview and the indexed Costa Chica discussion describe judgments or representations across group boundaries.",
+      "alternative_explanation": "The interview is one speaker's judgment; dance representation is mediated by performance and interpretation.",
+      "evidence_needed": "Check speaker attribution, audience and responses in each setting."
+    },
+    {
+      "id": "X07-CE02",
+      "label": "Self-presentation",
+      "evidence": [
+        {
+          "claim_id": "C-000003",
+          "campaign": "R01",
+          "statement": "Petitioners invoke a familial relationship to the governor and employ deferential religious language in seeking aid.",
+          "scope": {
+            "place": "Sayula",
+            "date_range": "early 17th century (editor dating)",
+            "actors": "petitioners addressing governor",
+            "comparison_context": "R03 contextual comparator, not Atemajac core"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000077",
+              "locator": "manuscript lines 4–6, 14–18",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+              "access_level": "edited_primary_transcription"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000047",
+          "campaign": "R03",
+          "statement": "Applicants used an Indigenous self-designation when asserting claims to ejidal land.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "Amatitán and Tequila",
+            "date_range": "postrevolutionary agrarian petitions",
+            "actors": "land applicants",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000090",
+              "locator": "p.58",
+              "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000093",
+          "campaign": "A08",
+          "statement": "The report records Coca self-identification among Mezcala residents despite reported local loss of the Coca language.",
+          "scope": {
+            "scope_id": "I03",
+            "period_ids": [
+              "T08"
+            ],
+            "place": "Mezcala de la Asunción",
+            "date_range": "report discussing 2012-era recognition",
+            "actors": "Covarrubias and Rosas; attributed interviewees",
+            "comparison_context": "bounded report, no ancestry bridge"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000152",
+              "locator": "HTML 10–15",
+              "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Petitioners and Mezcala residents describe themselves or their relations in specific contexts.",
+      "alternative_explanation": "Strategic legal language and retrospective reporting differ from private self-description.",
+      "evidence_needed": "Seek statements in original languages and their intended audiences."
+    },
+    {
+      "id": "X07-CE03",
+      "label": "Personal reproach",
+      "evidence": [
+        {
+          "claim_id": "C-000135",
+          "campaign": "A01",
+          "statement": "María de Jesús reproached her absent husband Juan de Rillo for a long silence and alleged that he sought a certificate of her death.",
+          "scope": {
+            "scope_id": "A01-M",
+            "period_ids": [
+              "T01"
+            ],
+            "place": "Seville to Mexico City",
+            "date_range": "1595",
+            "actors": "María de Jesús and Juan de Rillo",
+            "comparison_context": "migration/letter context; not settlement confirmation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000186",
+              "locator": "pp.93–94, HTML 110–115; Sánchez Rubio and Testón Núñez 1999 letter 103",
+              "url": "https://www.academia.edu/110007873/Encuentros_y_desencuentros_entre_el_Nuevo_y_el_Viejo_Mundo_en_cartas_de_particulares_del_siglo_XVI_una_lectura_dial%C3%B3gica",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000132",
+          "campaign": "A01",
+          "statement": "Juan Cabeza de Vaca wrote to his wife in Osuna about family news and arranging passage through an intermediary, reporting 100 pesos and a power of attorney entrusted to him. The article reports a later application for travel by the women.",
+          "scope": {
+            "scope_id": "A01-M",
+            "period_ids": [
+              "T01"
+            ],
+            "place": "Mexico City to Osuna",
+            "date_range": "24 April 1594; 1596 reported licence application",
+            "actors": "Juan Cabeza de Vaca; Elvira and María de Cantalejos; Juan Lorenzo de Silva",
+            "comparison_context": "migration/letter context; not settlement confirmation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000185",
+              "locator": "HTML 64–80, reproduced Otte 1988 letter; date/address in closing",
+              "url": "https://www2.ual.es/ideimand/cartas-de-emigrantes-en-el-mundo-atlantico/",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "A letter from Seville reproaches an absent spouse; a Mexico City letter concerns arranging family passage.",
+      "alternative_explanation": "Family correspondence selected for licensing may overrepresent disputes and practical requests.",
+      "evidence_needed": "Compare full edited letters and their archival contexts."
+    }
+  ],
+  "directed_records": [
+    {
+      "claim_id": "C-000040",
+      "speaker": "one local interviewee",
+      "target": "migrant workers",
+      "date": "2010",
+      "place": "Arandas",
+      "genre": "interview via ethnography",
+      "bias": "negative generalization by one speaker",
+      "status": "attributed; no reciprocal account"
+    },
+    {
+      "claim_id": "C-000135",
+      "speaker": "María de Jesús",
+      "target": "Juan de Rillo, her absent husband",
+      "date": "1595",
+      "place": "Seville to Mexico City",
+      "genre": "letter reported in scholarship",
+      "bias": "personal reproach and allegation",
+      "status": "individual perception"
+    },
+    {
+      "claim_id": "C-000003",
+      "speaker": "Sayula petitioners",
+      "target": "governor as addressee",
+      "date": "early seventeenth century",
+      "place": "Sayula",
+      "genre": "edited petition",
+      "bias": "strategic appeal",
+      "status": "self-presentation; no characterization of governor"
+    },
+    {
+      "claim_id": "C-000093",
+      "speaker": "Mezcala residents as reported",
+      "target": "own community",
+      "date": "2012-era report",
+      "place": "Mezcala",
+      "genre": "scholarly report",
+      "bias": "recognition context",
+      "status": "self-identification only"
+    }
+  ],
+  "reciprocal_pairs": 0,
+  "limitations": [
+    "Directed statements are not reciprocal pairs. No population-wide attitudes inferred."
+  ]
+}
