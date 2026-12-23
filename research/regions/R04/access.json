@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "campaign": "R04",
+  "routes": [
+    {
+      "id": "S-000251",
+      "citation": "Jorge Alberto Rodríguez Herrera, Dinámicas familiares en la microrregión rural de Las Cruces del sur temporalero del Bajío guanajuatense en México, 1985–2015 (2017)",
+      "url": "https://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/275/1/Rodr%C3%ADguezHerreraJorgeAlberto2017Tesis.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction and chapter outline reviewed; no page images inspected."
+    },
+    {
+      "id": "S-000252",
+      "citation": "José Luis Caño Ortigosa, Mujeres y compraventa de esclavas en Guanajuato colonial (1700–1750) (2022)",
+      "url": "https://institucional.us.es/revistas/americanistas/49/14.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and opening reviewed; notarized transactions interpreted by author."
+    },
+    {
+      "id": "S-000253",
+      "citation": "Raíz colonial de la tradición otomiana en la región Guanajuato-Querétaro, Historias 24",
+      "url": "https://www.estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_24_87-108.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Opening and selected passages reviewed; no original records inspected."
+    },
+    {
+      "id": "S-000254",
+      "citation": "José Luis Caño Ortigosa, Un modelo de ascenso social en la élite colonial. Los Aranda Saavedra en el Bajío novohispano",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232019000100005&script=sci_arttext",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract only; overlapping author with S-000252."
+    },
+    {
+      "id": "S-000255",
+      "citation": "El desarrollo agrario del Bajío, una visión regional de largo plazo: tendencias y transiciones",
+      "url": "https://www.revistaoficio.ugto.mx/index.php/ROI/article/view/395",
+      "outcome": "search_abstract_only",
+      "note": "Regional historiographic review lead."
+    },
+    {
+      "id": "S-000256",
+      "citation": "La producción manufacturera de Guanajuato en los relatos de viaje extranjeros, 1825–1911",
+      "url": "https://www.scielo.org.mx/j/lh/a/b9ySRmJrT6XhCK8HwZR8WnL/?lang=es",
+      "outcome": "search_abstract_only",
+      "note": "Search excerpt only; travelers' accounts require genre and audience review."
+    }
+  ]
+}
