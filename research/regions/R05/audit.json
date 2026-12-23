@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign": "R05",
+  "substep": "R05.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "new_claims": 6,
+    "sources": 5,
+    "bounded_cells": 9,
+    "total_cells": 60,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "F05 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Sierra observations reused from A07.",
+    "Morelia remains a lead.",
+    "No originals inspected or historical continuity established."
+  ]
+}
