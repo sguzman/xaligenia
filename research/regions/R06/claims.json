@@ -86,6 +86,90 @@
         "Selected published passage; no archival originals inspected."
       ],
       "status": "documented"
+    },
+    {
+      "id": "C-000227",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author interprets Casimiro Castro’s Roldán street image as depicting food arriving via the Roldán canal.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1855–1856"
+      },
+      "dimension_ids": [
+        "D02"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "p. 30, discussion of image 5, lines 562–563",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000228",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The image discussed by Toris Guevara appeared in México y sus alrededores, dated 1855–1856.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1855–1856"
+      },
+      "dimension_ids": [
+        "D10"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "p. 30, image 5 caption, lines 578–580",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
+    },
+    {
+      "id": "C-000229",
+      "claim_type": "interpretive_synthesis",
+      "statement": "The author describes baskets, crates and negotiations among traders in the Roldán scene.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1855–1856"
+      },
+      "dimension_ids": [
+        "D02"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "p. 30, lines 562–563",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "status": "documented"
     }
   ]
 }
