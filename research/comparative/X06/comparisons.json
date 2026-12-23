@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "campaign": "X06",
+  "topic": "Emotions and ordinary life",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X06-CE01",
+      "label": "Food and provisioning",
+      "evidence": [
+        {
+          "claim_id": "C-000011",
+          "campaign": "R01",
+          "statement": "Reported food purchases for sick people include both introduced and locally established foods.",
+          "scope": {
+            "place": "San Gaspar and Zalatitán",
+            "date_range": "late 17th century",
+            "actors": "confraternities",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.29, paragraph on alimentación",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000013",
+          "campaign": "R01",
+          "statement": "The historian attributes recurrent urban wheat scarcity partly to commercial withholding and municipal complicity rather than insufficient aggregate output alone.",
+          "scope": {
+            "place": "Guadalajara",
+            "date_range": "17th century",
+            "actors": "residents, officials and merchants",
+            "comparison_context": "urban-regional comparison"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000074",
+              "locator": "Introduction, paragraphs on shortages and author's central hypothesis",
+              "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000225",
+          "campaign": "R06",
+          "statement": "The author treats material settings for preparing, selling and consuming food as part of street life.",
+          "scope": {
+            "scope_id": "R06-C",
+            "place": "Mexico City",
+            "date_range": "1790–1856"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000260",
+              "locator": "abstract, p. 2",
+              "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000229",
+          "campaign": "R06",
+          "statement": "The author describes baskets, crates and negotiations among traders in the Roldán scene.",
+          "scope": {
+            "scope_id": "R06-C",
+            "place": "Mexico City",
+            "date_range": "1855–1856"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000260",
+              "locator": "p. 30, lines 562–563",
+              "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Institutional rations and Mexico City street provisioning reveal different settings for food acquisition and exchange.",
+      "alternative_explanation": "Public and institutional records underrepresent private meals.",
+      "evidence_needed": "Seek household accounts and seasonal food records."
+    },
+    {
+      "id": "X06-CE02",
+      "label": "Co-residence and companionship",
+      "evidence": [
+        {
+          "claim_id": "C-000025",
+          "campaign": "R02",
+          "statement": "Three older widows shared a dwelling; kinship between them is unknown.",
+          "scope": {
+            "place": "Teocaltitán",
+            "date_range": "1784",
+            "actors": "widows and other residents",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 63–64",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000030",
+          "campaign": "R02",
+          "statement": "An enslaved man lived separately from his owner with a free spouse and other residents.",
+          "scope": {
+            "place": "Tecameca",
+            "date_range": "1783",
+            "actors": "Juan José de la Cruz and residents",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 66",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000032",
+          "campaign": "R02",
+          "statement": "Of 20 units classified solitary, only ten contained one resident.",
+          "scope": {
+            "place": "Jalostotitlán parish",
+            "date_range": "1783",
+            "actors": "units classified solitary",
+            "comparison_context": "local household evidence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000123",
+              "locator": "printed p./pp. 68",
+              "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "The Los Altos records complicate the solitary household category and show shared dwellings with uncertain kinship.",
+      "alternative_explanation": "Co-residence does not prove intimacy or mutual support.",
+      "evidence_needed": "Link census units to testimony and correspondence."
+    },
+    {
+      "id": "X06-CE03",
+      "label": "Festivity and judgment",
+      "evidence": [
+        {
+          "claim_id": "C-000005",
+          "campaign": "R01",
+          "statement": "The accounts distinguish local Marian feast dates and document costs of hospitality, music and pyrotechnics.",
+          "scope": {
+            "place": "San Gaspar and Zalatitán",
+            "date_range": "1672–1683",
+            "actors": "confraternities",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.19, expense category 3",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000039",
+          "campaign": "R02",
+          "statement": "The ethnographer describes return visits during local festivities accompanied by modified cars, US-associated dress and English-language music.",
+          "scope": {
+            "place": "Arandas",
+            "date_range": "fieldwork context around 2009–2010; published 2013",
+            "actors": "returning young migrants and residents",
+            "comparison_context": "modern context only; no backward projection"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000098",
+              "locator": "printed p./pp. 78, left column",
+              "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000040",
+          "campaign": "R02",
+          "statement": "A local interviewee negatively generalized about migrant workers' drinking; the author contrasts such judgments with the social treatment of local youth.",
+          "scope": {
+            "place": "Arandas",
+            "date_range": "2010",
+            "actors": "one local interviewee commenting on migrants",
+            "comparison_context": "modern context only; no backward projection"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000098",
+              "locator": "printed p./pp. 82, left column and interview dated 2010",
+              "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000248",
+          "campaign": "R10",
+          "statement": "The Isthmus account describes guna contributions and guendalizaa work in supporting festivities.",
+          "scope": {
+            "scope_id": "R10-I",
+            "place": "Zapotec Isthmus, including Juchitán",
+            "date_range": "as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000280",
+              "locator": "lines 5–8",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Feast expenditures, return visits and one migrant stereotype document public settings and judgments, with limited access to feelings.",
+      "alternative_explanation": "An interviewee's judgment cannot stand for collective emotions.",
+      "evidence_needed": "Find dated personal accounts of leisure, grief, humor and belonging."
+    }
+  ],
+  "limitations": [
+    "Grief, humor and private emotional experience remain especially thinly documented."
+  ]
+}
