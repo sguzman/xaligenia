@@ -41,3 +41,5 @@ A14.1–4 bounded record audit complete: 6 claims, 5 routes, 5/45 bounded cells 
 Regional entry review: research/regions/JALISCO-PILOT.md and R01–R03 dossiers document completed bounded pilot audits. Phase 3 process gate permits bounded regional research; formation and publication gates remain unmet. Next R04 Bajío, beginning source discovery. Next unused claim C-000210.
 
 R04.1–4 bounded audit complete: 8 claims, 6 routes, 4/45 bounded cells and 6 comparisons. F04 remains candidate; no shared formation or edges established. Selected published passages and summaries only, zero originals inspected. See research/regions/R04/DOSSIER.md and audit.json. 27/51 campaigns complete as bounded records. Next R05 Michoacán. Next unused claim C-000218.
+
+R05.1–4 bounded audit complete: 6 new claims, 5 routes including A07 reuse, 9/60 bounded cells and six comparisons. F05 candidate; no promoted edges. Morelia remains lead-only. See research/regions/R05/DOSSIER.md and audit.json. 28/51 campaigns complete as bounded records. Next R06 Central Mexico / Mexico City. Next unused claim C-000224.
