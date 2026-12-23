@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R11",
+  "routes": [
+    {
+      "id": "S-000285",
+      "citation": "Proyecto etnográfico de los mayas de la Península",
+      "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+      "outcome": "selected_pdf_text_read",
+      "note": "Fieldwork design and regional contrasts, pp. 32–33"
+    },
+    {
+      "id": "S-000286",
+      "citation": "Piedad Peniche, Mujeres, matrimonios y esclavitud en la hacienda henequenera durante el porfiriato",
+      "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+      "outcome": "selected_pdf_text_read",
+      "note": "Introduction and methodology, pp. 125–126"
+    },
+    {
+      "id": "S-000287",
+      "citation": "La fiesta de las siete cruces de Tixméhuac",
+      "url": "https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/view/32",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract, full text not inspected"
+    },
+    {
+      "id": "S-000288",
+      "citation": "Entre el fogón y la milpa. El espacio entre los mayas de Xohuayán, Yucatán",
+      "url": "https://revistas.inah.gob.mx/index.php/dimension/article/view/2394",
+      "outcome": "search_abstract_only",
+      "note": "Journal abstract"
+    },
+    {
+      "id": "S-000289",
+      "citation": "Oratorios familiares en comunidades mayas",
+      "url": "https://revistas.inah.gob.mx/index.php/narrativasantropologicas/article/download/17550/18912?inline=1",
+      "outcome": "search_excerpt",
+      "note": "Indexed excerpts only"
+    }
+  ]
+}
