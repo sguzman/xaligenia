@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign": "A14",
+  "substep": "A14.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 5,
+    "bounded_cells": 5,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "O14 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Lebanese Jalisco and Korean Yucatán histories are distinct cases.",
+    "Several sources remain search or catalog leads."
+  ]
+}
