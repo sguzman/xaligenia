@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "campaign": "X04",
+  "topic": "Speech and aesthetics",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X04-CE01",
+      "label": "Language in records",
+      "evidence": [
+        {
+          "claim_id": "C-000001",
+          "campaign": "R01",
+          "statement": "The published petition names local officeholders as collective petitioners and is written in Nahuatl.",
+          "scope": {
+            "place": "Sayula",
+            "date_range": "early 17th century (editor dating)",
+            "actors": "petitioners: local officers and principales",
+            "comparison_context": "R03 contextual comparator, not Atemajac core"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000077",
+              "locator": "manuscript lines 1–7, 19–25",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+              "access_level": "edited_primary_transcription"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000010",
+          "campaign": "R01",
+          "statement": "Written Nahuatl accounts incorporate Spanish terms for liturgical objects and medical supplies.",
+          "scope": {
+            "place": "San Gaspar and Zalatitán",
+            "date_range": "late 17th century",
+            "actors": "scribes",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.28, La cotidianidad a través del contacto lingüístico",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000123",
+          "campaign": "A13",
+          "statement": "A community representative reports cultural courses and Chinese-language classes in Guadalajara and describes differences in language use among age groups.",
+          "scope": {
+            "scope_id": "A13-L",
+            "period_ids": [
+              "T08"
+            ],
+            "place": "Guadalajara",
+            "date_range": "2011",
+            "actors": "José Luis Ham (published interview)",
+            "comparison_context": "bounded dated observation; no ancestry equivalence"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000174",
+              "locator": "HTML 118–125, interview with community representative",
+              "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Nahuatl petitions and accounts preserve written uses, while a Guadalajara interview reports age differences in Chinese language use.",
+      "alternative_explanation": "Written vocabulary and interview accounts measure different things.",
+      "evidence_needed": "Compare dated speech evidence with written genres and community testimony."
+    },
+    {
+      "id": "X04-CE02",
+      "label": "Performance and representation",
+      "evidence": [
+        {
+          "claim_id": "C-000039",
+          "campaign": "R02",
+          "statement": "The ethnographer describes return visits during local festivities accompanied by modified cars, US-associated dress and English-language music.",
+          "scope": {
+            "place": "Arandas",
+            "date_range": "fieldwork context around 2009–2010; published 2013",
+            "actors": "returning young migrants and residents",
+            "comparison_context": "modern context only; no backward projection"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000098",
+              "locator": "printed p./pp. 78, left column",
+              "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000200",
+          "campaign": "A11",
+          "statement": "The study examines portrayals in past and present contexts in Chihuahua city.",
+          "scope": {
+            "scope_id": "A11-R",
+            "place": "Chihuahua city",
+            "date_range": "Study period as reported",
+            "actors": "Study subjects",
+            "comparison_context": "Distinct community cases"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000241",
+              "locator": "abstract",
+              "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000201",
+          "campaign": "A11",
+          "statement": "The author discusses visual representations as one perspective on the public portrayal of an Indigenous community.",
+          "scope": {
+            "scope_id": "A11-R",
+            "place": "Chihuahua city",
+            "date_range": "Study period as reported",
+            "actors": "Study subjects",
+            "comparison_context": "Distinct community cases"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000241",
+              "locator": "abstract",
+              "url": "https://www.scielo.org.mx/pdf/noesis/v30n59/2395-8669-noesis-30-59-00064.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000250",
+          "campaign": "R10",
+          "statement": "Vargas García discusses the quijada in the Danza de diablos and son jarocho.",
+          "scope": {
+            "scope_id": "R10-A",
+            "place": "Afro-Mexican Costa Chica",
+            "date_range": "as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000281",
+              "locator": "abstract",
+              "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000251",
+          "campaign": "R10",
+          "statement": "Vargas García relates the Costa Chica dance's public identification with Afro-Mexican identity to activist and scholarly discourse.",
+          "scope": {
+            "scope_id": "R10-A",
+            "place": "Afro-Mexican Costa Chica",
+            "date_range": "as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000281",
+              "locator": "discussion of Danza de diablos",
+              "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Return visits, mural portrayals and dance instruments show distinct settings for public expression.",
+      "alternative_explanation": "A representation may reflect an artist or activist's choices.",
+      "evidence_needed": "Compare performers' accounts with dated images and event records."
+    },
+    {
+      "id": "X04-CE03",
+      "label": "Revival and origins",
+      "evidence": [
+        {
+          "claim_id": "C-000238",
+          "campaign": "R08",
+          "statement": "Olmos distinguishes Christian and possibly pre-Hispanic figures in his interpretation of Yaqui musical origins.",
+          "scope": {
+            "scope_id": "R08-Y",
+            "place": "Yaqui/Yoeme, Sonora",
+            "date_range": "published ethnographic interpretation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000270",
+              "locator": "p. 149",
+              "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000239",
+          "campaign": "R08",
+          "statement": "Olmos reports distinct origin attributions for string instruments and for flute and drum in the Yaqui accounts he discusses.",
+          "scope": {
+            "scope_id": "R08-Y",
+            "place": "Yaqui/Yoeme, Sonora",
+            "date_range": "published ethnographic interpretation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000270",
+              "locator": "p. 149",
+              "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000242",
+          "campaign": "R09",
+          "statement": "Velazquez Mabarak Sonderegger describes the Movimiento Jaranero as a collective concerned with research and revitalization emerging in the 1980s.",
+          "scope": {
+            "scope_id": "R09-S",
+            "place": "Sotavento jarocho",
+            "date_range": "twentieth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000275",
+              "locator": "abstract, lines 17–18",
+              "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000252",
+          "campaign": "R10",
+          "statement": "The indexed study describes tejorones as a context in which Mixtec participants represent Afrodescendants.",
+          "scope": {
+            "scope_id": "R10-M",
+            "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+            "date_range": "contemporary fieldwork as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000282",
+              "locator": "indexed discussion",
+              "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+              "access_level": "search_excerpt"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Yaqui origin interpretation, jaranero revival and the indexed Costa Chica account require different kinds of evidence.",
+      "alternative_explanation": "Shared artistic forms need not imply direct borrowing.",
+      "evidence_needed": "Trace dated performances and documented contacts."
+    }
+  ],
+  "limitations": [
+    "No recordings or original visual objects independently inspected."
+  ]
+}
