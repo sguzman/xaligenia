@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "campaign": "R07",
+  "substep": "R07.3",
+  "checks": [
+    {
+      "id": "CE-R07-01",
+      "source_ids": [
+        "S-000265"
+      ],
+      "claim_ids": [
+        "C-000230",
+        "C-000231"
+      ],
+      "result": "Recruitment was shaped by colonial policy and unequal power; it cannot be read as spontaneous movement alone."
+    },
+    {
+      "id": "CE-R07-02",
+      "source_ids": [
+        "S-000265"
+      ],
+      "claim_ids": [
+        "C-000230",
+        "C-000231"
+      ],
+      "result": "The first settlements do not represent all Indigenous communities of the region."
+    },
+    {
+      "id": "CE-R07-03",
+      "source_ids": [
+        "S-000266"
+      ],
+      "claim_ids": [
+        "C-000232",
+        "C-000233"
+      ],
+      "result": "A single childhood case cannot establish a general frontier upbringing."
+    },
+    {
+      "id": "CE-R07-04",
+      "source_ids": [
+        "S-000266"
+      ],
+      "claim_ids": [
+        "C-000232",
+        "C-000233"
+      ],
+      "result": "The case is mediated by records produced within colonial hierarchies."
+    },
+    {
+      "id": "CE-R07-05",
+      "source_ids": [
+        "S-000267"
+      ],
+      "claim_ids": [
+        "C-000234",
+        "C-000235"
+      ],
+      "result": "Women's recorded ownership does not measure all women's labor."
+    },
+    {
+      "id": "CE-R07-06",
+      "source_ids": [
+        "S-000267"
+      ],
+      "claim_ids": [
+        "C-000234",
+        "C-000235"
+      ],
+      "result": "Factory figures cited in the article depend on earlier research and vary by locality and date."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
