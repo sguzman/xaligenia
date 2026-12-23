@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "campaign": "X03",
+  "topic": "Work and economic morality",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X03-CE01",
+      "label": "Labor status",
+      "evidence": [
+        {
+          "claim_id": "C-000050",
+          "campaign": "R03",
+          "statement": "Agrarian records discussed by the authors describe temporary migration among estates according to production needs.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "Ameca valley",
+            "date_range": "early 20th century",
+            "actors": "temporary agricultural workers",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000131",
+              "locator": "HTML lines 94–96",
+              "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000052",
+          "campaign": "R03",
+          "statement": "The authors describe a diversified crop economy and workers operating as day laborers, resident estate laborers or cultivators of small plots.",
+          "scope": {
+            "scope_id": "R03-V",
+            "place": "El Cabezón, Ameca",
+            "date_range": "1930s",
+            "actors": "rural workers",
+            "comparison_context": "bounded local evidence; not regional norm"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000131",
+              "locator": "HTML lines 154–158",
+              "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000259",
+          "campaign": "R11",
+          "statement": "Peniche interprets advance debts as a mechanism for retaining labor on henequen haciendas.",
+          "scope": {
+            "scope_id": "R11-U",
+            "place": "Umán, Yucatán",
+            "date_range": "1880–1900"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000286",
+              "locator": "introduction, lines 3–6",
+              "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000265",
+          "campaign": "R12",
+          "statement": "The study describes movement from the Chiapas highlands and Central America, including Mam workers, to agricultural estates.",
+          "scope": {
+            "scope_id": "R12-S",
+            "place": "Soconusco and Mam cross-border labor",
+            "date_range": "late nineteenth century onward"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000292",
+              "locator": "indexed historical discussion",
+              "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+              "access_level": "search_excerpt"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Jalisco estate movement, Yucatán debt retention and Soconusco labor migration involve different constraints on mobility.",
+      "alternative_explanation": "Movement alone cannot distinguish coercion from choice.",
+      "evidence_needed": "Compare contracts, debts and workers' accounts by period."
+    },
+    {
+      "id": "X03-CE02",
+      "label": "Mixed livelihoods",
+      "evidence": [
+        {
+          "claim_id": "C-000219",
+          "campaign": "R05",
+          "statement": "The author describes lakeshore fishing as complementary to farming or craft work in some communities.",
+          "scope": {
+            "scope_id": "R05-L",
+            "place": "Pátzcuaro lake region",
+            "date_range": "Historical and contemporary contexts distinguished in study"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000257",
+              "locator": "Pesca, PDF p. 65",
+              "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000220",
+          "campaign": "R05",
+          "statement": "The account describes family fishing and community regulation of access in lakeside settlements.",
+          "scope": {
+            "scope_id": "R05-L",
+            "place": "Pátzcuaro lake region",
+            "date_range": "Historical and contemporary contexts distinguished in study"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000257",
+              "locator": "Pesca, PDF p. 65",
+              "url": "https://www.nacionmulticultural.unam.mx/secciones/extension-difusion/libros-acceso-abierto/libro-hacia-nacion-purepecha.pdf",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000241",
+          "campaign": "R08",
+          "statement": "Basurto argues that Comcaac fishers could have incentives to admit outsiders as well as to restrict access to fishing areas.",
+          "scope": {
+            "scope_id": "R08-C",
+            "place": "Comcaac, Sonora",
+            "date_range": "2000–2001 fieldwork"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000271",
+              "locator": "Resultados and Discusión",
+              "url": "https://www.imipas.gob.mx/portal/Publicaciones/Memorias/2002-I-Foro-Cientifico-de-Pesca-Riberena-en-Guaymas.pdf?download=#page=52",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Lakeshore fishing and Comcaac access management show different relations between work and local rules.",
+      "alternative_explanation": "A fishery-specific rule cannot explain all household income.",
+      "evidence_needed": "Seek household budgets and seasonally dated interviews."
+    },
+    {
+      "id": "X03-CE03",
+      "label": "Gender and recorded work",
+      "evidence": [
+        {
+          "claim_id": "C-000018",
+          "campaign": "R01",
+          "statement": "The historian reports that women confined in the Casa de Recogidas prepared food for prisoners of Guadalajara's royal jail from 1759, continuing after a change in administration.",
+          "scope": {
+            "place": "Guadalajara, Casa de Recogidas",
+            "date_range": "1759 onward",
+            "actors": "institutional directors, confined women and officials",
+            "comparison_context": "urban institutional counterexample; not ordinary household sample"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000119",
+              "locator": "Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69",
+              "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000019",
+          "campaign": "R01",
+          "statement": "In 1792 the director Cayetana de Silva reportedly requested a police roundup of women to replace ill workers in the institution.",
+          "scope": {
+            "place": "Guadalajara, Casa de Recogidas",
+            "date_range": "1792",
+            "actors": "institutional directors, confined women and officials",
+            "comparison_context": "urban institutional counterexample; not ordinary household sample"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000119",
+              "locator": "Section El juez protector y otros actores intermedios, note 41",
+              "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000234",
+          "campaign": "R07",
+          "statement": "Cantú Elizondo and Saldaña Martínez discuss women's work in production and provisioning in Nuevo León.",
+          "scope": {
+            "scope_id": "R07-N",
+            "place": "Nuevo León",
+            "date_range": "nineteenth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000267",
+              "locator": "p. 68, abstract",
+              "url": "https://sillares.uanl.mx/index.php/s/article/download/149/118/1005",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000235",
+          "campaign": "R07",
+          "statement": "The study reports women owning piloncillo-producing establishments in several Nuevo León localities.",
+          "scope": {
+            "scope_id": "R07-N",
+            "place": "Nuevo León",
+            "date_range": "nineteenth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000267",
+              "locator": "pp. 96–98, table and discussion, lines 866–898",
+              "url": "https://sillares.uanl.mx/index.php/s/article/download/149/118/1005",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000247",
+          "campaign": "R09",
+          "statement": "The report attributes to Gil a finding from the 1864 register that migrant women worked in domestic service, laundry and other occupations.",
+          "scope": {
+            "scope_id": "R09-V",
+            "place": "Port of Veracruz",
+            "date_range": "eighteenth and nineteenth centuries"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000277",
+              "locator": "lines 30–32",
+              "url": "https://www.uv.mx/prensa/general/analizan-en-la-uv-migracion-femenina-en-los-siglos-xviii-y-xix/",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Institutional food labor, recorded ownership and migrant women's occupations illuminate different positions in work systems.",
+      "alternative_explanation": "Ownership and institutional assignments omit much unpaid labor.",
+      "evidence_needed": "Compare occupational registers with household and institutional records."
+    }
+  ],
+  "limitations": [
+    "Evidence mixes historical interpretation, reported observations and a conference report."
+  ]
+}
