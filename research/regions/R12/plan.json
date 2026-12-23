@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign": "R12",
+  "candidate": "F12",
+  "scopes": [
+    {
+      "id": "R12-A",
+      "label": "Tsotsil and Tseltal communities, Altos de Chiapas",
+      "period": "colonial to nineteenth century"
+    },
+    {
+      "id": "R12-T",
+      "label": "Tapilula and Rayón, Chiapas",
+      "period": "contemporary fieldwork as reported"
+    },
+    {
+      "id": "R12-S",
+      "label": "Soconusco and Mam cross-border labor",
+      "period": "late nineteenth century onward"
+    }
+  ],
+  "note": "Keep local accounts and historical periods distinct."
+}
