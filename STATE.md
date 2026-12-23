@@ -47,3 +47,5 @@ R05.1–4 bounded audit complete: 6 new claims, 5 routes including A07 reuse, 9/
 R06.1–4 bounded audit complete: 6 claims, 6 routes, 4/45 bounded cells and six comparisons. F06 remains candidate; core evidence is urban food infrastructure, with Toluca and Indigenous neighborhoods lead-only. No edges promoted. See research/regions/R06/DOSSIER.md and audit.json. 29/51 campaigns complete as bounded records. Next R07 northern frontier and northeast. Next unused claim C-000230.
 
 R07.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 comparisons. F07 remains candidate; no edges promoted. See research/regions/R07/DOSSIER.md and audit.json. 30/51 campaigns complete as bounded records. Next R08 Sonora/Sinaloa northwest. Next unused claim C-000236.
+
+R08.1–4 bounded audit complete: 6 claims, 5 routes, 4/45 bounded cells and 6 comparisons. F08 remains candidate; no edges promoted. Two selected PDFs and three search-only routes. See research/regions/R08/DOSSIER.md and audit.json. 31/51 campaigns complete as bounded records. Next R09 Veracruz/Gulf. Next unused claim C-000242.
