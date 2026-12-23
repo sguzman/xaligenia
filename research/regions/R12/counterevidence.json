@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "campaign": "R12",
+  "substep": "R12.3",
+  "checks": [
+    {
+      "id": "CE-R12-01",
+      "source_ids": [
+        "S-000290"
+      ],
+      "claim_ids": [
+        "C-000260"
+      ],
+      "result": "Institutional continuity is presented as a hypothesis requiring historical evidence."
+    },
+    {
+      "id": "CE-R12-02",
+      "source_ids": [
+        "S-000290"
+      ],
+      "claim_ids": [
+        "C-000261"
+      ],
+      "result": "Chamula and Zinacantán cannot be treated as identical."
+    },
+    {
+      "id": "CE-R12-03",
+      "source_ids": [
+        "S-000291"
+      ],
+      "claim_ids": [
+        "C-000262"
+      ],
+      "result": "Two linked communities cannot represent all Chiapas exchanges."
+    },
+    {
+      "id": "CE-R12-04",
+      "source_ids": [
+        "S-000291"
+      ],
+      "claim_ids": [
+        "C-000263"
+      ],
+      "result": "Participation beyond farming complicates a purely agrarian account."
+    },
+    {
+      "id": "CE-R12-05",
+      "source_ids": [
+        "S-000292"
+      ],
+      "claim_ids": [
+        "C-000264"
+      ],
+      "result": "The date is approximate and may differ across estates."
+    },
+    {
+      "id": "CE-R12-06",
+      "source_ids": [
+        "S-000292"
+      ],
+      "claim_ids": [
+        "C-000265"
+      ],
+      "result": "Coercion and voluntary movement require separate investigation."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
