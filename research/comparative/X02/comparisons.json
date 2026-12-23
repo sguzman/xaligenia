@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "campaign": "X02",
+  "topic": "Belief and ritual",
+  "status": "bounded comparative review",
+  "comparisons": [
+    {
+      "id": "X02-CE01",
+      "label": "Corporate support and festivities",
+      "evidence": [
+        {
+          "claim_id": "C-000004",
+          "campaign": "R01",
+          "statement": "The researchers identify expenditures supporting sick and impoverished people and religious services.",
+          "scope": {
+            "place": "San Gaspar and Zalatitán",
+            "date_range": "1672–1683",
+            "actors": "confraternities",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.19, expense categories 1–2",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000005",
+          "campaign": "R01",
+          "statement": "The accounts distinguish local Marian feast dates and document costs of hospitality, music and pyrotechnics.",
+          "scope": {
+            "place": "San Gaspar and Zalatitán",
+            "date_range": "1672–1683",
+            "actors": "confraternities",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.19, expense category 3",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000008",
+          "campaign": "R01",
+          "statement": "Monthly receipts in one annual report bear confirmation from four offices.",
+          "scope": {
+            "place": "San Gaspar",
+            "date_range": "1673",
+            "actors": "confraternity officers",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.20, paragraph on signatures",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000009",
+          "campaign": "R01",
+          "statement": "One report alternates income contributions between town and confraternity.",
+          "scope": {
+            "place": "Zalatitán",
+            "date_range": "1681",
+            "actors": "confraternity and town",
+            "comparison_context": "neighboring communities"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000070",
+              "locator": "p.20, paragraph on alternating income",
+              "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+              "access_level": "secondary_passage"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Atemajac accounts connect religious services, hospitality and collective financing.",
+      "alternative_explanation": "Account entries may omit unpaid work.",
+      "evidence_needed": "Compare accounts and local testimony for the same feast."
+    },
+    {
+      "id": "X02-CE02",
+      "label": "Reciprocity in different settings",
+      "evidence": [
+        {
+          "claim_id": "C-000248",
+          "campaign": "R10",
+          "statement": "The Isthmus account describes guna contributions and guendalizaa work in supporting festivities.",
+          "scope": {
+            "scope_id": "R10-I",
+            "place": "Zapotec Isthmus, including Juchitán",
+            "date_range": "as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000280",
+              "locator": "lines 5–8",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000249",
+          "campaign": "R10",
+          "statement": "The account describes mayordomos and guzanas in the organization of velas.",
+          "scope": {
+            "scope_id": "R10-I",
+            "place": "Zapotec Isthmus, including Juchitán",
+            "date_range": "as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000280",
+              "locator": "lines 9–10",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000256",
+          "campaign": "R11",
+          "statement": "The project describes companies organizing guards and patronal fiestas in selected cruzoob communities.",
+          "scope": {
+            "scope_id": "R11-Q",
+            "place": "Maya communities in Quintana Roo",
+            "date_range": "late twentieth-century fieldwork"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000285",
+              "locator": "p. 33, lines 51–53",
+              "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000262",
+          "campaign": "R12",
+          "statement": "Lisbona Guillén describes exchanges of sacred images between Tapilula and Rayón through commitments among cargueros.",
+          "scope": {
+            "scope_id": "R12-T",
+            "place": "Tapilula and Rayón, Chiapas",
+            "date_range": "contemporary fieldwork as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000291",
+              "locator": "indexed abstract",
+              "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+              "access_level": "search_excerpt"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Isthmus contributions, selected Quintana Roo companies and Chiapas image exchanges show different forms of organized participation.",
+      "alternative_explanation": "Similar coordination can arise independently under different institutions.",
+      "evidence_needed": "Compare dated local rules, roles and participants."
+    },
+    {
+      "id": "X02-CE03",
+      "label": "Change and interpretation",
+      "evidence": [
+        {
+          "claim_id": "C-000238",
+          "campaign": "R08",
+          "statement": "Olmos distinguishes Christian and possibly pre-Hispanic figures in his interpretation of Yaqui musical origins.",
+          "scope": {
+            "scope_id": "R08-Y",
+            "place": "Yaqui/Yoeme, Sonora",
+            "date_range": "published ethnographic interpretation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000270",
+              "locator": "p. 149",
+              "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000239",
+          "campaign": "R08",
+          "statement": "Olmos reports distinct origin attributions for string instruments and for flute and drum in the Yaqui accounts he discusses.",
+          "scope": {
+            "scope_id": "R08-Y",
+            "place": "Yaqui/Yoeme, Sonora",
+            "date_range": "published ethnographic interpretation"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000270",
+              "locator": "p. 149",
+              "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000242",
+          "campaign": "R09",
+          "statement": "Velazquez Mabarak Sonderegger describes the Movimiento Jaranero as a collective concerned with research and revitalization emerging in the 1980s.",
+          "scope": {
+            "scope_id": "R09-S",
+            "place": "Sotavento jarocho",
+            "date_range": "twentieth century"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000275",
+              "locator": "abstract, lines 17–18",
+              "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+              "access_level": "secondary_passage"
+            }
+          ]
+        },
+        {
+          "claim_id": "C-000244",
+          "campaign": "R09",
+          "statement": "Enríquez Andrade distinguishes the Pilato's role in the tree-cutting ceremony from participation in the aerial dance.",
+          "scope": {
+            "scope_id": "R09-P",
+            "place": "Papantla, Totonac region",
+            "date_range": "fieldwork as reported"
+          },
+          "source_refs": [
+            {
+              "source_id": "S-000276",
+              "locator": "search excerpt, discussion of ritual del palo",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+              "access_level": "search_excerpt"
+            }
+          ]
+        }
+      ],
+      "interpretation": "Yaqui origin interpretations, Sotavento revitalization and Papantla ritual roles show why ceremony and historical change require separate documentation.",
+      "alternative_explanation": "Scholarly interpretations and revival projects may reshape what is recorded.",
+      "evidence_needed": "Check community accounts and dated records of practice."
+    }
+  ],
+  "limitations": [
+    "Several cases rely on selected passages or indexed summaries; no common religious origin established."
+  ]
+}
