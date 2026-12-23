@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign": "A11",
+  "substep": "A11.4",
+  "checks": {
+    "unique": true,
+    "rows": true,
+    "sources": true,
+    "comparisons": true
+  },
+  "counts": {
+    "claims": 6,
+    "sources": 6,
+    "bounded_cells": 3,
+    "total_cells": 45,
+    "comparisons": 6,
+    "matched_pairs": 0
+  },
+  "decision": "O11 candidate; no edges promoted",
+  "publication_ready": false,
+  "limitations": [
+    "Yaqui and several other northern communities remain source leads only.",
+    "Mural representations do not establish community practices."
+  ]
+}
