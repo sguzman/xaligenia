@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "campaign": "X09",
+  "comparisons": 4,
+  "distinct_claims": 17,
+  "all_claims_resolve": true,
+  "edges_promoted": 0,
+  "publication_ready": false,
+  "limitations": [
+    "Internal audit of existing evidence. It does not substitute for archival or community verification."
+  ]
+}
