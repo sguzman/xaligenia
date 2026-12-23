@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R09",
+  "routes": [
+    {
+      "id": "S-000275",
+      "citation": "Melba Ali Velazquez Mabarak Sonderegger, El fandango jarocho y el Movimiento Jaranero",
+      "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+      "outcome": "selected_pdf_text_read",
+      "note": "Abstract and section 1.1"
+    },
+    {
+      "id": "S-000276",
+      "citation": "Héctor Manuel Enríquez Andrade, El Pilato totonaco. El guardián de la tradición",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+      "outcome": "search_excerpt",
+      "note": "Search returned passages on Papantla; page open failed"
+    },
+    {
+      "id": "S-000277",
+      "citation": "Universidad Veracruzana, Analizan en la UV migración femenina en los siglos XVIII y XIX",
+      "url": "https://www.uv.mx/prensa/general/analizan-en-la-uv-migracion-femenina-en-los-siglos-xviii-y-xix/",
+      "outcome": "selected_web_text_read",
+      "note": "Conference report, lines 20–39"
+    },
+    {
+      "id": "S-000278",
+      "citation": "Gerardo Manuel Medina Reyes, Movimiento de pasajeros a través del Atlántico",
+      "url": "https://ru.historicas.unam.mx/handle/20.500.12525/2662",
+      "outcome": "search_abstract_only",
+      "note": "Repository abstract; full work not inspected"
+    },
+    {
+      "id": "S-000279",
+      "citation": "Luisa Villani, La Danza de los Voladores entre Costa y Sierra totonacas",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/23503",
+      "outcome": "search_abstract_only",
+      "note": "Journal abstract indexed"
+    }
+  ]
+}
