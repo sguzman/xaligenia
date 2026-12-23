@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "campaign": "A05",
+  "substep": "A05.3",
+  "as_of": "2026-12-23",
+  "scope": "Internal comparison of selected published passages and recorded access limits",
+  "checks": [
+    {
+      "id": "CE-A05-01",
+      "claim_ids": [
+        "C-000162",
+        "C-000163"
+      ],
+      "source_ids": [
+        "S-000211"
+      ],
+      "result": "Firm counts and employed men's occupational shares use different units. The firm definition excludes artisans and street vendors, and the occupational data contradict a universal merchant narrative.",
+      "decision": "Retain bounded claims; no transmission edge."
+    },
+    {
+      "id": "CE-A05-02",
+      "claim_ids": [
+        "C-000164",
+        "C-000162"
+      ],
+      "source_ids": [
+        "S-000211"
+      ],
+      "result": "Inventory coverage is incomplete and missing assets are imputed. The estimates cannot be read as a census of observed assets.",
+      "decision": "Retain bounded claims; no transmission edge."
+    },
+    {
+      "id": "CE-A05-03",
+      "claim_ids": [
+        "C-000165",
+        "C-000166"
+      ],
+      "source_ids": [
+        "S-000211"
+      ],
+      "result": "Birthplaces were located for 592 of 780 business figures. Sector associations concern this selected urban group; origin-region training, recruitment and local opportunity remain competing explanations.",
+      "decision": "Retain bounded claims; no transmission edge."
+    },
+    {
+      "id": "CE-A05-04",
+      "claim_ids": [
+        "C-000167",
+        "C-000168"
+      ],
+      "source_ids": [
+        "S-000211"
+      ],
+      "result": "Recent arrival and hometown ties are compatible with selective recruitment. They do not establish a practice transmitted from a linked Galician or Asturian household.",
+      "decision": "Retain bounded claims; no transmission edge."
+    },
+    {
+      "id": "CE-A05-05",
+      "claim_ids": [
+        "C-000161",
+        "C-000163"
+      ],
+      "source_ids": [
+        "S-000211"
+      ],
+      "result": "Consular inventories were assembled for possible compensation and protection during revolutionary disruption. Legal nationality and registration shaped inclusion; women and unregistered workers are not covered by the male occupational figures.",
+      "decision": "Retain bounded claims; no transmission edge."
+    },
+    {
+      "id": "CE-A05-06",
+      "claim_ids": [
+        "C-000166",
+        "C-000168"
+      ],
+      "source_ids": [
+        "S-000212",
+        "S-000213"
+      ],
+      "result": "The Asturian press study is a search-level lead only. Association and press participation cannot yet corroborate individual household practices or a Jalisco destination. The civil catalog lead does not identify migrants.",
+      "decision": "Retain bounded claims; no transmission edge."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "not_met",
+        "note": "No origin household record inspected."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Regional birthplaces reported for selected Mexico City entrepreneurs; individual Jalisco migration unverified."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Mexico City activities described; no linked Jalisco household."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No dated practice matched across linked households."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "No independent matched comparisons excluding selection and local opportunity."
+      }
+    ]
+  },
+  "missing_voices": [
+    "Women and unregistered workers",
+    "Rural households in Galicia and Asturias",
+    "Jalisco migrants and descendants"
+  ]
+}
