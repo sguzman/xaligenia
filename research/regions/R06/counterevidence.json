@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "campaign": "R06",
+  "substep": "R06.3",
+  "checks": [
+    {
+      "id": "CE-R06-01",
+      "source_ids": [
+        "S-000260"
+      ],
+      "result": "Street food infrastructure describes public settings and cannot establish household diets."
+    },
+    {
+      "id": "CE-R06-02",
+      "source_ids": [
+        "S-000260"
+      ],
+      "result": "The changing market setting may reflect regulation and urban growth."
+    },
+    {
+      "id": "CE-R06-03",
+      "source_ids": [
+        "S-000260"
+      ],
+      "result": "Food sale and consumption involve different actors and units."
+    },
+    {
+      "id": "CE-R06-04",
+      "source_ids": [
+        "S-000261"
+      ],
+      "result": "The housing study proposes a hypothesis using owner and tribute registers; direct text remains unverified."
+    },
+    {
+      "id": "CE-R06-05",
+      "source_ids": [
+        "S-000262",
+        "S-000263"
+      ],
+      "result": "The market and water studies remain search-level leads."
+    },
+    {
+      "id": "CE-R06-06",
+      "source_ids": [
+        "S-000264"
+      ],
+      "result": "Toluca wills require separate local and chronological analysis; the review is a lead."
+    }
+  ],
+  "matched_pairs": 0,
+  "edge_promoted": false
+}
