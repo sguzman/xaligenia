@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "campaign": "R01",
+      "candidate": "F01",
+      "audit": "research/regions/R01/audit.json",
+      "scope_reference": "research/regions/R01/DOSSIER.md",
+      "counts": {
+        "claims": 20,
+        "documented_reports": 19,
+        "candidate_claims": 1,
+        "work_clusters": 5,
+        "coverage": {
+          "lead_only": 5,
+          "bounded_observation": 9,
+          "not_searched": 1
+        },
+        "archive_record_leads": 11,
+        "primary_scans_inspected": 0,
+        "edited_primary_texts_inspected": 1,
+        "comparison_checks": 7
+      },
+      "decision": {
+        "candidate_id": "F01",
+        "status": "candidate",
+        "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+        "publication_ready": false,
+        "transmission_edges_promoted": 0,
+        "perception_edges_promoted": 0
+      },
+      "limitations": []
+    },
+    {
+      "campaign": "R02",
+      "candidate": "F02",
+      "audit": "research/regions/R02/audit.json",
+      "scope_reference": "research/regions/R02/plan.json",
+      "counts": {
+        "claims": 22,
+        "documented_reports": 19,
+        "candidate_claims": 3,
+        "work_clusters": 6,
+        "authors": 5,
+        "numerical_observations": 7,
+        "coverage": {
+          "bounded_observation": 9,
+          "not_searched": 5,
+          "lead_only": 1
+        },
+        "comparison_checks": 7,
+        "primary_manuscripts_inspected": 0
+      },
+      "decision": {
+        "candidate_id": "F02",
+        "status": "candidate",
+        "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+        "publication_ready": false,
+        "transmission_edges_promoted": 0,
+        "perception_edges_promoted": 0
+      },
+      "limitations": []
+    },
+    {
+      "campaign": "R03",
+      "candidate": "F03",
+      "audit": "research/regions/R03/audit.json",
+      "scope_reference": "research/regions/R03/plan.json",
+      "counts": {
+        "claims": 26,
+        "documented_reports": 25,
+        "candidate_claims": 1,
+        "reused_claims": 3,
+        "work_clusters": 8,
+        "coverage_by_scope": {
+          "R03-V": {
+            "not_searched": 7,
+            "bounded_observation": 8
+          },
+          "R03-S": {
+            "bounded_observation": 7,
+            "not_searched": 8
+          },
+          "R03-C": {
+            "bounded_observation": 5,
+            "not_searched": 10
+          }
+        },
+        "comparison_checks": 7,
+        "primary_manuscripts_inspected": 0
+      },
+      "decision": {
+        "candidate_id": "F03",
+        "status": "candidate",
+        "role": "provisional comparison umbrella with Valles, southern and coastal scopes; no evidence sufficient for formal folkway split",
+        "campaign_completion": "bounded_pilot_complete_not_formation_validated",
+        "publication_ready": false,
+        "transmission_edges_promoted": 0,
+        "perception_edges_promoted": 0
+      },
+      "limitations": []
+    },
+    {
+      "campaign": "R04",
+      "candidate": "F04",
+      "audit": "research/regions/R04/audit.json",
+      "scope_reference": "research/regions/R04/plan.json",
+      "counts": {
+        "claims": 8,
+        "sources": 6,
+        "bounded_cells": 4,
+        "total_cells": 45,
+        "comparisons": 6,
+        "originals_inspected": 0
+      },
+      "decision": "F04 candidate; no transmission or perception edges promoted",
+      "limitations": [
+        "Selected introductions and summaries dominate the evidence.",
+        "Three different periods and localities cannot establish a shared regional formation.",
+        "No original notarial or community records inspected."
+      ]
+    },
+    {
+      "campaign": "R05",
+      "candidate": "F05",
+      "audit": "research/regions/R05/audit.json",
+      "scope_reference": "research/regions/R05/plan.json",
+      "counts": {
+        "new_claims": 6,
+        "sources": 5,
+        "bounded_cells": 9,
+        "total_cells": 60,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F05 candidate; no edges promoted",
+      "limitations": [
+        "Sierra observations reused from A07.",
+        "Morelia remains a lead.",
+        "No originals inspected or historical continuity established."
+      ]
+    },
+    {
+      "campaign": "R06",
+      "candidate": "F06",
+      "audit": "research/regions/R06/audit.json",
+      "scope_reference": "research/regions/R06/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 6,
+        "bounded_cells": 4,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F06 candidate; no edges promoted",
+      "limitations": [
+        "Core evidence concentrates on urban food infrastructure.",
+        "Toluca and Indigenous neighborhoods remain leads.",
+        "Visual source described through scholar's text; no image independently inspected."
+      ]
+    },
+    {
+      "campaign": "R07",
+      "candidate": "F07",
+      "audit": "research/regions/R07/audit.json",
+      "scope_reference": "research/regions/R07/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 4,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F07 candidate; no edges promoted",
+      "limitations": [
+        "Three routes are search-only or selected passages; no original records inspected.",
+        "Coverage is sparse and cannot establish a common frontier formation."
+      ]
+    },
+    {
+      "campaign": "R08",
+      "candidate": "F08",
+      "audit": "research/regions/R08/audit.json",
+      "scope_reference": "research/regions/R08/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 4,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F08 candidate; no edges promoted",
+      "limitations": [
+        "Three routes are search-only or excerpts.",
+        "No originals inspected; sparse coverage."
+      ]
+    },
+    {
+      "campaign": "R09",
+      "candidate": "F09",
+      "audit": "research/regions/R09/audit.json",
+      "scope_reference": "research/regions/R09/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 4,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F09 candidate; no edges promoted",
+      "limitations": [
+        "Papantla evidence is a search excerpt; port evidence is a conference report.",
+        "Original registers and field notes not inspected."
+      ]
+    },
+    {
+      "campaign": "R10",
+      "candidate": "F10",
+      "audit": "research/regions/R10/audit.json",
+      "scope_reference": "research/regions/R10/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 3,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F10 candidate; no edges promoted",
+      "limitations": [
+        "Mixtec evidence is search-excerpt only. Original testimony and records were not inspected."
+      ]
+    },
+    {
+      "campaign": "R11",
+      "candidate": "F11",
+      "audit": "research/regions/R11/audit.json",
+      "scope_reference": "research/regions/R11/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 6,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F11 candidate; no edges promoted",
+      "limitations": [
+        "Two routes are abstract or excerpt only. Original parish registers and field notes were not inspected."
+      ]
+    },
+    {
+      "campaign": "R12",
+      "candidate": "F12",
+      "audit": "research/regions/R12/audit.json",
+      "scope_reference": "research/regions/R12/plan.json",
+      "counts": {
+        "claims": 6,
+        "sources": 5,
+        "bounded_cells": 5,
+        "total_cells": 45,
+        "comparisons": 6,
+        "matched_pairs": 0
+      },
+      "decision": "F12 candidate; no edges promoted",
+      "limitations": [
+        "Only Palomo Infante's selected PDF passages were opened. Other routes remain indexed excerpts or abstracts; no original records inspected."
+      ]
+    }
+  ]
+}
