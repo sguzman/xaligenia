@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "campaign": "A04",
+  "substep": "A04.3",
+  "as_of": "2026-12-23",
+  "scope": "Selected published scholarship; no original manuscripts inspected",
+  "checks": [
+    {
+      "id": "CE-A04-01",
+      "claim_ids": [
+        "C-000152",
+        "C-000153",
+        "C-000154",
+        "C-000155"
+      ],
+      "source_ids": [
+        "S-000205"
+      ],
+      "result": "The chapel and confraternity show organized devotion among named patrons and members. Religious orders, urban patronage and institutional authorization also explain the form of the association. Membership cannot represent all Basque residents.",
+      "decision": "Retain bounded observations; no transmission edge."
+    },
+    {
+      "id": "CE-A04-02",
+      "claim_ids": [
+        "C-000156",
+        "C-000157"
+      ],
+      "source_ids": [
+        "S-000205"
+      ],
+      "result": "Vizcarra's marriages and acquisitions connect mining wealth, property and family alliances. Wealth and local marriage markets offer alternatives to a region-specific inheritance pattern. His birthplace and reported ancestry must remain distinct.",
+      "decision": "Retain bounded observations; no transmission edge."
+    },
+    {
+      "id": "CE-A04-03",
+      "claim_ids": [
+        "C-000158"
+      ],
+      "source_ids": [
+        "S-000205"
+      ],
+      "result": "Shared retablo features support a regional artistic connection. The author considers distinct workshops probable. Patron relationships and circulation of designs are alternatives to a single workshop or direct Iberian transfer.",
+      "decision": "Retain bounded observations; no transmission edge."
+    },
+    {
+      "id": "CE-A04-04",
+      "claim_ids": [
+        "C-000159",
+        "C-000160"
+      ],
+      "source_ids": [
+        "S-000208"
+      ],
+      "result": "The Jugo–Urkidi account concerns northern landed elites. Its broad merchant recruitment model is interpretive and applied to other Spaniards as well. Property control estimates lack an independently checked denominator or underlying deeds.",
+      "decision": "Retain bounded observations; no transmission edge."
+    },
+    {
+      "id": "CE-A04-05",
+      "claim_ids": [
+        "C-000159"
+      ],
+      "source_ids": [
+        "S-000206",
+        "S-000208"
+      ],
+      "result": "Scott's 1624 Echeberría testament case places Navarrese obligations in a different transatlantic setting. Litigation selects disputed wills; pious bequests can reflect legal convention and changing family memories. No Jalisco residence follows.",
+      "decision": "Retain bounded observations; no transmission edge."
+    },
+    {
+      "id": "CE-A04-06",
+      "claim_ids": [
+        "C-000152",
+        "C-000160"
+      ],
+      "source_ids": [
+        "S-000203",
+        "S-000204",
+        "S-000207"
+      ],
+      "result": "Chihuahua political networks, Jaso's Lower Navarre trajectory and the 1726 Navarre enumeration are abstract-level leads here. Distinct jurisdictions, source selection and periods prevent pooled claims. Full texts and original records remain needed for a matched comparison.",
+      "decision": "Retain bounded observations; no transmission edge."
+    }
+  ],
+  "bridge": {
+    "status": "not_established",
+    "matched_pairs": 0,
+    "edge_promoted": false,
+    "requirements": [
+      {
+        "id": "B1",
+        "status": "partial",
+        "note": "Navarre household and testament evidence is selective; no matched origin household."
+      },
+      {
+        "id": "B2",
+        "status": "partial",
+        "note": "Named migration leads exist; Jaso abstract does not establish Jalisco residence."
+      },
+      {
+        "id": "B3",
+        "status": "partial",
+        "note": "Guadalajara patronage documented through secondary account; individual origin records unverified."
+      },
+      {
+        "id": "B4",
+        "status": "not_met",
+        "note": "No same dated practice in linked origin and destination households."
+      },
+      {
+        "id": "B5",
+        "status": "not_met",
+        "note": "No independent matched comparisons excluding institutional and class explanations."
+      }
+    ]
+  },
+  "access": [
+    "S-000205 selected text rechecked through alternative published versions; same article.",
+    "S-000206 PDF text pp.55–61 consulted; no original or page image checked.",
+    "S-000203, S-000204 and S-000207 abstracts only.",
+    "S-000208 interpretive essay; no underlying deeds inspected."
+  ],
+  "missing_voices": [
+    "Women and workers outside elite networks",
+    "Nonmembers and less wealthy households",
+    "Original parish, notarial and migration records"
+  ],
+  "decision": "O04 remains candidate; no transmission or perception edges promoted."
+}
