@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "campaign": "R08",
+  "routes": [
+    {
+      "id": "S-000270",
+      "citation": "Miguel Olmos Aguilera, El origen del mundo en la estética de la música tradicional del noroeste de México",
+      "url": "https://www.revistas.unam.mx/index.php/antropologia/article/download/23392/pdf_751",
+      "outcome": "selected_pdf_text_read",
+      "note": "pp. 149–152, comparative discussion and footnote 7"
+    },
+    {
+      "id": "S-000271",
+      "citation": "Xavier Basurto, Estrategias comunitarias de control de acceso a recursos pesqueros artesanales",
+      "url": "https://www.imipas.gob.mx/portal/Publicaciones/Memorias/2002-I-Foro-Cientifico-de-Pesca-Riberena-en-Guaymas.pdf?download=#page=52",
+      "outcome": "selected_pdf_text_read",
+      "note": "Proceedings, methods and results, lines 1401–1424"
+    },
+    {
+      "id": "S-000272",
+      "citation": "La construcción social del tiempo circular y el espacio concéntrico y reticular en la ritualidad yaqui",
+      "url": "https://revistas.inah.gob.mx/index.php/nuevaantropologia/article/view/24598",
+      "outcome": "search_abstract_only",
+      "note": "Indexed abstract; full text not opened"
+    },
+    {
+      "id": "S-000273",
+      "citation": "INPI, Etnografía del pueblo mayo de Sinaloa y Sonora",
+      "url": "https://www.gob.mx/inpi/articulos/etnografia-de-los-mayos-de-sonora",
+      "outcome": "search_excerpt",
+      "note": "Search returned substantial excerpts; page open failed"
+    },
+    {
+      "id": "S-000274",
+      "citation": "Situación de la agricultura de mayos y mestizos del Norte de Sinaloa, México",
+      "url": "https://www.scielo.org.mx/scielo.php?pid=S1870-54722017000400577&script=sci_arttext_plus",
+      "outcome": "search_excerpt",
+      "note": "Search excerpts only; full text not verified"
+    }
+  ]
+}
