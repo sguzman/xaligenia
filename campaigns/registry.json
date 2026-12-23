@@ -288,11 +288,15 @@
       ],
       "execution_plan": "research/ancestral/A05/plan.json",
       "substep_status": {
-        "A05.1": "complete_bounded_access_test"
+        "A05.1": "complete_bounded_access_test",
+        "A05.2": "complete_bounded_claim_extraction"
       },
       "outputs": [
         "research/ancestral/A05/plan.json",
-        "research/ancestral/A05/access.json"
+        "research/ancestral/A05/access.json",
+        "research/ancestral/A05/claims.json",
+        "research/ancestral/A05/coverage.csv",
+        "research/ancestral/A05/evidence-notes.md"
       ]
     },
     {

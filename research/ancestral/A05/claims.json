@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "campaign": "A05",
+  "substep": "A05.2",
+  "as_of": "2026-12-23",
+  "claims": [
+    {
+      "id": "C-000161",
+      "claim_type": "attributed_historical_report",
+      "statement": "Moreno Lázaro studies Spanish business activity in Mexico City during 1913–1915 using consular inventories and later reparations records.",
+      "scope": {
+        "scope_id": "A05-M",
+        "place": "Mexico City / Federal District",
+        "date_range": "1913–1915",
+        "actors": "Spanish-origin business figures and employed adult men",
+        "comparison_context": "External destination comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000211",
+          "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+          "locator": "lines 60–68",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "economic history",
+          "author_or_speaker": "Javier Moreno Lázaro",
+          "original_language": "Spanish",
+          "independence_cluster": "Moreno-Lazaro-business",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One secondary study; business and occupational populations have different denominators. No Galicia-specific or Jalisco linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passages reviewed; underlying records not inspected."
+    },
+    {
+      "id": "C-000162",
+      "claim_type": "attributed_historical_report",
+      "statement": "The 1913 consular census supplemented by chamber records lists 780 Spanish firms owning 887 establishments in the Federal District, under a restrictive definition of firm.",
+      "scope": {
+        "scope_id": "A05-M",
+        "place": "Mexico City / Federal District",
+        "date_range": "1913–1915",
+        "actors": "Spanish-origin business figures and employed adult men",
+        "comparison_context": "External destination comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000211",
+          "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+          "locator": "lines 72–75",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "economic history",
+          "author_or_speaker": "Javier Moreno Lázaro",
+          "original_language": "Spanish",
+          "independence_cluster": "Moreno-Lazaro-business",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One secondary study; business and occupational populations have different denominators. No Galicia-specific or Jalisco linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passages reviewed; underlying records not inspected."
+    },
+    {
+      "id": "C-000163",
+      "claim_type": "attributed_historical_report",
+      "statement": "The author reports 16.3% merchants and 79.7% unskilled wage earners among employed adult men of Spanish origin in the Federal District; other categories account for the remainder.",
+      "scope": {
+        "scope_id": "A05-M",
+        "place": "Mexico City / Federal District",
+        "date_range": "1913–1915",
+        "actors": "Spanish-origin business figures and employed adult men",
+        "comparison_context": "External destination comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000211",
+          "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+          "locator": "lines 79–82",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "economic history",
+          "author_or_speaker": "Javier Moreno Lázaro",
+          "original_language": "Spanish",
+          "independence_cluster": "Moreno-Lazaro-business",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One secondary study; business and occupational populations have different denominators. No Galicia-specific or Jalisco linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passages reviewed; underlying records not inspected."
+    },
+    {
+      "id": "C-000164",
+      "claim_type": "attributed_historical_report",
+      "statement": "The author had inventories for 57.1% of 887 establishments and imputed subsector means for remaining cases in estimating assets.",
+      "scope": {
+        "scope_id": "A05-M",
+        "place": "Mexico City / Federal District",
+        "date_range": "1913–1915",
+        "actors": "Spanish-origin business figures and employed adult men",
+        "comparison_context": "External destination comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000211",
+          "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+          "locator": "lines 81–83",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "economic history",
+          "author_or_speaker": "Javier Moreno Lázaro",
+          "original_language": "Spanish",
+          "independence_cluster": "Moreno-Lazaro-business",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One secondary study; business and occupational populations have different denominators. No Galicia-specific or Jalisco linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passages reviewed; underlying records not inspected."
+    },
+    {
+      "id": "C-000165",
+      "claim_type": "attributed_historical_report",
+      "statement": "The study located birthplaces for 592 of 780 business figures and identifies Asturias and Cantabria as prominent origins within this selected group.",
+      "scope": {
+        "scope_id": "A05-M",
+        "place": "Mexico City / Federal District",
+        "date_range": "1913–1915",
+        "actors": "Spanish-origin business figures and employed adult men",
+        "comparison_context": "External destination comparison"
+      },
+      "dimension_ids": [
+        "D07"
+      ],
+      "evidence": [
+        {
+          "source_id": "S-000211",
+          "url": "https://alhe.mora.edu.mx/index.php/ALHE/article/download/313/382?inline=1",
+          "locator": "lines 92–96",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_account",
+          "genre": "economic history",
+          "author_or_speaker": "Javier Moreno Lázaro",
+          "original_language": "Spanish",
+          "independence_cluster": "Moreno-Lazaro-business",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One secondary study; business and occupational populations have different denominators. No Galicia-specific or Jalisco linkage established."
+      ],
+      "status": "documented",
+      "confidence_rationale": "Selected full-text passages reviewed; underlying records not inspected."
+    }
+  ]
+}
