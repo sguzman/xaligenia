@@ -206,22 +206,22 @@
   ],
   "build_checks": {
     "en": {
-      "print_pages": 14,
+      "print_pages": 12,
       "print_size_points": [
         432,
         648
       ],
       "epub_archive_valid": true,
-      "source_sha256": "83ed29f0ffee481fc095615cd3f11fdfbe8572ad2cd9e925e740386c1d5df97a"
+      "source_sha256": "ab8db685dc1f45a0f1f70f962f22c2fe42489340c40fe0b0a31af0cfcaf95233"
     },
     "es": {
-      "print_pages": 13,
+      "print_pages": 11,
       "print_size_points": [
         432,
         648
       ],
       "epub_archive_valid": true,
-      "source_sha256": "a4f2c1d23729b294dcb1e3cf7fc8f14f3568d833caaec04e961e46d860146f10"
+      "source_sha256": "7135af809b1a60177b57628670e84fb920d39cc4e2264cd52b961ebe817fffd0"
     },
     "pipeline_commit": "b701df031715f247957d27c0ff5df1473c096d27",
     "tests": "Three unittest cases passed, including quotation rendering. Both current manuscripts built locally after the renderer fix. ZIP integrity and mimetype checked; PDF dimensions and page counts inspected. No printer-specific preflight."
@@ -435,7 +435,7 @@
   ],
   "index_consistency": {
     "chapters_checked": 14,
-    "claim_marker_occurrences": 109,
+    "claim_marker_occurrences": 105,
     "unique_claim_ids": 60,
     "indexed_claim_ids": 60,
     "unresolved_claim_markers": [],
@@ -818,5 +818,19 @@
       "Removed a duplicated sentence in English chapter 5 and repeated examples in Spanish chapter 7."
     ],
     "verification": "Refreshed claim index and word counts. Three pipeline tests passed; both PDF and EPUB builds succeeded, ZIP integrity and page dimensions checked."
+  },
+  "register_adaptation": {
+    "date": "2026-12-24",
+    "profiles": [
+      "https://github.com/sguzman/lang-registers/blob/main/profiles/contemporary-academic/README.md",
+      "https://github.com/sguzman/lang-registers/blob/main/profiles/tapatio-guadalajara-spanish/README.md"
+    ],
+    "scope": "Rewrote all 14 chapters in the requested registers. Adapted Tapatío to composed historical exposition. Preserved each chapter's unique claim IDs and corrected the birthplace scope of C-000033 to Nueva Galicia.",
+    "verification": "Three pipeline tests passed. Both current editions built locally; EPUB ZIP integrity and 6x9 PDF dimensions checked. Earlier source checks apply to the cited claims. The revised prose has not received independent human review.",
+    "word_count_method": "Whitespace-delimited Markdown tokens, including headings and markers",
+    "words": {
+      "en": 2385,
+      "es": 2294
+    }
   }
 }
