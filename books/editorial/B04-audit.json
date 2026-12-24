@@ -457,7 +457,30 @@
     "indexed_abstract": [
       "S-000291"
     ],
-    "interpretation": "Indexed text helps check the wording of bounded claims but does not count as direct source opening or full independent review."
+    "interpretation": "Indexed text helps check the wording of bounded claims but does not count as direct source opening or full independent review.",
+    "additional_search": {
+      "date": "2026-12-24",
+      "findings": [
+        {
+          "source_id": "S-000276",
+          "result": "Indexed text explicitly distinguishes tree selection from flight; direct opening still failed."
+        },
+        {
+          "source_id": "S-000282",
+          "result": "Indexed article text discusses the tejorones representation and reciprocal use of healers, attributing the latter to Saldivar 2021. Direct opening still failed."
+        },
+        {
+          "source_id": "S-000291",
+          "result": "Indexed abstract supports the account of cargueros and exchanges of images. Direct opening still failed."
+        },
+        {
+          "source_id": "S-000292",
+          "result": "Previously indexed text supports the migration account. An additional indexed article discusses Mam migration and the 1870s–1880s coffee expansion.",
+          "corroboration_url": "https://www.scielo.org.mx/scielo.php?pid=S1870-41152026000100105&script=sci_arttext_plus&tlng=es"
+        }
+      ],
+      "limitations": "Search results expose excerpts or abstracts. Direct opens of the alternate journal URLs also failed. The corroborating article is a lead and has not been promoted to an indexed claim source."
+    }
   },
   "rights_screen": {
     "scope": "Internal inventory and visible quotation screening of all 14 Markdown chapters; no third-party source texts compared exhaustively.",
