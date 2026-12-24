@@ -986,7 +986,7 @@
         "B02",
         "B03"
       ],
-      "completion_scope": "Citation resolution, limited source reinspection and local builds checked. Independent claim and rights review remains open.",
+      "completion_scope": "Internal claim coverage complete at recorded access levels: 48 direct passage/page-image checks and 12 excerpt/abstract checks. Independent human review, author decisions and any necessary rights assessment remain open.",
       "outputs": [
         "books/editorial/B04.md",
         "books/editorial/B04-audit.json"
