@@ -1,0 +1,1918 @@
+{
+  "schema_version": 1,
+  "status": "draft reference index; item rights and independent review pending",
+  "chapters": [
+    {
+      "path": "books/en/manuscript/01.md",
+      "words": 489,
+      "claim_ids": [
+        "C-000001",
+        "C-000003",
+        "C-000002",
+        "C-000004",
+        "C-000005",
+        "C-000006",
+        "C-000009",
+        "C-000010"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/02.md",
+      "words": 442,
+      "claim_ids": [
+        "C-000011",
+        "C-000013",
+        "C-000018",
+        "C-000019",
+        "C-000016",
+        "C-000017",
+        "C-000012"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/03.md",
+      "words": 413,
+      "claim_ids": [
+        "C-000022",
+        "C-000024",
+        "C-000032",
+        "C-000025",
+        "C-000030",
+        "C-000027",
+        "C-000028",
+        "C-000031",
+        "C-000033"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/04.md",
+      "words": 419,
+      "claim_ids": [
+        "C-000049",
+        "C-000050",
+        "C-000052",
+        "C-000062",
+        "C-000048",
+        "C-000053"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/05.md",
+      "words": 494,
+      "claim_ids": [
+        "C-000100",
+        "C-000103",
+        "C-000132",
+        "C-000118",
+        "C-000101",
+        "C-000102",
+        "C-000104",
+        "C-000121"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/06.md",
+      "words": 392,
+      "claim_ids": [
+        "C-000248",
+        "C-000249",
+        "C-000256",
+        "C-000259",
+        "C-000260",
+        "C-000244"
+      ]
+    },
+    {
+      "path": "books/en/manuscript/07.md",
+      "words": 444,
+      "claim_ids": [
+        "C-000039",
+        "C-000122",
+        "C-000242",
+        "C-000262",
+        "C-000040",
+        "C-000093"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/01.md",
+      "words": 393,
+      "claim_ids": [
+        "C-000032",
+        "C-000025",
+        "C-000022",
+        "C-000024",
+        "C-000027",
+        "C-000026",
+        "C-000033",
+        "C-000028",
+        "C-000031"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/02.md",
+      "words": 359,
+      "claim_ids": [
+        "C-000001",
+        "C-000003",
+        "C-000002",
+        "C-000004",
+        "C-000005",
+        "C-000006",
+        "C-000009",
+        "C-000010"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/03.md",
+      "words": 415,
+      "claim_ids": [
+        "C-000018",
+        "C-000019",
+        "C-000046",
+        "C-000062",
+        "C-000229",
+        "C-000016",
+        "C-000017",
+        "C-000013",
+        "C-000012"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/04.md",
+      "words": 411,
+      "claim_ids": [
+        "C-000132",
+        "C-000135",
+        "C-000103",
+        "C-000118",
+        "C-000121"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/05.md",
+      "words": 369,
+      "claim_ids": [
+        "C-000248",
+        "C-000249",
+        "C-000244",
+        "C-000242",
+        "C-000250",
+        "C-000251"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/06.md",
+      "words": 385,
+      "claim_ids": [
+        "C-000050",
+        "C-000052",
+        "C-000258",
+        "C-000259",
+        "C-000265",
+        "C-000260",
+        "C-000049"
+      ]
+    },
+    {
+      "path": "books/es/manuscript/07.md",
+      "words": 393,
+      "claim_ids": [
+        "C-000040",
+        "C-000093",
+        "C-000252",
+        "C-000262",
+        "C-000253"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C-000001",
+      "campaign": "R01",
+      "statement": "The published petition names local officeholders as collective petitioners and is written in Nahuatl.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners: local officers and principales",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 1–7, 19–25",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Attests a particular written action, not general literacy or political autonomy."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000002",
+      "campaign": "R01",
+      "statement": "Petitioners report leasing religious corporate property and assert an intended transfer of a house to their hospital after the lessee's death.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 7–15",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Allegation within a dispute; testament, ownership and outcome unverified; D04 only testamentary intention, not a household inheritance pattern."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000003",
+      "campaign": "R01",
+      "statement": "Petitioners invoke a familial relationship to the governor and employ deferential religious language in seeking aid.",
+      "scope": {
+        "place": "Sayula",
+        "date_range": "early 17th century (editor dating)",
+        "actors": "petitioners addressing governor",
+        "comparison_context": "R03 contextual comparator, not Atemajac core"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000077",
+          "locator": "manuscript lines 4–6, 14–18",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+          "access_level": "edited_primary_transcription",
+          "genre": "collective petition",
+          "original_language": "Nahuatl",
+          "independence_cluster": "Sayula-petition",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Petition rhetoric; not evidence of sincere private sentiments or universal self-conception. D13 limited collective rhetorical positioning."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000004",
+      "campaign": "R01",
+      "statement": "The researchers identify expenditures supporting sick and impoverished people and religious services.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "1672–1683",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, expense categories 1–2",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Secondary report of institutional spending, not all households; no population coverage."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000005",
+      "campaign": "R01",
+      "statement": "The accounts distinguish local Marian feast dates and document costs of hospitality, music and pyrotechnics.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "1672–1683",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, expense category 3",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Institutional festival hospitality only; no inference about emotional temperament or everyday hosting."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000006",
+      "campaign": "R01",
+      "statement": "A collection of 50 pesos was recorded for a bell.",
+      "scope": {
+        "place": "San Gaspar",
+        "date_range": "1675",
+        "actors": "confraternity",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.19, note 16",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "The article does not establish whether the amount was the full price."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000009",
+      "campaign": "R01",
+      "statement": "One report alternates income contributions between town and confraternity.",
+      "scope": {
+        "place": "Zalatitán",
+        "date_range": "1681",
+        "actors": "confraternity and town",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.20, paragraph on alternating income",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Reported as unusual; other years absent or different; not a stable rule."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000010",
+      "campaign": "R01",
+      "statement": "Written Nahuatl accounts incorporate Spanish terms for liturgical objects and medical supplies.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "late 17th century",
+        "actors": "scribes",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.28, La cotidianidad a través del contacto lingüístico",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Written administrative register only; evidence of lexical contact, not spoken-language prevalence or complete cultural genealogy."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000011",
+      "campaign": "R01",
+      "statement": "Reported food purchases for sick people include both introduced and locally established foods.",
+      "scope": {
+        "place": "San Gaspar and Zalatitán",
+        "date_range": "late 17th century",
+        "actors": "confraternities",
+        "comparison_context": "neighboring communities"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000070",
+          "locator": "p.29, paragraph on alimentación",
+          "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+          "access_level": "secondary_passage",
+          "genre": "historical study of confraternity accounts",
+          "original_language": "Spanish with Nahuatl examples",
+          "independence_cluster": "SanGaspar-Zalatitan-accounts",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Institutional diet in illness, not normal domestic meals or relative frequencies. Text parsed; this page not image checked."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000012",
+      "campaign": "R01",
+      "statement": "De León argues compulsory Indigenous labor remained important to regional wheat cultivation into the early eighteenth century.",
+      "scope": {
+        "place": "Guadalajara and surrounding estates",
+        "date_range": "17th–early 18th centuries",
+        "actors": "estate owners and assigned Indigenous laborers",
+        "comparison_context": "urban-regional comparison"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000074",
+          "locator": "Introduction, paragraphs on repartimiento and its persistence",
+          "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "archival economic history",
+          "original_language": "Spanish",
+          "independence_cluster": "DeLeon-wheat-study",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Author interpretation from assignment records, not independently examined; assignment does not establish actual days worked."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000013",
+      "campaign": "R01",
+      "statement": "The historian attributes recurrent urban wheat scarcity partly to commercial withholding and municipal complicity rather than insufficient aggregate output alone.",
+      "scope": {
+        "place": "Guadalajara",
+        "date_range": "17th century",
+        "actors": "residents, officials and merchants",
+        "comparison_context": "urban-regional comparison"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000074",
+          "locator": "Introduction, paragraphs on shortages and author's central hypothesis",
+          "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "archival economic history",
+          "original_language": "Spanish",
+          "independence_cluster": "DeLeon-wheat-study",
+          "item_rights_id": null,
+          "role": "supports bounded statement"
+        }
+      ],
+      "limitations": [
+        "Causal hypothesis attributed to historian; no production balance or household consumption independently reconstructed."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000016",
+      "campaign": "R01",
+      "statement": "The 1788 Casa de Recogidas ordinances assigned its deputy director oversight of meals, including checking cooked food and distribution of rations.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1788",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section La figura de la rectora o ministra, notes 32–35",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Norm described through historian; enforcement and actual diet unverified."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000017",
+      "campaign": "R01",
+      "statement": "The ordinances permitted the director to assign confined women responsibilities for food preparation, supplies and supervision.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1788",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section La figura de la rectora o ministra, note 36 and preceding paragraph",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Prescription does not show consent or frequency of assignments."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000018",
+      "campaign": "R01",
+      "statement": "The historian reports that women confined in the Casa de Recogidas prepared food for prisoners of Guadalajara's royal jail from 1759, continuing after a change in administration.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1759 onward",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Secondary account dependent on Juárez; original records and monograph not examined."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000019",
+      "campaign": "R01",
+      "statement": "In 1792 the director Cayetana de Silva reportedly requested a police roundup of women to replace ill workers in the institution.",
+      "scope": {
+        "place": "Guadalajara, Casa de Recogidas",
+        "date_range": "1792",
+        "actors": "institutional directors, confined women and officials",
+        "comparison_context": "urban institutional counterexample; not ordinary household sample"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000119",
+          "locator": "Section El juez protector y otros actores intermedios, note 41",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "access_level": "secondary_passage",
+          "genre": "institutional history",
+          "original_language": "Spanish",
+          "independence_cluster": "Galvez-Juarez-recogidas",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "A reported request, not proof it was implemented; demonstrates a specific coercive objective, not private attitudes or group character."
+      ],
+      "ledger": "research/regions/R01/claims.json"
+    },
+    {
+      "id": "C-000022",
+      "campaign": "R02",
+      "statement": "Simple households: 74% of 554 español-headed units and 72% of 172 mulato-headed units.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "heads classified español or mulato",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 64, note 6",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Rounded published shares, no inferred integer counts; historical classifications, not ancestry."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000024",
+      "campaign": "R02",
+      "statement": "Three generations co-resided in 67 of 1,086 domestic units.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "enumerated domestic units",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 68",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Co-residence is not extended kinship strength; partial census."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000025",
+      "campaign": "R02",
+      "statement": "Three older widows shared a dwelling; kinship between them is unknown.",
+      "scope": {
+        "place": "Teocaltitán",
+        "date_range": "1784",
+        "actors": "widows and other residents",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 63–64",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Selected case, not prevalence; no inferred motives."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000026",
+      "campaign": "R02",
+      "statement": "A tenant farmer's household included his wife and nine children.",
+      "scope": {
+        "place": "Paso de Támara",
+        "date_range": "1783",
+        "actors": "tenant cultivator and family",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Selected census case; no land title checked."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000027",
+      "campaign": "R02",
+      "statement": "Baptismal links connected workers' children with landowners' children as godparents.",
+      "scope": {
+        "place": "La Venta",
+        "date_range": "1782–1783",
+        "actors": "landowner family and workers",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65–66, notes 7–8",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Compadrazgo does not imply equality or voluntary labor; original registers unread."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000028",
+      "campaign": "R02",
+      "statement": "Albina's recorded calidad changed from india to mulata between records.",
+      "scope": {
+        "place": "La Venta",
+        "date_range": "1782–1783",
+        "actors": "one child, census and baptism registers",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 65, note 7; APJ Bautismos vol.13 fol.108v",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Classification change, not biological ancestry change; reason unknown."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000030",
+      "campaign": "R02",
+      "statement": "An enslaved man lived separately from his owner with a free spouse and other residents.",
+      "scope": {
+        "place": "Tecameca",
+        "date_range": "1783",
+        "actors": "Juan José de la Cruz and residents",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 66",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Separate residence does not imply ownership or freedom; some kinship inferred."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000031",
+      "campaign": "R02",
+      "statement": "Another enslaved man lived with his free wife and children; her recorded calidad differed between marriage and census.",
+      "scope": {
+        "place": "La Llave",
+        "date_range": "1777–1783",
+        "actors": "Pablo and spouse",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 67, note 10; APJ Matrimonios vol.5 fol.4f",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "No individual motives or ancestry inferred."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000032",
+      "campaign": "R02",
+      "statement": "Of 20 units classified solitary, only ten contained one resident.",
+      "scope": {
+        "place": "Jalostotitlán parish",
+        "date_range": "1783",
+        "actors": "units classified solitary",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000123",
+          "locator": "printed p./pp. 68",
+          "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demography from parish census and registers",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-Jalostotitlan-census",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Researcher's kinship-based definition may include servants and enslaved residents; not physical solitude."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000033",
+      "campaign": "R02",
+      "statement": "An enslaved woman and her five locally born children were recorded at a livestock estate.",
+      "scope": {
+        "place": "Mirandilla, Jalostotitlán parish",
+        "date_range": "1655",
+        "actors": "María and her children",
+        "comparison_context": "local household evidence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000127",
+          "locator": "printed p./pp. 8",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+          "access_level": "secondary_passage",
+          "genre": "historical demographic study",
+          "author_or_speaker": "Celina G. Becerra",
+          "original_language": "Spanish",
+          "independence_cluster": "Becerra-earlier-Jalostotitlan-archives",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Historian's earliest located local mention, not first arrival; original record uninspected."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000039",
+      "campaign": "R02",
+      "statement": "The ethnographer describes return visits during local festivities accompanied by modified cars, US-associated dress and English-language music.",
+      "scope": {
+        "place": "Arandas",
+        "date_range": "fieldwork context around 2009–2010; published 2013",
+        "actors": "returning young migrants and residents",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000098",
+          "locator": "printed p./pp. 78, left column",
+          "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and published interview excerpts",
+          "author_or_speaker": "Rafael Alonso Hernández-López",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Arandas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Qualitative observation; no representative frequency or precise date for every event; not evidence about colonial origins."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000040",
+      "campaign": "R02",
+      "statement": "A local interviewee negatively generalized about migrant workers' drinking; the author contrasts such judgments with the social treatment of local youth.",
+      "scope": {
+        "place": "Arandas",
+        "date_range": "2010",
+        "actors": "one local interviewee commenting on migrants",
+        "comparison_context": "modern context only; no backward projection"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000098",
+          "locator": "printed p./pp. 82, left column and interview dated 2010",
+          "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+          "access_level": "secondary_passage",
+          "genre": "ethnography and published interview excerpts",
+          "author_or_speaker": "Rafael Alonso Hernández-López",
+          "original_language": "Spanish",
+          "independence_cluster": "Hernandez-Arandas",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "An attributed prejudicial characterization, not a factual statement about migrants or all locals; interviewer context and sample limits; no public graph promotion."
+      ],
+      "ledger": "research/regions/R02/claims.json"
+    },
+    {
+      "id": "C-000046",
+      "campaign": "R03",
+      "statement": "The historian describes varied occupations beyond agricultural labor, including barrel makers, transport workers, musicians and craftspeople.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Amatitán",
+        "date_range": "early 20th century",
+        "actors": "town workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.54 n.21",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Occupational list not a distribution or measure of leisure."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000048",
+      "campaign": "R03",
+      "statement": "Goyas distinguishes allegations of dispossession from documentary evidence of successive purchases; he also recognizes violent dispossession.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Amatitán and Tequila",
+        "date_range": "19th century through agrarian reform",
+        "actors": "land claimants and landowners",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000090",
+          "locator": "p.58",
+          "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Tequila-Amatitan",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Deeds do not establish voluntary or fair transactions; original documents uninspected."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000049",
+      "campaign": "R03",
+      "statement": "The study describes division of estate holdings among heirs after the owner's death and later sales and debt arrangements.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "El Cabezón and associated estates",
+        "date_range": "1886 onward",
+        "actors": "Cañedo family",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 51–56, section La concentración y desconcentración de la tierra",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Elite family case; no general inheritance rule or original wills checked."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000050",
+      "campaign": "R03",
+      "statement": "Agrarian records discussed by the authors describe temporary migration among estates according to production needs.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Ameca valley",
+        "date_range": "early 20th century",
+        "actors": "temporary agricultural workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 94–96",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "No measured frequency or representative worker trajectory."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000052",
+      "campaign": "R03",
+      "statement": "The authors describe a diversified crop economy and workers operating as day laborers, resident estate laborers or cultivators of small plots.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "El Cabezón, Ameca",
+        "date_range": "1930s",
+        "actors": "rural workers",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 154–158",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Crop production is not household diet or income distribution."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000053",
+      "campaign": "R03",
+      "statement": "Petitioners alleged that sales of maize outside the locality caused scarcity and forced residents of San Antonio Matute to subsist on beans and greens.",
+      "scope": {
+        "scope_id": "R03-V",
+        "place": "Ameca and San Antonio Matute",
+        "date_range": "1919 petition referring to 1918",
+        "actors": "petitioners",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000131",
+          "locator": "HTML lines 163–166",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+          "access_level": "secondary_passage",
+          "genre": "agrarian history with archival and testimonial evidence",
+          "author_or_speaker": "Angélica Navarro Ochoa and Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Navarro-Goyas-Ameca",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Attributed allegation, not independently verified famine, diet or trade balance."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000062",
+      "campaign": "R03",
+      "statement": "The study describes provisioning from Guadalajara and a salt road linking the Talpa mountains to Tomatlán and coastal localities.",
+      "scope": {
+        "scope_id": "R03-C",
+        "place": "Tomatlán and coastal salt works",
+        "date_range": "18th century",
+        "actors": "salt workers and supply networks",
+        "comparison_context": "bounded local evidence; not regional norm"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000133",
+          "locator": "alternate HTML lines 135–139, n.31",
+          "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+          "access_level": "secondary_passage",
+          "genre": "historical geography and demographic history",
+          "author_or_speaker": "Ramón Goyas Mejía",
+          "original_language": "Spanish",
+          "independence_cluster": "Goyas-Purificacion",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Map and records uninspected; seasonal labor analogy with Colima and Michoacán not adopted as local fact."
+      ],
+      "ledger": "research/regions/R03/claims.json"
+    },
+    {
+      "id": "C-000093",
+      "campaign": "A08",
+      "statement": "The report records Coca self-identification among Mezcala residents despite reported local loss of the Coca language.",
+      "scope": {
+        "scope_id": "I03",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Mezcala de la Asunción",
+        "date_range": "report discussing 2012-era recognition",
+        "actors": "Covarrubias and Rosas; attributed interviewees",
+        "comparison_context": "bounded report, no ancestry bridge"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000152",
+          "locator": "HTML 10–15",
+          "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+          "access_level": "secondary_passage",
+          "document_basis": "selected_html_passage",
+          "genre": "Journalistic/academic report incorporating interviews and community publication",
+          "author_or_speaker": "Covarrubias and Rosas; attributed interviewees",
+          "original_language": "Spanish",
+          "independence_cluster": "Mezcala-report",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Exact language loss date uncertain; no continuous genealogy or present legal status established."
+      ],
+      "ledger": "research/ancestral/A08/claims.json"
+    },
+    {
+      "id": "C-000100",
+      "campaign": "A12",
+      "statement": "Delgadillo reports the sale of Magdalena, aged 17, identified in the sale record as born in Santo Domingo, for 470 pesos.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "14 April 1615",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article p.1, PDF index 1, introduction",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "One documented sale, not an independently reconstructed route or origin population; original bill uninspected."
+      ],
+      "ledger": "research/ancestral/A12/claims.json"
+    },
+    {
+      "id": "C-000101",
+      "campaign": "A12",
+      "statement": "The study reports 1,365 recorded sales in 1615–1700 (310 through 1650 and 1,055 thereafter) and a supplementary 234 purchase records for 1701–1735.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1615–1700; supplementary 1701–1735",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article pp.5–6, PDF indices 5–6, sample description and figure 1",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "89 surviving seventeenth-century books from 18 notaries; major lacunae before 1615 and in 1670s. Intervals unequal; no population rate or unique-person inference."
+      ],
+      "ledger": "research/ancestral/A12/claims.json"
+    },
+    {
+      "id": "C-000102",
+      "campaign": "A12",
+      "statement": "Delgadillo cautions that parish descriptions of household association sometimes fail to distinguish enslaved and free people; declining local baptisms cannot alone establish a decline in slavery.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "seventeenth century",
+        "actors": "Jorge E. Delgadillo Núñez",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000162",
+          "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+          "locator": "article pp.3–4, PDF index 4 (p.4), discussion of baptismal records",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "secondary scholarship from notarial sales",
+          "author_or_speaker": "Jorge E. Delgadillo Núñez",
+          "original_language": "English; underlying Spanish records",
+          "independence_cluster": "S-000162",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Different record genres sample different events. Earlier baptismal data cited by author not independently checked."
+      ],
+      "ledger": "research/ancestral/A12/claims.json"
+    },
+    {
+      "id": "C-000103",
+      "campaign": "A12",
+      "statement": "In the reproduced case extract Isabel de los Ángeles alleged that Francisco Martín had promised marriage and payment of 250 pesos for her freedom; she later withdrew her marriage claim subject to litigation costs, and his impediment was lifted.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "13 August–6 September 1653",
+        "actors": "Isabel de los Ángeles, Francisco Martín, witnesses and ecclesiastical authority",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000165",
+          "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+          "locator": "ficha 55, web HTML 74–78, declarations and disposition",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_excerpt",
+          "genre": "web reproduction of edited case extract",
+          "author_or_speaker": "María de la Luz Montejano Hilton (case excerpt as reproduced by genealogical society)",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000165",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Allegations distinguished from final procedural disposition; no verified manumission or marriage completion. Colonial labels are not modern ancestry evidence. Web excerpt not original file."
+      ],
+      "ledger": "research/ancestral/A12/claims.json"
+    },
+    {
+      "id": "C-000104",
+      "campaign": "A12",
+      "statement": "The edited agreement specifies 145 pesos for freedom of María Josefa and her son, paid at four pesos monthly; the Audiencia reversed the lower ruling and ordered enforcement on 14 August 1786.",
+      "scope": {
+        "scope_id": "A12-U",
+        "period_ids": [
+          "T03"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1 June 1785–14 August 1786",
+        "actors": "María Josefa and son, Rosa Cueto, Audiencia",
+        "comparison_context": "dated bounded observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000163",
+          "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+          "locator": "pp.79–80 (f.3f–4f), 118–119 (f.39f–v); HTML 349–352,496–498",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "scholarship and edited historical judicial documents",
+          "author_or_speaker": "Víctor M. González Esparza",
+          "original_language": "Spanish",
+          "independence_cluster": "S-000163",
+          "item_rights_id": null,
+          "role": "supports bounded report"
+        }
+      ],
+      "limitations": [
+        "Conditional freedom agreement and appellate order, not evidence that payments or actual emancipation were completed. Names vary in case text; retain case linkage without assuming all similar names identical."
+      ],
+      "ledger": "research/ancestral/A12/claims.json"
+    },
+    {
+      "id": "C-000118",
+      "campaign": "A13",
+      "statement": "The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara; Osaka identified as birthplace",
+        "date_range": "1675",
+        "actors": "Juan de Páez (edited testament)",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "annex 5 pp.132–133, HTML 558–560; p.66 HTML 273–274",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_transcription",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Juan de Páez, as edited by Falck and Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "Published modernized transcription from a surviving copy; original book missing according to authors. No verified intermediate route or current descendants."
+      ],
+      "ledger": "research/ancestral/A13/claims.json"
+    },
+    {
+      "id": "C-000121",
+      "campaign": "A13",
+      "statement": "The authors describe Páez's purchase of enslaved people in 1647 and report enslaved residents in his widow's household in the 1679 parish enumeration.",
+      "scope": {
+        "scope_id": "A13-J",
+        "period_ids": [
+          "T02"
+        ],
+        "place": "Guadalajara",
+        "date_range": "1647 and 1679",
+        "actors": "Páez-Encío household and enslaved residents",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000172",
+          "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+          "locator": "pp.82–83, HTML 367–371, notes 51–53",
+          "access_level": "secondary_passage",
+          "document_basis": "secondary_passage",
+          "genre": "historical monograph and edited testament",
+          "author_or_speaker": "Melba Falck Reyes and Héctor Palacios",
+          "original_language": "Spanish",
+          "independence_cluster": "Falck-Palacios",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One wealthy household; underlying notarial records and parish enumeration uninspected. No identity or population estimate based on labels; integration did not eliminate coercion."
+      ],
+      "ledger": "research/ancestral/A13/claims.json"
+    },
+    {
+      "id": "C-000122",
+      "campaign": "A13",
+      "statement": "A Chinese-born restaurateur interviewed in 2011 describes moving to Guadalajara through an uncle's restaurant and developing an interest in local banda dancing.",
+      "scope": {
+        "scope_id": "A13-L",
+        "period_ids": [
+          "T08"
+        ],
+        "place": "Guadalajara",
+        "date_range": "arrival 1999; interview 2011",
+        "actors": "Jian Chang Zhou (published interview)",
+        "comparison_context": "bounded dated observation; no ancestry equivalence"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000174",
+          "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+          "locator": "29 December 2011, HTML 91–95,102",
+          "access_level": "secondary_passage",
+          "document_basis": "interview",
+          "genre": "dated newspaper interviews with migrant and community representative",
+          "author_or_speaker": "El Informador (published interviews)",
+          "original_language": "Spanish",
+          "independence_cluster": "Informador-2011",
+          "item_rights_id": null,
+          "role": "supports bounded attributed report"
+        }
+      ],
+      "limitations": [
+        "One retrospective interview, not a representative migrant account or current business status; no colonial link."
+      ],
+      "ledger": "research/ancestral/A13/claims.json"
+    },
+    {
+      "id": "C-000132",
+      "campaign": "A01",
+      "statement": "Juan Cabeza de Vaca wrote to his wife in Osuna about family news and arranging passage through an intermediary, reporting 100 pesos and a power of attorney entrusted to him. The article reports a later application for travel by the women.",
+      "scope": {
+        "scope_id": "A01-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Mexico City to Osuna",
+        "date_range": "24 April 1594; 1596 reported licence application",
+        "actors": "Juan Cabeza de Vaca; Elvira and María de Cantalejos; Juan Lorenzo de Silva",
+        "comparison_context": "migration/letter context; not settlement confirmation"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000185",
+          "url": "https://www2.ual.es/ideimand/cartas-de-emigrantes-en-el-mundo-atlantico/",
+          "locator": "HTML 64–80, reproduced Otte 1988 letter; date/address in closing",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_excerpt",
+          "genre": "historical synthesis and edited migrant letter",
+          "author_or_speaker": "Juan Cabeza de Vaca; Elvira and María de Cantalejos; Juan Lorenzo de Silva (edited source)",
+          "original_language": "Spanish",
+          "independence_cluster": "Otte-letters",
+          "item_rights_id": null,
+          "role": "supports bounded attributed observation"
+        }
+      ],
+      "limitations": [
+        "Edited letter, not original; address shows destination of correspondence, not birthplace. Reported funds not verified transfer; no completed voyage established. Assertions about prosperity are persuasion, not objective conditions."
+      ],
+      "ledger": "research/ancestral/A01/claims.json"
+    },
+    {
+      "id": "C-000135",
+      "campaign": "A01",
+      "statement": "María de Jesús reproached her absent husband Juan de Rillo for a long silence and alleged that he sought a certificate of her death.",
+      "scope": {
+        "scope_id": "A01-M",
+        "period_ids": [
+          "T01"
+        ],
+        "place": "Seville to Mexico City",
+        "date_range": "1595",
+        "actors": "María de Jesús and Juan de Rillo",
+        "comparison_context": "migration/letter context; not settlement confirmation"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000186",
+          "url": "https://www.academia.edu/110007873/Encuentros_y_desencuentros_entre_el_Nuevo_y_el_Viejo_Mundo_en_cartas_de_particulares_del_siglo_XVI_una_lectura_dial%C3%B3gica",
+          "locator": "pp.93–94, HTML 110–115; Sánchez Rubio and Testón Núñez 1999 letter 103",
+          "access_level": "secondary_passage",
+          "document_basis": "edited_excerpt",
+          "genre": "historical linguistic/literary analysis with edited letter excerpts",
+          "author_or_speaker": "María de Jesús and Juan de Rillo (edited source)",
+          "original_language": "Spanish",
+          "independence_cluster": "Sanchez-Rubio-Teston-Inquisition",
+          "item_rights_id": null,
+          "role": "supports bounded attributed observation"
+        }
+      ],
+      "limitations": [
+        "Attributed accusation, not proof of bigamy or actual certificate. Inquisition-selected correspondence differs from Otte licensing archive; neither representative."
+      ],
+      "ledger": "research/ancestral/A01/claims.json"
+    },
+    {
+      "id": "C-000229",
+      "campaign": "R06",
+      "statement": "The author describes baskets, crates and negotiations among traders in the Roldán scene.",
+      "scope": {
+        "scope_id": "R06-C",
+        "place": "Mexico City",
+        "date_range": "1855–1856"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000260",
+          "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+          "locator": "p. 30, lines 562–563",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000260",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Selected published passage; no archival originals inspected."
+      ],
+      "ledger": "research/regions/R06/claims.json"
+    },
+    {
+      "id": "C-000242",
+      "campaign": "R09",
+      "statement": "Velazquez Mabarak Sonderegger describes the Movimiento Jaranero as a collective concerned with research and revitalization emerging in the 1980s.",
+      "scope": {
+        "scope_id": "R09-S",
+        "place": "Sotavento jarocho",
+        "date_range": "twentieth century"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000275",
+          "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+          "locator": "abstract, lines 17–18",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000275",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "ledger": "research/regions/R09/claims.json"
+    },
+    {
+      "id": "C-000244",
+      "campaign": "R09",
+      "statement": "Enríquez Andrade distinguishes the Pilato's role in the tree-cutting ceremony from participation in the aerial dance.",
+      "scope": {
+        "scope_id": "R09-P",
+        "place": "Papantla, Totonac region",
+        "date_range": "fieldwork as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000276",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+          "locator": "search excerpt, discussion of ritual del palo",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000276",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published interpretation or report; original field notes and registers not inspected."
+      ],
+      "ledger": "research/regions/R09/claims.json"
+    },
+    {
+      "id": "C-000248",
+      "campaign": "R10",
+      "statement": "The Isthmus account describes guna contributions and guendalizaa work in supporting festivities.",
+      "scope": {
+        "scope_id": "R10-I",
+        "place": "Zapotec Isthmus, including Juchitán",
+        "date_range": "as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000280",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+          "locator": "lines 5–8",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000280",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000249",
+      "campaign": "R10",
+      "statement": "The account describes mayordomos and guzanas in the organization of velas.",
+      "scope": {
+        "scope_id": "R10-I",
+        "place": "Zapotec Isthmus, including Juchitán",
+        "date_range": "as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000280",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+          "locator": "lines 9–10",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000280",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000250",
+      "campaign": "R10",
+      "statement": "Vargas García discusses the quijada in the Danza de diablos and son jarocho.",
+      "scope": {
+        "scope_id": "R10-A",
+        "place": "Afro-Mexican Costa Chica",
+        "date_range": "as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000281",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+          "locator": "abstract",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000281",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000251",
+      "campaign": "R10",
+      "statement": "Vargas García relates the Costa Chica dance's public identification with Afro-Mexican identity to activist and scholarly discourse.",
+      "scope": {
+        "scope_id": "R10-A",
+        "place": "Afro-Mexican Costa Chica",
+        "date_range": "as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000281",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+          "locator": "discussion of Danza de diablos",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000281",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000252",
+      "campaign": "R10",
+      "statement": "The indexed study describes tejorones as a context in which Mixtec participants represent Afrodescendants.",
+      "scope": {
+        "scope_id": "R10-M",
+        "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000282",
+          "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+          "locator": "indexed discussion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000282",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000253",
+      "campaign": "R10",
+      "statement": "The indexed study reports reciprocal use of traditional healers across group boundaries.",
+      "scope": {
+        "scope_id": "R10-M",
+        "place": "Mixtec and Afromexican communities, Oaxaca Costa Chica",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000282",
+          "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+          "locator": "indexed conclusion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000282",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R10/claims.json"
+    },
+    {
+      "id": "C-000256",
+      "campaign": "R11",
+      "statement": "The project describes companies organizing guards and patronal fiestas in selected cruzoob communities.",
+      "scope": {
+        "scope_id": "R11-Q",
+        "place": "Maya communities in Quintana Roo",
+        "date_range": "late twentieth-century fieldwork"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000285",
+          "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+          "locator": "p. 33, lines 51–53",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000285",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R11/claims.json"
+    },
+    {
+      "id": "C-000258",
+      "campaign": "R11",
+      "statement": "Peniche examines marriage records from Umán for 1880–1900.",
+      "scope": {
+        "scope_id": "R11-U",
+        "place": "Umán, Yucatán",
+        "date_range": "1880–1900"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000286",
+          "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+          "locator": "methodology, line 10",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000286",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R11/claims.json"
+    },
+    {
+      "id": "C-000259",
+      "campaign": "R11",
+      "statement": "Peniche interprets advance debts as a mechanism for retaining labor on henequen haciendas.",
+      "scope": {
+        "scope_id": "R11-U",
+        "place": "Umán, Yucatán",
+        "date_range": "1880–1900"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000286",
+          "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+          "locator": "introduction, lines 3–6",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000286",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R11/claims.json"
+    },
+    {
+      "id": "C-000260",
+      "campaign": "R12",
+      "statement": "Palomo Infante examines the hypothesis that civic-religious hierarchies developed through transformation of colonial confraternities.",
+      "scope": {
+        "scope_id": "R12-A",
+        "place": "Tsotsil and Tseltal communities, Altos de Chiapas",
+        "date_range": "colonial to nineteenth century"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000290",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+          "locator": "lines 94–114",
+          "access_level": "secondary_passage",
+          "independence_cluster": "S-000290",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R12/claims.json"
+    },
+    {
+      "id": "C-000262",
+      "campaign": "R12",
+      "statement": "Lisbona Guillén describes exchanges of sacred images between Tapilula and Rayón through commitments among cargueros.",
+      "scope": {
+        "scope_id": "R12-T",
+        "place": "Tapilula and Rayón, Chiapas",
+        "date_range": "contemporary fieldwork as reported"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000291",
+          "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+          "locator": "indexed abstract",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000291",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R12/claims.json"
+    },
+    {
+      "id": "C-000265",
+      "campaign": "R12",
+      "statement": "The study describes movement from the Chiapas highlands and Central America, including Mam workers, to agricultural estates.",
+      "scope": {
+        "scope_id": "R12-S",
+        "place": "Soconusco and Mam cross-border labor",
+        "date_range": "late nineteenth century onward"
+      },
+      "evidence": [
+        {
+          "source_id": "S-000292",
+          "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+          "locator": "indexed historical discussion",
+          "access_level": "search_excerpt",
+          "independence_cluster": "S-000292",
+          "item_rights_id": null,
+          "role": "supports attributed report"
+        }
+      ],
+      "limitations": [
+        "Published account or indexed excerpt; original records not inspected."
+      ],
+      "ledger": "research/regions/R12/claims.json"
+    }
+  ]
+}
