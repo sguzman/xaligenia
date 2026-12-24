@@ -195,8 +195,8 @@
     },
     {
       "claim_id": "C-000003",
-      "issue": "The draft called the Sayula addressee a governor without the source editors' qualification.",
-      "resolution": "The English chapter, research claim and claim index now state that tlatohuani is translated as governor but that the editors infer an unnamed priest or bishop from the archival context."
+      "issue": "Both drafts described a familial relationship and called the addressee governor without preserving the source editors’ qualification or the rhetorical nature of “your children.”",
+      "resolution": "Both drafts now identify tlatohuani as the source term translated as governor, state the editors’ probable ecclesiastical identification, and describe “your children” as the petitioners’ rhetoric. The claim ledger and index carry the same qualification."
     }
   ],
   "build_checks": {
@@ -255,6 +255,21 @@
         "C-000033"
       ],
       "result": "No wording changes identified in this pass; census figures and recorded cases remain limited to their stated samples and source interpretation."
+    },
+    {
+      "edition": "es",
+      "chapter": 2,
+      "claims_reviewed": [
+        "C-000001",
+        "C-000002",
+        "C-000003",
+        "C-000004",
+        "C-000005",
+        "C-000006",
+        "C-000009",
+        "C-000010"
+      ],
+      "result": "Corrected the Sayula addressee and kinship-rhetoric qualification; other linked claims remain bounded to the edited petition and published confraternity accounts."
     }
   ]
 }
