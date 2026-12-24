@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import zipfile
 
-from build import build
+from build import build, inline
 
 
 @unittest.skipUnless(shutil.which("pandoc"), "Pandoc required")
@@ -24,6 +24,12 @@ class BuildTests(unittest.TestCase):
             with zipfile.ZipFile(root / "first" / "book.epub") as book:
                 self.assertEqual(book.read("mimetype"), b"application/epub+zip")
             self.assertIn(b"/MediaBox [ 0 0 432 648 ]", (root / "first" / "print-6x9.pdf").read_bytes())
+
+    def test_quoted_inline(self):
+        quoted = {"t": "Quoted", "c": [{"t": "DoubleQuote"}, [{"t": "Str", "c": "governor"}]]}
+        self.assertEqual(inline([quoted]), "“governor”")
+        quoted["c"][0]["t"] = "SingleQuote"
+        self.assertEqual(inline([quoted]), "‘governor’")
 
     def test_unsupported_content_fails_without_output(self):
         with tempfile.TemporaryDirectory() as tmp:
