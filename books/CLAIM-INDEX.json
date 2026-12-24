@@ -4,7 +4,7 @@
   "chapters": [
     {
       "path": "books/en/manuscript/01.md",
-      "words": 489,
+      "words": 492,
       "claim_ids": [
         "C-000001",
         "C-000003",
@@ -58,7 +58,7 @@
     },
     {
       "path": "books/en/manuscript/05.md",
-      "words": 494,
+      "words": 524,
       "claim_ids": [
         "C-000100",
         "C-000103",
@@ -84,7 +84,7 @@
     },
     {
       "path": "books/en/manuscript/07.md",
-      "words": 444,
+      "words": 501,
       "claim_ids": [
         "C-000039",
         "C-000122",
@@ -111,7 +111,7 @@
     },
     {
       "path": "books/es/manuscript/02.md",
-      "words": 359,
+      "words": 361,
       "claim_ids": [
         "C-000001",
         "C-000003",
@@ -140,7 +140,7 @@
     },
     {
       "path": "books/es/manuscript/04.md",
-      "words": 411,
+      "words": 421,
       "claim_ids": [
         "C-000132",
         "C-000135",
@@ -151,7 +151,7 @@
     },
     {
       "path": "books/es/manuscript/05.md",
-      "words": 369,
+      "words": 394,
       "claim_ids": [
         "C-000248",
         "C-000249",
@@ -163,7 +163,7 @@
     },
     {
       "path": "books/es/manuscript/06.md",
-      "words": 385,
+      "words": 388,
       "claim_ids": [
         "C-000050",
         "C-000052",
@@ -1914,5 +1914,6 @@
       ],
       "ledger": "research/regions/R12/claims.json"
     }
-  ]
+  ],
+  "word_count_method": "Whitespace-delimited tokens in source Markdown, including heading and claim-marker tokens."
 }
