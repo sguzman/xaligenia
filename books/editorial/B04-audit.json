@@ -192,6 +192,11 @@
       "claim_id": "C-000250/C-000251",
       "issue": "The quijada passage did not state the study's uncertainty about an African origin clearly enough.",
       "resolution": "Both editions now attribute the uncertainty to the author and present American development and cultural exchange as possibilities."
+    },
+    {
+      "claim_id": "C-000003",
+      "issue": "The draft called the Sayula addressee a governor without the source editors' qualification.",
+      "resolution": "The English chapter, research claim and claim index now state that tlatohuani is translated as governor but that the editors infer an unnamed priest or bishop from the archival context."
     }
   ],
   "build_checks": {
@@ -218,5 +223,38 @@
     "Four source URLs remained excerpt/abstract-only in this pass (S-000276, S-000282, S-000291, S-000292); retry or consult alternate editions.",
     "Short first drafts need author review of voice, emphasis and historical coverage.",
     "Printer-specific preflight and final publication decisions remain open."
+  ],
+  "chapter_reviews": [
+    {
+      "edition": "en",
+      "chapter": 1,
+      "claims_reviewed": [
+        "C-000001",
+        "C-000002",
+        "C-000003",
+        "C-000004",
+        "C-000005",
+        "C-000006",
+        "C-000009",
+        "C-000010"
+      ],
+      "result": "Corrected the addressee qualification for C-000003; the other reviewed statements remain bounded to their cited reports. This pass used indexed source text and previously recorded source access; not an independent review of every underlying record."
+    },
+    {
+      "edition": "es",
+      "chapter": 1,
+      "claims_reviewed": [
+        "C-000022",
+        "C-000024",
+        "C-000025",
+        "C-000026",
+        "C-000027",
+        "C-000028",
+        "C-000031",
+        "C-000032",
+        "C-000033"
+      ],
+      "result": "No wording changes identified in this pass; census figures and recorded cases remain limited to their stated samples and source interpretation."
+    }
   ]
 }
