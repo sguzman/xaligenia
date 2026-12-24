@@ -330,14 +330,14 @@
     {
       "id": "C-000118",
       "claim_type": "attributed_perception",
-      "statement": "The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.",
+      "statement": "A transcription of Juan de Páez's last testament identifies him as a native of Osaka; the study describes him as a Guadalajara merchant who died in 1675.",
       "scope": {
         "scope_id": "A13-J",
         "period_ids": [
           "T02"
         ],
         "place": "Guadalajara; Osaka identified as birthplace",
-        "date_range": "1675",
+        "date_range": "seventeenth century; death in 1675",
         "actors": "Juan de Páez (edited testament)",
         "comparison_context": "bounded dated observation; no ancestry equivalence"
       },
@@ -372,7 +372,24 @@
         "Published modernized transcription from a surviving copy; original book missing according to authors. No verified intermediate route or current descendants."
       ],
       "status": "documented",
-      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined."
+      "confidence_rationale": "Exact selected HTML passage reopened 2026-12-13; underlying historical original not independently examined.",
+      "revision_history": [
+        {
+          "date": "2026-12-23",
+          "previous_statement": "The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.",
+          "previous_scope": {
+            "scope_id": "A13-J",
+            "period_ids": [
+              "T02"
+            ],
+            "place": "Guadalajara; Osaka identified as birthplace",
+            "date_range": "seventeenth century; death in 1675",
+            "actors": "Juan de Páez (edited testament)",
+            "comparison_context": "bounded dated observation; no ancestry equivalence"
+          },
+          "reason": "1675 is the reported death year, not an established testament date. Source lines 235 and 387 distinguish the transcription and death."
+        }
+      ]
     },
     {
       "id": "C-000119",
