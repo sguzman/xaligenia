@@ -581,8 +581,45 @@
           "C-000032"
         ],
         "finding": "Printed pp. 63–68 support the household percentages and counts, named cases, changes in recorded categories and classification caveat. Findings remain specific to the study's records."
+      },
+      {
+        "source_id": "S-000074",
+        "claims": [
+          "C-000012",
+          "C-000013"
+        ],
+        "finding": "The author explicitly presents municipal and merchant collusion as a hypothesis and describes the persistence of compulsory labor."
+      },
+      {
+        "source_id": "S-000162",
+        "claims": [
+          "C-000100",
+          "C-000101"
+        ],
+        "finding": "The study reports Magdalena's age and price and gives the 1,365 and 234 record samples, including the 310/1,055 split. Counts refer to surviving records."
+      },
+      {
+        "source_id": "S-000174",
+        "claims": [
+          "C-000122"
+        ],
+        "finding": "The 2011 interview identifies the uncle's restaurant and the subject's interest in dancing to banda."
+      },
+      {
+        "source_id": "S-000185",
+        "claims": [
+          "C-000132"
+        ],
+        "finding": "The published letter names Mexico City and the intermediary, reports 100 pesos and authority, and the article reports later travel applications. The destination address remains distinct from verified location."
+      },
+      {
+        "source_id": "S-000163",
+        "claims": [
+          "C-000104"
+        ],
+        "finding": "The edited discussion and transcribed disposition give 145 pesos, monthly payments of four pesos and the August 1786 decision."
       }
     ],
-    "remaining": "Other claims still require a documented passage-by-passage recheck. Independent human review remains outstanding."
+    "remaining": "Other claims still require a documented passage-by-passage recheck. Direct text access varies by source. Independent human review remains outstanding."
   }
 }
