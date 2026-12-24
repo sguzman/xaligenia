@@ -246,7 +246,7 @@
     {
       "id": "C-000003",
       "campaign": "R01",
-      "statement": "Petitioners invoke a familial relationship to an unnamed addressee titled tlatohuani (translated as “governor”), whom the editors infer was probably an ecclesiastical authority, and employ deferential language in seeking aid.",
+      "statement": "The petitioners address an unnamed authority with the Nahuatl title tlatohuani (translated as “governor”), whom the editors infer was probably a priest or bishop; they call themselves the addressee’s children in a deferential appeal for aid.",
       "scope": {
         "place": "Sayula",
         "date_range": "early 17th century (editor dating)",
@@ -267,7 +267,7 @@
         }
       ],
       "limitations": [
-        "The document does not name or rank the addressee; editors infer a priest or bishop from the archival context. Petition rhetoric is not evidence of sincere private sentiments or a universal self-conception."
+        "The document does not name or rank the addressee; editors infer a priest or bishop from the archival context. “Your children” is petition rhetoric, not evidence of biological kinship or sincere private sentiments."
       ],
       "ledger": "research/regions/R01/claims.json"
     },
