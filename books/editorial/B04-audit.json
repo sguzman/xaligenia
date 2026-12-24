@@ -618,6 +618,38 @@
           "C-000104"
         ],
         "finding": "The edited discussion and transcribed disposition give 145 pesos, monthly payments of four pesos and the August 1786 decision."
+      },
+      {
+        "source_id": "S-000098",
+        "claims": [
+          "C-000039",
+          "C-000040"
+        ],
+        "finding": "The ethnography describes festival returnees' modified vehicles, dress and music and quotes a 2010 Arandas interview contrasting judgments about drinking."
+      },
+      {
+        "source_id": "S-000090",
+        "claims": [
+          "C-000046"
+        ],
+        "finding": "The Amatitán discussion lists trades alongside farming, including barrel makers, transport workers and musicians."
+      },
+      {
+        "source_id": "S-000131",
+        "claims": [
+          "C-000049",
+          "C-000050",
+          "C-000052",
+          "C-000053"
+        ],
+        "finding": "The study describes the Cañedo inheritance and subsequent transactions, temporary labor mobility, crop and labor categories, and a 1918 allegation about local maize scarcity."
+      },
+      {
+        "source_id": "S-000165",
+        "claims": [
+          "C-000103"
+        ],
+        "finding": "The published account describes Isabel's allegation of a promise, 250 pesos, and withdrawal conditional on payment of litigation costs. This is a secondary account with excerpts."
       }
     ],
     "remaining": "Other claims still require a documented passage-by-passage recheck. Direct text access varies by source. Independent human review remains outstanding."
