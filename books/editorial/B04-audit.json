@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "campaign": "B04",
+  "status": "in_progress",
+  "scope": "Internal editorial and citation checks plus limited external source reinspection",
+  "chapters": 14,
+  "claim_references": 60,
+  "all_references_resolve": true,
+  "source_access": [
+    {
+      "source_id": "S-000077",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6717/6358?inline=1",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000070",
+      "url": "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/7541/6893/26097",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000074",
+      "url": "https://secuencia.mora.edu.mx/index.php/Secuencia/article/download/1345/1436?inline=1",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000119",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000123",
+      "url": "https://editorial.uaa.mx/docs/familia_mestizaje_genealogia.pdf",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000127",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2019/07/49-Poblaci%C3%B3n-africana-en-una-sociedad-ranchera.pdf",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000098",
+      "url": "https://liminar.cesmeca.mx/index.php/r1/article/download/23/17",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000090",
+      "url": "https://www.estudiosjaliscienses.com/wp-content/uploads/2024/10/138.-De-la-p%C3%A9rdida-de-tierras-a-la-creaci%C3%B3n-de-ejidos-en-Amatit%C3%A1n-y-Tequila.pdf",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000131",
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1337/1474?inline=1",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000133",
+      "url": "https://www.academia.edu/119897574/Selvas_yermas_Los_pueblos_de_indios_desaparecidos_en_la_costa_sur_de_la_Nueva_Galicia_durante_el_periodo_colonial",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000152",
+      "url": "https://cunorte.udg.mx/puntocunorte/revistas/1/articulos/identidad-y-territorio-la-comunidad-indigena-de-mezcala",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000162",
+      "url": "https://www.slavesocieties.org/assets/documents/publications/Enslaved%20Women%20and%20Creoles%20in%20Guadalajaras%20Slave%20Market%201615%201735.pdf",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000165",
+      "url": "https://genealogia.org.mx/guadalajara-1653-un-drama-de-amor-libertad-y-la-ley-de-dios/",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000163",
+      "url": "https://www.academia.edu/45036557/_Vali%C3%A9ndome_del_derecho_natural_La_lucha_de_mujeres_esclavas_por_sus_derechos_en_la_Nueva_Galicia_siglo_XVIII",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000172",
+      "url": "https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000174",
+      "url": "https://www.informador.mx/Jalisco/Kim-tres-restaurantes-en-12-anos-20111229-0157.html",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000185",
+      "url": "https://www2.ual.es/ideimand/cartas-de-emigrantes-en-el-mundo-atlantico/",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000186",
+      "url": "https://www.academia.edu/110007873/Encuentros_y_desencuentros_entre_el_Nuevo_y_el_Viejo_Mundo_en_cartas_de_particulares_del_siglo_XVI_una_lectura_dial%C3%B3gica",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000260",
+      "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/2177/2986",
+      "open_result": "opened",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000275",
+      "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000276",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000280",
+      "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000281",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000282",
+      "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000285",
+      "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000286",
+      "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000290",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000291",
+      "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    },
+    {
+      "source_id": "S-000292",
+      "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
+      "open_result": "unavailable",
+      "note": "Access check only; opening does not verify every claim."
+    }
+  ],
+  "corrections": [
+    {
+      "claim_id": "C-000118",
+      "issue": "1675 was presented as the testament date",
+      "resolution": "Distinguished the testament transcription from the reported death year in both editions and recorded the ledger revision."
+    }
+  ],
+  "build_checks": {
+    "en": {
+      "print_pages": 14,
+      "print_size_points": [
+        432,
+        648
+      ],
+      "epub_archive_valid": true
+    },
+    "es": {
+      "print_pages": 12,
+      "print_size_points": [
+        432,
+        648
+      ],
+      "epub_archive_valid": true
+    }
+  },
+  "open_items": [
+    "Independent claim-by-claim source and rights review remains incomplete.",
+    "Ten source URLs did not open in this pass. Retry or consult alternate editions.",
+    "Short first drafts need author review of voice, emphasis and historical coverage.",
+    "Printer-specific preflight and final publication decisions remain open."
+  ]
+}
