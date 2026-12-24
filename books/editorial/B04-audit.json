@@ -401,6 +401,33 @@
         "C-000265"
       ],
       "result": "Reviewed Ameca, Umán, Soconusco and Chiapas descriptions against source passages. The migration discussion is supported by the article's account of 1870s coffee estates and seasonal movement; no additional correction identified."
+    },
+    {
+      "edition": "en",
+      "chapter": 7,
+      "claims_reviewed": [
+        "C-000039",
+        "C-000040",
+        "C-000093",
+        "C-000122",
+        "C-000242",
+        "C-000250",
+        "C-000251",
+        "C-000262"
+      ],
+      "result": "Checked contemporary Arandas and Mezcala claims and the cited interviews/studies. The prose preserves sample limits, attribution and the uncertainty already recorded for provenance and transmission; no additional wording correction identified."
+    },
+    {
+      "edition": "es",
+      "chapter": 7,
+      "claims_reviewed": [
+        "C-000040",
+        "C-000093",
+        "C-000252",
+        "C-000253",
+        "C-000262"
+      ],
+      "result": "Checked indexed source passages on tejorones, cross-group traditional healers and the Tapilula–Rayón exchange. The text identifies the accounts as partial and avoids assigning a shared explanation to participants; no additional wording correction identified."
     }
   ]
 }
