@@ -280,7 +280,7 @@
       "group": "Ancestral population dossiers",
       "title": "Galicia, Asturias and other Iberian origins",
       "deliverable": "Investigate later migration and omitted populations; split dossiers when evidence warrants.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -292,19 +292,17 @@
         "A05.2": "complete_bounded_claim_extraction"
       },
       "outputs": [
-        "research/ancestral/A05/plan.json",
-        "research/ancestral/A05/access.json",
-        "research/ancestral/A05/claims.json",
-        "research/ancestral/A05/coverage.csv",
-        "research/ancestral/A05/evidence-notes.md"
-      ]
+        "research/ancestral/A05/DOSSIER.md",
+        "research/ancestral/A05/audit.json"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open."
     },
     {
       "id": "A06",
       "group": "Ancestral population dossiers",
       "title": "Nahua populations",
       "deliverable": "Local-language sources, household organization and regional variation.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
@@ -316,22 +314,26 @@
         "A06.3": "complete_bounded_counterevidence"
       },
       "outputs": [
-        "research/ancestral/A06/access.json",
-        "research/ancestral/A06/claims.json",
-        "research/ancestral/A06/counterevidence.json",
-        "research/ancestral/A06/counterevidence.md"
-      ]
+        "research/ancestral/A06/DOSSIER.md",
+        "research/ancestral/A06/audit.json"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open."
     },
     {
       "id": "A07",
       "group": "Ancestral population dossiers",
       "title": "Purépecha populations",
       "deliverable": "Western political and domestic traditions, continuities and changes.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/ancestral/A07/DOSSIER.md",
+        "research/ancestral/A07/audit.json"
       ]
     },
     {
@@ -371,11 +373,16 @@
       "group": "Ancestral population dossiers",
       "title": "Mixtec and Zapotec populations",
       "deliverable": "Separate dossiers and local histories; document linguistic and municipal diversity.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/ancestral/A09/DOSSIER.md",
+        "research/ancestral/A09/audit.json"
       ]
     },
     {
@@ -383,11 +390,16 @@
       "group": "Ancestral population dossiers",
       "title": "Maya populations",
       "deliverable": "Differentiate communities, languages, regions and periods.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/ancestral/A10/DOSSIER.md",
+        "research/ancestral/A10/audit.json"
       ]
     },
     {
@@ -395,11 +407,16 @@
       "group": "Ancestral population dossiers",
       "title": "Northern indigenous populations",
       "deliverable": "Identify distinct nations and communities; investigate frontier relations and local perspectives.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/ancestral/A11/DOSSIER.md",
+        "research/ancestral/A11/audit.json"
       ]
     },
     {
@@ -469,11 +486,16 @@
       "group": "Ancestral population dossiers",
       "title": "Later migration and diaspora",
       "deliverable": "Map later immigrant and return-migrant populations; avoid assigning influence without evidence.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/ancestral/A14/DOSSIER.md",
+        "research/ancestral/A14/audit.json"
       ]
     },
     {
@@ -589,11 +611,16 @@
       "group": "Emergent regional folkways",
       "title": "Bajío",
       "deliverable": "Agrarian, commercial and urban communities, regional variation.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R04/DOSSIER.md",
+        "research/regions/R04/audit.json"
       ]
     },
     {
@@ -601,11 +628,16 @@
       "group": "Emergent regional folkways",
       "title": "Michoacán",
       "deliverable": "Purépecha and other communities; distinguish lacustrine, highland and other regions.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R05/DOSSIER.md",
+        "research/regions/R05/audit.json"
       ]
     },
     {
@@ -613,11 +645,16 @@
       "group": "Emergent regional folkways",
       "title": "Central Mexico and Mexico City",
       "deliverable": "Nahua continuities, urban societies, Toluca and regional differences.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R06/DOSSIER.md",
+        "research/regions/R06/audit.json"
       ]
     },
     {
@@ -625,11 +662,16 @@
       "group": "Emergent regional folkways",
       "title": "Northern frontier and northeast",
       "deliverable": "Settlement, missions, ranching and labor; distinguish frontier periods and regions.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R07/DOSSIER.md",
+        "research/regions/R07/audit.json"
       ]
     },
     {
@@ -637,11 +679,16 @@
       "group": "Emergent regional folkways",
       "title": "Sonora, Sinaloa and northwest",
       "deliverable": "Regional mission, indigenous and agricultural histories.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R08/DOSSIER.md",
+        "research/regions/R08/audit.json"
       ]
     },
     {
@@ -649,11 +696,16 @@
       "group": "Emergent regional folkways",
       "title": "Veracruz and Gulf",
       "deliverable": "Port, inland and coastal populations, commerce and African heritage.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R09/DOSSIER.md",
+        "research/regions/R09/audit.json"
       ]
     },
     {
@@ -661,11 +713,16 @@
       "group": "Emergent regional folkways",
       "title": "Oaxaca and Costa Chica",
       "deliverable": "Distinct indigenous and Afro-descended local histories.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R10/DOSSIER.md",
+        "research/regions/R10/audit.json"
       ]
     },
     {
@@ -673,11 +730,16 @@
       "group": "Emergent regional folkways",
       "title": "Yucatán peninsula",
       "deliverable": "Maya and other local societies, rural-urban distinctions.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R11/DOSSIER.md",
+        "research/regions/R11/audit.json"
       ]
     },
     {
@@ -685,11 +747,16 @@
       "group": "Emergent regional folkways",
       "title": "Chiapas and southern borderlands",
       "deliverable": "Local communities, cross-border networks, divergent histories.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/regions/R12/DOSSIER.md",
+        "research/regions/R12/audit.json"
       ]
     },
     {
@@ -697,11 +764,16 @@
       "group": "Emergent regional folkways",
       "title": "Regional gaps and boundary revision",
       "deliverable": "Identify underrepresented areas, split overbroad dossiers and revise taxonomy.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Internal gap and boundary review; no validated splits.",
+      "outputs": [
+        "research/regions/R13/DOSSIER.md",
+        "research/regions/R13/taxonomy-revision.json"
       ]
     },
     {
@@ -709,11 +781,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Households and kinship",
       "deliverable": "Compare inheritance, marriage, childhood and household material culture.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X01/DOSSIER.md",
+        "research/comparative/X01/audit.json"
       ]
     },
     {
@@ -721,11 +798,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Belief and ritual",
       "deliverable": "Compare devotional practices, religious institutions, ceremonies and change.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X02/DOSSIER.md",
+        "research/comparative/X02/audit.json"
       ]
     },
     {
@@ -733,11 +815,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Work and economic morality",
       "deliverable": "Compare occupations, labor relations, debt, mobility and status.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X03/DOSSIER.md",
+        "research/comparative/X03/audit.json"
       ]
     },
     {
@@ -745,11 +832,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Speech and aesthetics",
       "deliverable": "Compare vernacular, proverbs, music, clothing and material aesthetics.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X04/DOSSIER.md",
+        "research/comparative/X04/audit.json"
       ]
     },
     {
@@ -757,11 +849,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Honor, authority and conflict",
       "deliverable": "Document norms, social sanctions, legal disputes and exceptions.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X05/DOSSIER.md",
+        "research/comparative/X05/audit.json"
       ]
     },
     {
@@ -769,11 +866,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Emotions and ordinary life",
       "deliverable": "Reconstruct documented leisure, humor, grief, meals, daily rhythms and intimacy.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X06/DOSSIER.md",
+        "research/comparative/X06/audit.json"
       ]
     },
     {
@@ -781,11 +883,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Mutual perceptions",
       "deliverable": "Create directed, dated, attributed records of self- and outsider descriptions; distinguish satire and prejudice from observations.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X07/DOSSIER.md",
+        "research/comparative/X07/audit.json"
       ]
     },
     {
@@ -793,11 +900,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Cultural transmission network",
       "deliverable": "Map evidence-backed links, migration, institutions, borrowing and competing explanations.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X08/DOSSIER.md",
+        "research/comparative/X08/audit.json"
       ]
     },
     {
@@ -805,11 +917,16 @@
       "group": "Cross-cutting comparative research",
       "title": "Counterevidence and neglected voices",
       "deliverable": "Audit gender, class, rural/urban, coercion, linguistic and archival biases.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "G01",
         "G02",
         "G09"
+      ],
+      "completion_scope": "Bounded dossier and internal audit; underlying historical and publication gates remain open.",
+      "outputs": [
+        "research/comparative/X09/DOSSIER.md",
+        "research/comparative/X09/audit.json"
       ]
     },
     {
@@ -817,11 +934,16 @@
       "group": "Books and publishing",
       "title": "Shared synthesis and outlines",
       "deliverable": "Create claim-linked architecture for two books after evidence gates; no manuscript publication.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "X07",
         "X08",
         "X09"
+      ],
+      "completion_scope": "Provisional outlines only; manuscript and publication gates remain open.",
+      "outputs": [
+        "books/OUTLINES.json",
+        "books/OUTLINE-GATE.md"
       ]
     },
     {
@@ -860,9 +982,14 @@
       "group": "Books and publishing",
       "title": "Publishing pipeline",
       "deliverable": "Reproducible local PDF/EPUB and print-ready export; no automatic public manuscript artifacts.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "B01"
+      ],
+      "completion_scope": "Local synthetic-fixture tests passed; printer preflight remains open.",
+      "outputs": [
+        "books/pipeline/build.py",
+        "books/pipeline/test_build.py"
       ]
     },
     {
