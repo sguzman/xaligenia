@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build private local editions from Markdown. Requires Pandoc and ReportLab."""
+"""Build local editions from Markdown. Requires Pandoc and ReportLab."""
 import argparse
 import hashlib
 import json
@@ -106,8 +106,9 @@ def pdf(blocks, path, title, size, margin):
 
 def build(source, output, title, language, epoch):
     source, output = source.resolve(), output.resolve()
-    if source.is_relative_to(ROOT) or output.is_relative_to(ROOT):
-        raise ValueError("Keep manuscripts and editions outside the public repository.")
+    approved = {ROOT / "books" / lang / "manuscript" for lang in ("en", "es")}
+    if (source.is_relative_to(ROOT) and source not in approved) or output.is_relative_to(ROOT):
+        raise ValueError("Use an approved manuscript directory and build outside the repository.")
     if not source.is_dir() or output.exists() or epoch < 0:
         raise ValueError("Source must exist, output must be new, and epoch nonnegative.")
     chapters = sorted(source.glob("*.md"))
