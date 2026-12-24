@@ -118,7 +118,7 @@ The 1788 Casa de Recogidas ordinances assigned its deputy director oversight of 
 
 Scope: Guadalajara, Casa de Recogidas · 1788.
 
-- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405>) — Section La figura de la rectora o ministra, notes 32–35; secondary_passage.
+- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439>) — Section La figura de la rectora o ministra, notes 32–35; secondary_passage.
 
 [Research ledger](../research/regions/R01/claims.json)
 
@@ -128,7 +128,7 @@ The ordinances permitted the director to assign confined women responsibilities 
 
 Scope: Guadalajara, Casa de Recogidas · 1788.
 
-- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405>) — Section La figura de la rectora o ministra, note 36 and preceding paragraph; secondary_passage.
+- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439>) — Section La figura de la rectora o ministra, note 36 and preceding paragraph; secondary_passage.
 
 [Research ledger](../research/regions/R01/claims.json)
 
@@ -138,7 +138,7 @@ The historian reports that women confined in the Casa de Recogidas prepared food
 
 Scope: Guadalajara, Casa de Recogidas · 1759 onward.
 
-- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405>) — Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69; secondary_passage.
+- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439>) — Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69; secondary_passage.
 
 [Research ledger](../research/regions/R01/claims.json)
 
@@ -148,7 +148,7 @@ In 1792 the director Cayetana de Silva reportedly requested a police roundup of 
 
 Scope: Guadalajara, Casa de Recogidas · 1792.
 
-- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405>) — Section El juez protector y otros actores intermedios, note 41; secondary_passage.
+- [S-000119](<https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439>) — Section El juez protector y otros actores intermedios, note 41; secondary_passage.
 
 [Research ledger](../research/regions/R01/claims.json)
 
