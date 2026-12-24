@@ -1474,7 +1474,7 @@
     {
       "id": "C-000132",
       "campaign": "A01",
-      "statement": "Juan Cabeza de Vaca wrote to his wife in Osuna about family news and arranging passage through an intermediary, reporting 100 pesos and a power of attorney entrusted to him. The article reports a later application for travel by the women.",
+      "statement": "Juan Cabeza de Vaca wrote from Mexico City to his wife in a letter addressed to Osuna, reporting family news and arranging passage through an intermediary; he says he entrusted the intermediary with 100 pesos and a power of attorney. The article reports a later application by the women for travel.",
       "scope": {
         "scope_id": "A01-M",
         "period_ids": [
@@ -1501,7 +1501,7 @@
         }
       ],
       "limitations": [
-        "Edited letter, not original; address shows destination of correspondence, not birthplace. Reported funds not verified transfer; no completed voyage established. Assertions about prosperity are persuasion, not objective conditions."
+        "Edited letter, not original; the address shows the destination of correspondence, not the recipient's confirmed location. Funds and power are reported in the letter, not independently verified as transferred or used; the later application does not establish a completed voyage. Assertions about prosperity are persuasion, not objective conditions."
       ],
       "ledger": "research/ancestral/A01/claims.json"
     },
