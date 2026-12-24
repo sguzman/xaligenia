@@ -197,6 +197,11 @@
       "claim_id": "C-000003",
       "issue": "Both drafts described a familial relationship and called the addressee governor without preserving the source editors’ qualification or the rhetorical nature of “your children.”",
       "resolution": "Both drafts now identify tlatohuani as the source term translated as governor, state the editors’ probable ecclesiastical identification, and describe “your children” as the petitioners’ rhetoric. The claim ledger and index carry the same qualification."
+    },
+    {
+      "claim_id": "C-000132",
+      "issue": "The Spanish draft stated the recipient was in Osuna, while the source records only an address there.",
+      "resolution": "The passage now describes Osuna as the letter's address and explicitly attributes the money and power to Cabeza de Vaca's account. The ledger and claim index make the same distinction."
     }
   ],
   "build_checks": {
@@ -316,6 +321,31 @@
         "C-000229"
       ],
       "result": "Checked the linked provisions, labor and market claims against recorded locators and indexed passages; historical scope and attribution are retained; no further correction identified."
+    },
+    {
+      "edition": "en",
+      "chapter": 4,
+      "claims_reviewed": [
+        "C-000048",
+        "C-000049",
+        "C-000050",
+        "C-000052",
+        "C-000053",
+        "C-000062"
+      ],
+      "result": "Checked Ameca land, labor, route and petition claims against recorded scopes and locators; no further wording corrections identified."
+    },
+    {
+      "edition": "es",
+      "chapter": 4,
+      "claims_reviewed": [
+        "C-000103",
+        "C-000118",
+        "C-000121",
+        "C-000132",
+        "C-000135"
+      ],
+      "result": "Corrected the Osuna claim to describe a letter address rather than a confirmed recipient location; other claims remain attributed to their bounded documentary reports."
     }
   ]
 }
