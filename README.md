@@ -17,4 +17,4 @@ A historical inquiry into the many peoples, migrations, households, institutions
 - [Project state](STATE.md)
 
 ## Licensing
-Original public research and tooling are MIT, except explicitly identified third-party material and book material. Both editions and their manuscript drafts are PCL v1.0 Draft 2 where copyright exists; see [scope](LICENSING.md). Public access is not a publication requirement. No manuscript is published by this bootstrap.
+Original public research and tooling are MIT, except explicitly identified third-party material and book material. Both editions and their manuscript drafts are PCL v1.0 Draft 2 where copyright exists; see [scope](LICENSING.md). Public access is not a publication requirement. Public working drafts are in [English](books/en/manuscript/) and [Spanish](books/es/manuscript/). See [claim notes](books/CLAIM-NOTES.md) and [local build instructions](books/pipeline/README.md). Final editions remain subject to owner approval.
