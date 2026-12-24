@@ -211,22 +211,25 @@
         432,
         648
       ],
-      "epub_archive_valid": true
+      "epub_archive_valid": true,
+      "source_sha256": "7db41d4fad4e34ce24b325b53aa8900bfdd4e60aca974056e074bd0c9e112570"
     },
     "es": {
-      "print_pages": 12,
+      "print_pages": 13,
       "print_size_points": [
         432,
         648
       ],
-      "epub_archive_valid": true
-    }
+      "epub_archive_valid": true,
+      "source_sha256": "8ab7a187733b0073fd7d3c23dd33764fd2ab2d7dcdd03b75d8e0e8cee69d3bff"
+    },
+    "pipeline_commit": "b701df031715f247957d27c0ff5df1473c096d27",
+    "tests": "Three unittest cases passed, including quotation rendering. Both current manuscripts built locally after the renderer fix. ZIP integrity and mimetype checked; PDF dimensions and page counts inspected. No printer-specific preflight."
   },
   "open_items": [
-    "Twenty-five of 29 listed sources were opened; four remained excerpt/abstract-only. Claim-by-claim verification is still incomplete.",
-    "Independent claim-by-claim source and rights review remains incomplete.",
-    "Four original source URLs still failed direct open in follow-up. Search indexing returned relevant article text for S-000276, S-000282 and S-000292, and an indexed abstract for S-000291; claims remain bounded and marked excerpt/abstract-level. Retry direct access or obtain alternate editions for full source review.",
-    "Short first drafts need author review of voice, emphasis and historical coverage.",
+    "Independent claim-by-claim review remains incomplete, including four source routes without direct access.",
+    "Item-level rights permissions and any needed legal assessment remain unverified. No imported third-party assets or extended quotations identified by the internal screen.",
+    "Author review of voice, coverage and substantive expressive choices remains open.",
     "Printer-specific preflight and final publication decisions remain open."
   ],
   "chapter_reviews": [
@@ -455,5 +458,65 @@
       "S-000291"
     ],
     "interpretation": "Indexed text helps check the wording of bounded claims but does not count as direct source opening or full independent review."
+  },
+  "rights_screen": {
+    "scope": "Internal inventory and visible quotation screening of all 14 Markdown chapters; no third-party source texts compared exhaustively.",
+    "chapters_checked": 14,
+    "embedded_images": 0,
+    "blockquotes": 0,
+    "short_quoted_terms": [
+      {
+        "path": "books/en/manuscript/01.md",
+        "text": "governor",
+        "context": "Editors' translation of tlatohuani; S-000077"
+      },
+      {
+        "path": "books/es/manuscript/02.md",
+        "text": "gobernador",
+        "context": "Editors' translation of tlatohuani; S-000077"
+      }
+    ],
+    "claim_evidence_entries": 60,
+    "source_records": 29,
+    "entries_with_item_rights_id": 0,
+    "assessment": "No embedded images or block quotations found. The two marked terms are short attributed translations. Source citations do not grant permission to reproduce source expression. No determination of permission, fair use, or substantial similarity has been made. Review any future imported assets and longer quotations individually."
+  },
+  "interpretive_review": {
+    "method": "Compared claim ID overlap across both independently ordered drafts.",
+    "english_to_spanish": [
+      [
+        "01",
+        "02"
+      ],
+      [
+        "02",
+        "03"
+      ],
+      [
+        "03",
+        "01"
+      ],
+      [
+        "04",
+        "03",
+        "06"
+      ],
+      [
+        "05",
+        "04"
+      ],
+      [
+        "06",
+        "05",
+        "06"
+      ],
+      [
+        "07",
+        "05",
+        "07"
+      ]
+    ],
+    "observations": "English opens with the Sayula petition and moves from household and institutional cases toward mobility. Spanish opens with household records, then Sayula, and places several migration and festival cases differently. Shared claim IDs preserve evidence while sequencing changes emphasis.",
+    "authorship": "Owner authorized public drafts and specified distinct voices. Draft prose and this review are AI-assisted. No human-authored substantive revisions or final expressive approval have been documented in this pass. Copyright eligibility requires jurisdiction-specific assessment."
   }
 }
