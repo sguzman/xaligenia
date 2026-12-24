@@ -201,7 +201,7 @@
     {
       "claim_id": "C-000132",
       "issue": "The Spanish draft stated the recipient was in Osuna, while the source records only an address there.",
-      "resolution": "The passage now describes Osuna as the letter's address and explicitly attributes the money and power to Cabeza de Vaca's account. The ledger and claim index make the same distinction."
+      "resolution": "Both draft passages now describe Osuna as the letter's address rather than a confirmed recipient location. They attribute the money and power to Cabeza de Vaca's account and distinguish the later application from a completed voyage; the ledger and claim index match."
     }
   ],
   "build_checks": {
@@ -346,6 +346,34 @@
         "C-000135"
       ],
       "result": "Corrected the Osuna claim to describe a letter address rather than a confirmed recipient location; other claims remain attributed to their bounded documentary reports."
+    },
+    {
+      "edition": "en",
+      "chapter": 5,
+      "claims_reviewed": [
+        "C-000100",
+        "C-000101",
+        "C-000102",
+        "C-000103",
+        "C-000104",
+        "C-000118",
+        "C-000121",
+        "C-000132"
+      ],
+      "result": "Reviewed bounded sale, court and testament claims against recorded evidence. Corrected the Osuna address statement to match the letter's mailing address and the source limitation; no other wording change identified."
+    },
+    {
+      "edition": "es",
+      "chapter": 5,
+      "claims_reviewed": [
+        "C-000242",
+        "C-000244",
+        "C-000248",
+        "C-000249",
+        "C-000250",
+        "C-000251"
+      ],
+      "result": "Reviewed claims about the Isthmus, Papantla, fandango and quijada against recorded source limits. The text attributes descriptions and preserves uncertainty about provenance; no further correction identified."
     }
   ]
 }
