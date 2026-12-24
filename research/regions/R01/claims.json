@@ -37,12 +37,12 @@
       "note": "Abstract inspected; XML landing page did not expose article text in retrieval. No substantive practice claim beyond author summary."
     },
     "S-000119": {
-      "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
       "level": "secondary_passage",
       "genre": "historiographic and institutional history",
       "language": "Spanish",
       "cluster": "Galvez-Juarez-recogidas",
-      "note": "HTML section on Guadalajara read; source dependence on Juárez noted; no primary archival images."
+      "note": "HTML section on Guadalajara read; source dependence on Juárez noted; no primary archival images. Direct PDF inspected on 2026-12-24 at printed pp. 506–507, 509 and 511, including notes 32–35 and 41; secondary account, no archival original inspected."
     }
   },
   "claims": [
@@ -633,7 +633,7 @@
         {
           "source_id": "S-000119",
           "locator": "Section La figura de la rectora o ministra, notes 32–35",
-          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
           "access_level": "secondary_passage",
           "genre": "institutional history",
           "original_language": "Spanish",
@@ -672,7 +672,7 @@
         {
           "source_id": "S-000119",
           "locator": "Section La figura de la rectora o ministra, note 36 and preceding paragraph",
-          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
           "access_level": "secondary_passage",
           "genre": "institutional history",
           "original_language": "Spanish",
@@ -711,7 +711,7 @@
         {
           "source_id": "S-000119",
           "locator": "Section El promotor fiscal eclesiástico, paragraph on food provision citing Juárez 2022 pp.68–69",
-          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
           "access_level": "secondary_passage",
           "genre": "institutional history",
           "original_language": "Spanish",
@@ -750,7 +750,7 @@
         {
           "source_id": "S-000119",
           "locator": "Section El juez protector y otros actores intermedios, note 41",
-          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
           "access_level": "secondary_passage",
           "genre": "institutional history",
           "original_language": "Spanish",
@@ -790,7 +790,7 @@
         {
           "source_id": "S-000119",
           "locator": "Section La figura de la rectora o ministra, paragraphs citing Juárez 2022 pp.101–107",
-          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/9113/9405",
+          "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
           "access_level": "secondary_passage",
           "genre": "institutional history",
           "original_language": "Spanish",
