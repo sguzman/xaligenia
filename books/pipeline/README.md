@@ -2,11 +2,11 @@
 
 Use Python 3.10 or newer, Pandoc and the pinned ReportLab dependency. The integration test used Pandoc 3.1.11.1 and ReportLab 4.4.10.
 
-Install requirements in a virtual environment. Keep private Markdown chapters and output directories outside this public repository. Chapter files are read in filename order.
+Install requirements in a virtual environment. Public chapters live in books/en/manuscript/ and books/es/manuscript/. Build outputs go outside the repository. Chapter files are read in filename order.
 
 ```sh
 python3 -m pip install -r books/pipeline/requirements.txt
-python3 books/pipeline/build.py --source /private/en/chapters --output /private/build-en --title 'The Seeds of Mexico' --language en --epoch 1767225600
+python3 books/pipeline/build.py --source books/en/manuscript --output /tmp/xaligenia-build-en --title 'The Seeds of Mexico' --language en --epoch 1767225600
 cd books/pipeline && python3 -m unittest -v
 ```
 
