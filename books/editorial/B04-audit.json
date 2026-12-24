@@ -650,8 +650,165 @@
           "C-000103"
         ],
         "finding": "The published account describes Isabel's allegation of a promise, 250 pesos, and withdrawal conditional on payment of litigation costs. This is a secondary account with excerpts."
+      },
+      {
+        "source_id": "S-000070",
+        "claims": [
+          "C-000004",
+          "C-000005",
+          "C-000006",
+          "C-000009",
+          "C-000010",
+          "C-000011"
+        ],
+        "finding": "Printed pp. 19–20 and 28–29 describe hospital and temple expenses, feast dates and costs, the bell collection, alternating contributions in 1681, Spanish loanwords and food purchases. The bell note does not specify whether the amount was the full price."
+      },
+      {
+        "source_id": "S-000127",
+        "claims": [
+          "C-000033"
+        ],
+        "method": "PDF page image",
+        "finding": "Printed p. 8 records María and five children born in Nueva Galicia at Mirandilla in 1655. This is the earliest mention the historian located, not proof of first arrival."
+      },
+      {
+        "source_id": "S-000090",
+        "claims": [
+          "C-000048"
+        ],
+        "finding": "Printed pp. 9–10 distinguish allegations and successive purchases while acknowledging violent dispossession."
+      },
+      {
+        "source_id": "S-000133",
+        "claims": [
+          "C-000062"
+        ],
+        "finding": "The study describes salt provisioning and the road from the Talpa mountains through Tomatlán along the coast."
+      },
+      {
+        "source_id": "S-000152",
+        "claims": [
+          "C-000093"
+        ],
+        "finding": "The report describes residents identifying as descendants of the Coca despite reported local language loss."
+      },
+      {
+        "source_id": "S-000162",
+        "claims": [
+          "C-000102"
+        ],
+        "finding": "The author explains why local baptism records can omit arrivals and fail to establish legal status consistently."
+      },
+      {
+        "source_id": "S-000172",
+        "claims": [
+          "C-000118",
+          "C-000121"
+        ],
+        "finding": "The study discusses the testament transcription, death in 1675, purchases in 1647 and the 1679 parish enumeration. The original testament was not located."
+      },
+      {
+        "source_id": "S-000186",
+        "claims": [
+          "C-000135"
+        ],
+        "finding": "The edited letter reports seven years without a letter and alleges a request for certification of the writer's death."
+      },
+      {
+        "source_id": "S-000260",
+        "claims": [
+          "C-000229"
+        ],
+        "finding": "The author describes baskets, crates and negotiations in the Roldán image. These are observations about the image."
+      },
+      {
+        "source_id": "S-000286",
+        "claims": [
+          "C-000258",
+          "C-000259"
+        ],
+        "finding": "Printed pp. 125–130 describe the 1880–1900 Umán marriage records and interpret advance accounts as a means of retaining labor. Direct PDF opened through the www hostname."
       }
     ],
-    "remaining": "Other claims still require a documented passage-by-passage recheck. Direct text access varies by source. Independent human review remains outstanding."
+    "remaining": "All indexed claims have a recorded internal check at the access levels listed. Independent human review and full-text access for excerpt-only sources remain outstanding."
+  },
+  "excerpt_review": {
+    "date": "2026-12-24",
+    "method": "Indexed article passages or abstracts. Direct full-text opens failed or did not expose the relevant text. These checks do not establish full-source verification.",
+    "sources": [
+      {
+        "source_id": "S-000275",
+        "claims": [
+          "C-000242"
+        ],
+        "finding": "Indexed abstract dates the research and revitalization collective to the 1980s."
+      },
+      {
+        "source_id": "S-000276",
+        "claims": [
+          "C-000244"
+        ],
+        "finding": "Indexed passage distinguishes the Pilato's tree selection from participation in flight."
+      },
+      {
+        "source_id": "S-000280",
+        "claims": [
+          "C-000248",
+          "C-000249"
+        ],
+        "finding": "Indexed passages distinguish guna contributions and guendalizaa labor and name the mayordomos and guzanas."
+      },
+      {
+        "source_id": "S-000281",
+        "claims": [
+          "C-000250",
+          "C-000251"
+        ],
+        "finding": "Indexed abstract names both musical traditions. Indexed discussion links the quijada to Afro-Mexican identity discourse."
+      },
+      {
+        "source_id": "S-000282",
+        "claims": [
+          "C-000252",
+          "C-000253"
+        ],
+        "finding": "Indexed discussion interprets tejorones as representation of Afrodescendants and reports reciprocal healer use, citing Saldivar 2021."
+      },
+      {
+        "source_id": "S-000285",
+        "claims": [
+          "C-000256"
+        ],
+        "finding": "Indexed passage describes guard companies and patronal festivals in selected Cruzóob communities."
+      },
+      {
+        "source_id": "S-000290",
+        "claims": [
+          "C-000260"
+        ],
+        "finding": "Indexed introduction questions the supposed continuity between colonial confraternities and cargo systems."
+      },
+      {
+        "source_id": "S-000291",
+        "claims": [
+          "C-000262"
+        ],
+        "finding": "Indexed abstract links image exchanges between Tapilula and Rayón to commitments among cargueros."
+      },
+      {
+        "source_id": "S-000292",
+        "claims": [
+          "C-000265"
+        ],
+        "finding": "Indexed journal text describes temporary agricultural migration to Soconusco from the Chiapas highlands and Central America, including Mam workers."
+      }
+    ]
+  },
+  "review_coverage": {
+    "indexed_claims": 60,
+    "direct_passage_or_page_image": 48,
+    "excerpt_or_abstract": 12,
+    "unaccounted": 0,
+    "independent_human_review": false
   }
 }
