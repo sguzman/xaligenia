@@ -124,8 +124,8 @@
     {
       "source_id": "S-000275",
       "url": "https://balaju.uv.mx/index.php/balaju/es/article/download/2566/4490",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000276",
@@ -136,14 +136,14 @@
     {
       "source_id": "S-000280",
       "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/21751/23161/45373",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000281",
       "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/5148/9203/15670",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000282",
@@ -154,20 +154,20 @@
     {
       "source_id": "S-000285",
       "url": "https://www.revistas.inah.gob.mx/index.php/iinaj/article/download/22817/24298/49887",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000286",
       "url": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000290",
       "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20394/21787",
-      "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "open_result": "opened",
+      "note": "PDF opened and inspected during this pass; access alone does not verify every claim."
     },
     {
       "source_id": "S-000291",
@@ -187,6 +187,11 @@
       "claim_id": "C-000118",
       "issue": "1675 was presented as the testament date",
       "resolution": "Distinguished the testament transcription from the reported death year in both editions and recorded the ledger revision."
+    },
+    {
+      "claim_id": "C-000250/C-000251",
+      "issue": "The quijada passage did not state the study's uncertainty about an African origin clearly enough.",
+      "resolution": "Both editions now attribute the uncertainty to the author and present American development and cultural exchange as possibilities."
     }
   ],
   "build_checks": {
@@ -208,8 +213,9 @@
     }
   },
   "open_items": [
+    "Twenty-five of 29 listed sources were opened; four remained excerpt/abstract-only. Claim-by-claim verification is still incomplete.",
     "Independent claim-by-claim source and rights review remains incomplete.",
-    "Ten source URLs did not open in this pass. Retry or consult alternate editions.",
+    "Four source URLs remained excerpt/abstract-only in this pass (S-000276, S-000282, S-000291, S-000292); retry or consult alternate editions.",
     "Short first drafts need author review of voice, emphasis and historical coverage.",
     "Printer-specific preflight and final publication decisions remain open."
   ]
