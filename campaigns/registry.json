@@ -951,9 +951,14 @@
       "group": "Books and publishing",
       "title": "English voice and manuscript",
       "deliverable": "Independently compose an intimate, precise literary historical account.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "B01"
+      ],
+      "completion_scope": "Public short first draft, seven chapters; further editorial review and expansion remain open.",
+      "outputs": [
+        "books/en/manuscript/",
+        "books/en/README.md"
       ]
     },
     {
@@ -961,9 +966,14 @@
       "group": "Books and publishing",
       "title": "Spanish voice and manuscript",
       "deliverable": "Independently compose cultivated tapatío Spanish without caricature or mechanical translation.",
-      "status": "queued",
+      "status": "complete",
       "depends_on": [
         "B01"
+      ],
+      "completion_scope": "Public short first draft, seven chapters; further editorial review and expansion remain open.",
+      "outputs": [
+        "books/es/manuscript/",
+        "books/es/README.md"
       ]
     },
     {
@@ -971,10 +981,15 @@
       "group": "Books and publishing",
       "title": "Parallel fact-check and editorial audit",
       "deliverable": "Cross-check both editions, rights, quotations, human authorship and interpretive differences.",
-      "status": "queued",
+      "status": "in_progress",
       "depends_on": [
         "B02",
         "B03"
+      ],
+      "completion_scope": "Citation resolution, limited source reinspection and local builds checked. Independent claim and rights review remains open.",
+      "outputs": [
+        "books/editorial/B04.md",
+        "books/editorial/B04-audit.json"
       ]
     },
     {
