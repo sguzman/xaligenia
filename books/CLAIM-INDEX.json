@@ -4,7 +4,7 @@
   "chapters": [
     {
       "path": "books/en/manuscript/01.md",
-      "words": 492,
+      "words": 378,
       "claim_ids": [
         "C-000001",
         "C-000003",
@@ -18,20 +18,20 @@
     },
     {
       "path": "books/en/manuscript/02.md",
-      "words": 442,
+      "words": 306,
       "claim_ids": [
         "C-000011",
         "C-000013",
+        "C-000012",
         "C-000018",
         "C-000019",
         "C-000016",
-        "C-000017",
-        "C-000012"
+        "C-000017"
       ]
     },
     {
       "path": "books/en/manuscript/03.md",
-      "words": 413,
+      "words": 334,
       "claim_ids": [
         "C-000022",
         "C-000024",
@@ -46,33 +46,33 @@
     },
     {
       "path": "books/en/manuscript/04.md",
-      "words": 423,
+      "words": 340,
       "claim_ids": [
         "C-000049",
         "C-000050",
         "C-000052",
-        "C-000062",
         "C-000048",
-        "C-000053"
+        "C-000053",
+        "C-000062"
       ]
     },
     {
       "path": "books/en/manuscript/05.md",
-      "words": 508,
+      "words": 379,
       "claim_ids": [
         "C-000100",
         "C-000103",
         "C-000132",
         "C-000118",
+        "C-000121",
         "C-000101",
         "C-000102",
-        "C-000104",
-        "C-000121"
+        "C-000104"
       ]
     },
     {
       "path": "books/en/manuscript/06.md",
-      "words": 392,
+      "words": 282,
       "claim_ids": [
         "C-000248",
         "C-000249",
@@ -84,7 +84,7 @@
     },
     {
       "path": "books/en/manuscript/07.md",
-      "words": 501,
+      "words": 366,
       "claim_ids": [
         "C-000039",
         "C-000122",
@@ -98,7 +98,7 @@
     },
     {
       "path": "books/es/manuscript/01.md",
-      "words": 393,
+      "words": 345,
       "claim_ids": [
         "C-000032",
         "C-000025",
@@ -113,7 +113,7 @@
     },
     {
       "path": "books/es/manuscript/02.md",
-      "words": 361,
+      "words": 309,
       "claim_ids": [
         "C-000001",
         "C-000003",
@@ -127,22 +127,22 @@
     },
     {
       "path": "books/es/manuscript/03.md",
-      "words": 415,
+      "words": 366,
       "claim_ids": [
         "C-000018",
         "C-000019",
-        "C-000046",
-        "C-000062",
-        "C-000229",
         "C-000016",
         "C-000017",
         "C-000013",
-        "C-000012"
+        "C-000012",
+        "C-000046",
+        "C-000062",
+        "C-000229"
       ]
     },
     {
       "path": "books/es/manuscript/04.md",
-      "words": 421,
+      "words": 341,
       "claim_ids": [
         "C-000132",
         "C-000135",
@@ -153,7 +153,7 @@
     },
     {
       "path": "books/es/manuscript/05.md",
-      "words": 394,
+      "words": 324,
       "claim_ids": [
         "C-000248",
         "C-000249",
@@ -165,20 +165,20 @@
     },
     {
       "path": "books/es/manuscript/06.md",
-      "words": 388,
+      "words": 316,
       "claim_ids": [
         "C-000050",
         "C-000052",
+        "C-000049",
         "C-000258",
         "C-000259",
         "C-000265",
-        "C-000260",
-        "C-000049"
+        "C-000260"
       ]
     },
     {
       "path": "books/es/manuscript/07.md",
-      "words": 289,
+      "words": 293,
       "claim_ids": [
         "C-000040",
         "C-000093",
