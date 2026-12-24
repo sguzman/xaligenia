@@ -558,7 +558,7 @@ Peniche examines marriage records from Umán for 1880–1900.
 
 Scope: Umán, Yucatán · 1880–1900.
 
-- [S-000286](<https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf>) — methodology, line 10; secondary_passage.
+- [S-000286](<https://www.estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf>) — methodology, line 10; secondary_passage.
 
 [Research ledger](../research/regions/R11/claims.json)
 
@@ -568,7 +568,7 @@ Peniche interprets advance debts as a mechanism for retaining labor on henequen 
 
 Scope: Umán, Yucatán · 1880–1900.
 
-- [S-000286](<https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf>) — introduction, lines 3–6; secondary_passage.
+- [S-000286](<https://www.estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_18_125-138.pdf>) — introduction, lines 3–6; secondary_passage.
 
 [Research ledger](../research/regions/R11/claims.json)
 
@@ -598,6 +598,6 @@ The study describes movement from the Chiapas highlands and Central America, inc
 
 Scope: Soconusco and Mam cross-border labor · late nineteenth century onward.
 
-- [S-000292](<https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es>) — indexed historical discussion; search_excerpt.
+- [S-000292](<https://www.scielo.org.mx/scielo.php?pid=S0188-76532021000100253&script=sci_arttext_plus&tlng=es>) — indexed historical discussion; search_excerpt.
 
 [Research ledger](../research/regions/R12/claims.json)
