@@ -244,7 +244,7 @@ Scope: Jalostotitlán parish · 1783.
 
 ## C-000033
 
-An enslaved woman and her five locally born children were recorded at a livestock estate.
+An enslaved woman and her five children, born in Nueva Galicia, were recorded at a livestock estate.
 
 Scope: Mirandilla, Jalostotitlán parish · 1655.
 
