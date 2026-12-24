@@ -429,5 +429,14 @@
       ],
       "result": "Checked indexed source passages on tejorones, cross-group traditional healers and the Tapilula–Rayón exchange. The text identifies the accounts as partial and avoids assigning a shared explanation to participants; no additional wording correction identified."
     }
-  ]
+  ],
+  "index_consistency": {
+    "chapters_checked": 14,
+    "claim_marker_occurrences": 111,
+    "unique_claim_ids": 60,
+    "indexed_claim_ids": 60,
+    "unresolved_claim_markers": [],
+    "word_counts_match_current_markdown": true,
+    "word_count_method": "Whitespace-delimited tokens in source Markdown, including heading and claim-marker tokens."
+  }
 }
