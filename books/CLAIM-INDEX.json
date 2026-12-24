@@ -246,11 +246,11 @@
     {
       "id": "C-000003",
       "campaign": "R01",
-      "statement": "Petitioners invoke a familial relationship to the governor and employ deferential religious language in seeking aid.",
+      "statement": "Petitioners invoke a familial relationship to an unnamed addressee titled tlatohuani (translated as “governor”), whom the editors infer was probably an ecclesiastical authority, and employ deferential language in seeking aid.",
       "scope": {
         "place": "Sayula",
         "date_range": "early 17th century (editor dating)",
-        "actors": "petitioners addressing governor",
+        "actors": "petitioners addressing an unnamed authority titled tlatohuani",
         "comparison_context": "R03 contextual comparator, not Atemajac core"
       },
       "evidence": [
@@ -267,7 +267,7 @@
         }
       ],
       "limitations": [
-        "Petition rhetoric; not evidence of sincere private sentiments or universal self-conception. D13 limited collective rhetorical positioning."
+        "The document does not name or rank the addressee; editors infer a priest or bishop from the archival context. Petition rhetoric is not evidence of sincere private sentiments or a universal self-conception."
       ],
       "ledger": "research/regions/R01/claims.json"
     },
