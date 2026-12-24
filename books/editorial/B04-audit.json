@@ -212,7 +212,7 @@
         648
       ],
       "epub_archive_valid": true,
-      "source_sha256": "7db41d4fad4e34ce24b325b53aa8900bfdd4e60aca974056e074bd0c9e112570"
+      "source_sha256": "83ed29f0ffee481fc095615cd3f11fdfbe8572ad2cd9e925e740386c1d5df97a"
     },
     "es": {
       "print_pages": 13,
@@ -221,7 +221,7 @@
         648
       ],
       "epub_archive_valid": true,
-      "source_sha256": "8ab7a187733b0073fd7d3c23dd33764fd2ab2d7dcdd03b75d8e0e8cee69d3bff"
+      "source_sha256": "a4f2c1d23729b294dcb1e3cf7fc8f14f3568d833caaec04e961e46d860146f10"
     },
     "pipeline_commit": "b701df031715f247957d27c0ff5df1473c096d27",
     "tests": "Three unittest cases passed, including quotation rendering. Both current manuscripts built locally after the renderer fix. ZIP integrity and mimetype checked; PDF dimensions and page counts inspected. No printer-specific preflight."
@@ -435,7 +435,7 @@
   ],
   "index_consistency": {
     "chapters_checked": 14,
-    "claim_marker_occurrences": 111,
+    "claim_marker_occurrences": 109,
     "unique_claim_ids": 60,
     "indexed_claim_ids": 60,
     "unresolved_claim_markers": [],
@@ -810,5 +810,13 @@
     "excerpt_or_abstract": 12,
     "unaccounted": 0,
     "independent_human_review": false
+  },
+  "final_editorial_pass": {
+    "date": "2026-12-24",
+    "changes": [
+      "Clarified the 1919 petition referring to the 1918 maize shortage.",
+      "Removed a duplicated sentence in English chapter 5 and repeated examples in Spanish chapter 7."
+    ],
+    "verification": "Refreshed claim index and word counts. Three pipeline tests passed; both PDF and EPUB builds succeeded, ZIP integrity and page dimensions checked."
   }
 }
