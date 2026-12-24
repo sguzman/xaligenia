@@ -284,6 +284,38 @@
         "C-000019"
       ],
       "result": "Reviewed linked descriptions of institutional food, wheat scarcity and compulsory labor against the recorded sources and indexed passages. No further wording corrections identified; claims remain attributed and bounded to their institutional or regional evidence."
+    },
+    {
+      "edition": "en",
+      "chapter": 3,
+      "claims_reviewed": [
+        "C-000022",
+        "C-000024",
+        "C-000025",
+        "C-000027",
+        "C-000028",
+        "C-000030",
+        "C-000031",
+        "C-000032",
+        "C-000033"
+      ],
+      "result": "Checked household counts and cases against claim wording and scope. The text preserves historical categories, separates co-residence from kinship, and distinguishes birthplace from legal status; no further correction identified."
+    },
+    {
+      "edition": "es",
+      "chapter": 3,
+      "claims_reviewed": [
+        "C-000012",
+        "C-000013",
+        "C-000016",
+        "C-000017",
+        "C-000018",
+        "C-000019",
+        "C-000046",
+        "C-000062",
+        "C-000229"
+      ],
+      "result": "Checked the linked provisions, labor and market claims against recorded locators and indexed passages; historical scope and attribution are retained; no further correction identified."
     }
   ]
 }
