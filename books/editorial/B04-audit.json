@@ -212,7 +212,7 @@
         648
       ],
       "epub_archive_valid": true,
-      "source_sha256": "ab8db685dc1f45a0f1f70f962f22c2fe42489340c40fe0b0a31af0cfcaf95233"
+      "source_sha256": "dfe682b8dc15fea4932e57d899e3cf061ce3fdf5b7cddb1891d0734f97e70ca7"
     },
     "es": {
       "print_pages": 11,
@@ -829,7 +829,7 @@
     "verification": "Three pipeline tests passed. Both current editions built locally; EPUB ZIP integrity and 6x9 PDF dimensions checked. Earlier source checks apply to the cited claims. The revised prose has not received independent human review.",
     "word_count_method": "Whitespace-delimited Markdown tokens, including headings and markers",
     "words": {
-      "en": 2385,
+      "en": 2384,
       "es": 2294
     }
   }
