@@ -404,9 +404,9 @@ Scope: Guadalajara · 1 June 1785–14 August 1786.
 
 ## C-000118
 
-The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.
+A transcription of Juan de Páez's last testament identifies him as a native of Osaka; the study describes him as a Guadalajara merchant who died in 1675.
 
-Scope: Guadalajara; Osaka identified as birthplace · 1675.
+Scope: Guadalajara; Osaka identified as birthplace · seventeenth century; death in 1675.
 
 - [S-000172](<https://www.academia.edu/128306255/El_japoneses_que_conquisto_Guadalajara>) — annex 5 pp.132–133, HTML 558–560; p.66 HTML 273–274; secondary_passage.
 
