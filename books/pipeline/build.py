@@ -41,6 +41,13 @@ def inline(items):
             tag = {"Emph": "i", "Strong": "b", "Superscript": "super",
                    "Subscript": "sub"}[kind]
             result.append(f"<{tag}>{inline(value)}</{tag}>")
+        elif kind == "Quoted":
+            quote_type, contents = value
+            marks = {"SingleQuote": ("‘", "’"), "DoubleQuote": ("“", "”")}
+            if quote_type["t"] not in marks:
+                raise ValueError("Unsupported quotation type")
+            left, right = marks[quote_type["t"]]
+            result.append(left + inline(contents) + right)
         elif kind == "Code":
             result.append(escape(value[1]))
         elif kind == "Link":
