@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "gate": "B01 outline only",
+  "editions": [
+    {
+      "language": "en",
+      "working_title": "The Seeds of Mexico",
+      "status": "provisional outline only",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "A petition from Sayula",
+          "claim_ids": [
+            "C-000001",
+            "C-000002",
+            "C-000003"
+          ],
+          "approach": "Begin with petitioners and the institutional setting. Treat the transfer of property as their allegation.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 2,
+          "title": "The work of provisioning",
+          "claim_ids": [
+            "C-000011",
+            "C-000013",
+            "C-000018",
+            "C-000019"
+          ],
+          "approach": "Contrast food provision with confinement and municipal scarcity. Keep institutions and dates distinct.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 3,
+          "title": "Living together in Los Altos",
+          "claim_ids": [
+            "C-000022",
+            "C-000024",
+            "C-000025",
+            "C-000030",
+            "C-000032"
+          ],
+          "approach": "Use census categories and their exceptions to frame household diversity.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 4,
+          "title": "Routes through the western valleys",
+          "claim_ids": [
+            "C-000049",
+            "C-000050",
+            "C-000052",
+            "C-000062"
+          ],
+          "approach": "Trace estate labor and the coastal supply route without assuming shared identity.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 5,
+          "title": "Migration and constraint",
+          "claim_ids": [
+            "C-000100",
+            "C-000103",
+            "C-000132",
+            "C-000118"
+          ],
+          "approach": "Use separate documented lives to show unequal access to movement and marriage.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 6,
+          "title": "Several regional histories",
+          "claim_ids": [
+            "C-000248",
+            "C-000249",
+            "C-000256",
+            "C-000259",
+            "C-000260"
+          ],
+          "approach": "Compare Isthmus contributions, Yucatán labor and Chiapas institutions with explicit limits.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 7,
+          "title": "What travels",
+          "claim_ids": [
+            "C-000039",
+            "C-000122",
+            "C-000242",
+            "C-000262"
+          ],
+          "approach": "Examine return visits and organized exchanges as questions about transmission.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "working_title": "Las raíces de México",
+      "status": "provisional outline only",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "La casa y sus vecinos",
+          "claim_ids": [
+            "C-000022",
+            "C-000025",
+            "C-000030",
+            "C-000032",
+            "C-000027"
+          ],
+          "approach": "Partir de las unidades domésticas alteñas y sus vínculos de compadrazgo.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 2,
+          "title": "Papeles de Sayula",
+          "claim_ids": [
+            "C-000001",
+            "C-000002",
+            "C-000003",
+            "C-000004",
+            "C-000005"
+          ],
+          "approach": "Organizar el capítulo alrededor de la petición y las cuentas religiosas, conservando sus voces atribuidas.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 3,
+          "title": "Oficios y abasto",
+          "claim_ids": [
+            "C-000018",
+            "C-000019",
+            "C-000046",
+            "C-000062",
+            "C-000229"
+          ],
+          "approach": "Relacionar escenas documentadas de trabajo y abasto sin reunirlas en una sola época.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 4,
+          "title": "Familias en movimiento",
+          "claim_ids": [
+            "C-000103",
+            "C-000118",
+            "C-000132",
+            "C-000135"
+          ],
+          "approach": "Seguir casos concretos de correspondencia, residencia y conflicto matrimonial.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 5,
+          "title": "Fiestas con historia",
+          "claim_ids": [
+            "C-000248",
+            "C-000249",
+            "C-000242",
+            "C-000244"
+          ],
+          "approach": "Comparar responsabilidades festivas y cambios en la presentación pública de las prácticas.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 6,
+          "title": "Tierras y obligaciones",
+          "claim_ids": [
+            "C-000050",
+            "C-000259",
+            "C-000260",
+            "C-000265"
+          ],
+          "approach": "Distinguir trabajo, deuda y organización local en casos regionales con fechas propias.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        },
+        {
+          "number": 7,
+          "title": "Lo que aún no sabemos",
+          "claim_ids": [
+            "C-000040",
+            "C-000093",
+            "C-000252",
+            "C-000262"
+          ],
+          "approach": "Cerrar con testimonios situados y preguntas abiertas sobre transmisión y percepción.",
+          "gate": "Use only the attributed scope; verify source and rights before drafting."
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No national formation or transmission edge validated.",
+    "Chapter order and working titles are proposals for author review.",
+    "No third-party text or manuscript expression included."
+  ]
+}
