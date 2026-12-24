@@ -77,3 +77,5 @@ X07 bounded comparative review complete: 3 comparisons, 7 existing claims. No ed
 X08 bounded comparative review complete: 3 comparisons, 9 existing claims. No edges promoted. See research/comparative/X08/DOSSIER.md and audit.json. 44/51 campaigns complete as bounded records. Next X09. Next unused claim C-000266.
 
 X09 bounded comparative review complete: 4 comparisons, 17 existing claims. No edges promoted. See research/comparative/X09/DOSSIER.md and audit.json. 45/51 campaigns complete as bounded records. Next B01 evidence gate review. Next unused claim C-000266.
+
+B01 provisional claim-linked outlines for both editions saved in books/OUTLINES.json with books/OUTLINE-GATE.md. Outline-only evidence gate passed for bounded cases; national formations, rights and publication gates remain unmet. 46/51 campaigns complete as bounded records. B02/B03 require approved private manuscript storage. B05 local pipeline may proceed. Next unused claim C-000266.
