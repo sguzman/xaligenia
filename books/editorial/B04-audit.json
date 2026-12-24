@@ -541,5 +541,48 @@
     ],
     "observations": "English opens with the Sayula petition and moves from household and institutional cases toward mobility. Spanish opens with household records, then Sayula, and places several migration and festival cases differently. Shared claim IDs preserve evidence while sequencing changes emphasis.",
     "authorship": "Owner authorized public drafts and specified distinct voices. Draft prose and this review are AI-assisted. No human-authored substantive revisions or final expressive approval have been documented in this pass. Copyright eligibility requires jurisdiction-specific assessment."
+  },
+  "direct_passage_review": {
+    "date": "2026-12-24",
+    "reviewer": "AI-assisted internal review",
+    "scope": "Specific passages checked in the published secondary sources. Not an independent human review or a reinspection of archival originals.",
+    "sources": [
+      {
+        "source_id": "S-000077",
+        "claims": [
+          "C-000001",
+          "C-000002",
+          "C-000003"
+        ],
+        "finding": "Published Nahuatl transcription and editorial discussion support the petition and qualified interpretation of its addressee."
+      },
+      {
+        "source_id": "S-000119",
+        "claims": [
+          "C-000016",
+          "C-000017",
+          "C-000018",
+          "C-000019"
+        ],
+        "url": "https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/download/9113/9439",
+        "finding": "Printed pp. 506–507, 509 and 511 describe the 1788 duties, food preparation from 1759 and Cayetana de Silva's 1792 request. Updated citation URLs to the directly accessible PDF."
+      },
+      {
+        "source_id": "S-000123",
+        "claims": [
+          "C-000022",
+          "C-000024",
+          "C-000025",
+          "C-000026",
+          "C-000027",
+          "C-000028",
+          "C-000030",
+          "C-000031",
+          "C-000032"
+        ],
+        "finding": "Printed pp. 63–68 support the household percentages and counts, named cases, changes in recorded categories and classification caveat. Findings remain specific to the study's records."
+      }
+    ],
+    "remaining": "Other claims still require a documented passage-by-passage recheck. Independent human review remains outstanding."
   }
 }
