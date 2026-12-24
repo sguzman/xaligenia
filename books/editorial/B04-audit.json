@@ -131,7 +131,7 @@
       "source_id": "S-000276",
       "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17370/18620?inline=1",
       "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "note": "Direct URL/page open failed. Search indexing returned article text supporting the bounded Pilato/tree-cutting distinction; retain search_excerpt access level."
     },
     {
       "source_id": "S-000280",
@@ -149,7 +149,7 @@
       "source_id": "S-000282",
       "url": "https://www.scielo.org.mx/scielo.php?lang=es&pid=S2448-84882023000200010&script=sci_arttext",
       "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "note": "Direct URL open failed. SciELO search indexing returned article text on tejorones and reciprocal use of traditional healers; retain search_excerpt access level."
     },
     {
       "source_id": "S-000285",
@@ -173,13 +173,13 @@
       "source_id": "S-000291",
       "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/view/20395",
       "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "note": "Direct INAH page open failed. Search indexing returned the article title/abstract describing saint-image exchange and carguero commitments; retain abstract/search_excerpt access level."
     },
     {
       "source_id": "S-000292",
       "url": "https://www.scielo.org.mx/j/perlat/a/nnGr8F5gXnpqRXg639rbJ4B/?lang=es",
       "open_result": "unavailable",
-      "note": "Access check only; opening does not verify every claim."
+      "note": "Direct URL open failed. Search indexing returned the SciELO article's historical passage on 1870s coffee estates and seasonal migrants, including Mam workers; retain search_excerpt access level."
     }
   ],
   "corrections": [
@@ -225,7 +225,7 @@
   "open_items": [
     "Twenty-five of 29 listed sources were opened; four remained excerpt/abstract-only. Claim-by-claim verification is still incomplete.",
     "Independent claim-by-claim source and rights review remains incomplete.",
-    "Four source URLs remained excerpt/abstract-only in this pass (S-000276, S-000282, S-000291, S-000292); retry or consult alternate editions.",
+    "Four original source URLs still failed direct open in follow-up. Search indexing returned relevant article text for S-000276, S-000282 and S-000292, and an indexed abstract for S-000291; claims remain bounded and marked excerpt/abstract-level. Retry direct access or obtain alternate editions for full source review.",
     "Short first drafts need author review of voice, emphasis and historical coverage.",
     "Printer-specific preflight and final publication decisions remain open."
   ],
@@ -438,5 +438,22 @@
     "unresolved_claim_markers": [],
     "word_counts_match_current_markdown": true,
     "word_count_method": "Whitespace-delimited tokens in source Markdown, including heading and claim-marker tokens."
+  },
+  "source_followup": {
+    "direct_open_failures": [
+      "S-000276",
+      "S-000282",
+      "S-000291",
+      "S-000292"
+    ],
+    "indexed_article_text": [
+      "S-000276",
+      "S-000282",
+      "S-000292"
+    ],
+    "indexed_abstract": [
+      "S-000291"
+    ],
+    "interpretation": "Indexed text helps check the wording of bounded claims but does not count as direct source opening or full independent review."
   }
 }
