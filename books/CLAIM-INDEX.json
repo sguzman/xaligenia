@@ -1372,14 +1372,14 @@
     {
       "id": "C-000118",
       "campaign": "A13",
-      "statement": "The edited testament identifies Juan de Páez as an Osaka native and Guadalajara resident engaged in commerce.",
+      "statement": "A transcription of Juan de Páez's last testament identifies him as a native of Osaka; the study describes him as a Guadalajara merchant who died in 1675.",
       "scope": {
         "scope_id": "A13-J",
         "period_ids": [
           "T02"
         ],
         "place": "Guadalajara; Osaka identified as birthplace",
-        "date_range": "1675",
+        "date_range": "seventeenth century; death in 1675",
         "actors": "Juan de Páez (edited testament)",
         "comparison_context": "bounded dated observation; no ancestry equivalence"
       },
